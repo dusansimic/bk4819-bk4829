@@ -1,0 +1,5625 @@
+# Source catalog. Link-only: no third-party files are committed. See README.
+# Schema is validated by `mise run catalog:check`.
+
+- id: S0001
+  title: "DualTachyon uv-k5-firmware (original open-source UV-K5 firmware)"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/DualTachyon/uv-k5-firmware
+  status: candidate
+  wayback: null
+  notes: "Lineage root of most community UV-K5 firmwares; BK4819 driver source."
+
+- id: S0002
+  title: "OneOfEleven uv-k5-firmware-custom"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/OneOfEleven/uv-k5-firmware-custom
+  status: candidate
+  parent: S0001
+  wayback: null
+  notes: "Fork of DualTachyon firmware; extended BK4819 usage."
+
+- id: S0003
+  title: "egzumer uv-k5-firmware-custom"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/egzumer/uv-k5-firmware-custom
+  status: candidate
+  parent: S0001
+  wayback: null
+  notes: "Popular fork of the UV-K5 firmware lineage."
+
+- id: S0004
+  title: "armel (F4HWN) uv-k5-firmware-custom"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/armel/uv-k5-firmware-custom
+  status: candidate
+  parent: S0001
+  wayback: null
+  notes: "F4HWN fork of the UV-K5 firmware lineage."
+
+- id: S0005
+  title: "armel (F4HWN) uv-k1-k5v3-firmware-custom"
+  kind: code
+  chips: [bk4829, bk4819]
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom
+  status: candidate
+  parent: S0004
+  wayback: null
+  notes: "Firmware for UV-K1 / UV-K5 V3 radios, which use the BK4829."
+
+- id: S0006
+  title: "RE3CON Quansheng_UV-K5_Firmware"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/RE3CON/Quansheng_UV-K5_Firmware
+  status: candidate
+  wayback: null
+  notes: "Firmware collection/mods; check for original code vs binaries."
+
+- id: S0007
+  title: "amnemonic Quansheng_UV-K5_Firmware"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/amnemonic/Quansheng_UV-K5_Firmware
+  status: candidate
+  wayback: null
+  notes: "Firmware mod; check for original code vs binaries."
+
+- id: S0008
+  title: "Tunas1337 UV-K5-Modded-Firmwares"
+  kind: code
+  chips: [bk4819]
+  url: https://github.com/Tunas1337/UV-K5-Modded-Firmwares
+  status: candidate
+  wayback: null
+  notes: "Collection of modded firmwares; likely mostly binaries."
+
+- id: S0009
+  title: "TinyRT BK4819 Arduino library (Gitee)"
+  kind: code
+  chips: [bk4819]
+  url: https://gitee.com/TinyRT/BK4819
+  status: candidate
+  wayback: null
+  notes: "Arduino library for the BK4819."
+
+- id: S0010
+  title: "EEVblog: BK4819 programming guide"
+  kind: forum
+  chips: [bk4819]
+  url: https://www.eevblog.com/forum/beginners/bk4819-programming-guide/
+  status: candidate
+  wayback: null
+  notes: "Forum thread on programming the BK4819."
+
+- id: S0011
+  title: "Elektroda forum topic 4056286"
+  kind: forum
+  chips: [bk4819]
+  url: https://www.elektroda.com/rtvforum/topic4056286.html
+  status: candidate
+  wayback: null
+  notes: "Forum thread; BK4819-related discussion."
+
+- id: S0012
+  title: "Elektroda forum topic 4118348"
+  kind: forum
+  chips: [bk4819]
+  url: https://www.elektroda.com/rtvforum/topic4118348.html
+  status: candidate
+  wayback: null
+  notes: "Forum thread; BK4819-related discussion."
+
+- id: S0013
+  title: "Hackaday: Reverse engineering the Quansheng hardware"
+  kind: web
+  chips: [bk4819]
+  url: https://hackaday.com/2024/04/23/reverse-engineering-the-quansheng-hardware/
+  status: candidate
+  wayback: null
+  notes: "Article on UV-K5 hardware reverse engineering."
+
+- id: S0014
+  title: "rtl-sdr.com tag: bk4819"
+  kind: web
+  chips: [bk4819]
+  url: https://www.rtl-sdr.com/tag/bk4819/
+  status: candidate
+  wayback: null
+  notes: "Tag index of BK4819 articles."
+
+- id: S0015
+  title: "BK4802N datasheet (mikrocontroller.net)"
+  kind: pdf
+  chips: [related]
+  url: https://mikrocontroller.net/attachment/492567/BK4802N_Datasheet_V1.1_EN.pdf
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0016
+  title: "BK4811B datasheet (Scribd)"
+  kind: pdf
+  chips: [related]
+  url: https://www.scribd.com/document/434465748/BK4811B-Datasheet-V1-2-pdf
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0017
+  title: "BK4813 datasheet (datasheetspdf.com)"
+  kind: web
+  chips: [related]
+  url: https://datasheetspdf.com/datasheet/BK4813.html
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0018
+  title: "BK4815N (oemdrivers)"
+  kind: web
+  chips: [related]
+  url: https://oemdrivers.com/beken-bk4815n
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0019
+  title: "BK4815N FCC filing 2AOXESK12V6"
+  kind: pdf
+  chips: [related]
+  url: https://fcc.report/FCC-ID/2AOXESK12V6/3777461.pdf
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0020
+  title: "BK4818 (oemdrivers)"
+  kind: web
+  chips: [related]
+  url: https://oemdrivers.com/beken-bk4818
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0021
+  title: "BK1080 datasheet (electrodragon)"
+  kind: web
+  chips: [related]
+  url: https://w2.electrodragon.com/Chip-cn-dat/Beken-dat/BK1080-dat/BK1080-dat.md
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+
+- id: S0022
+  title: "BK1080 datasheet (datasheetcafe)"
+  kind: web
+  chips: [related]
+  url: https://www.datasheetcafe.com/bk1080-datasheet-fm-stereo-receiver/
+  status: candidate
+  wayback: null
+  notes: "Related chip, context only."
+- id: S0023
+  title: BK4819_Datasheet_V1.0.pdf (TinyRT/BK4819 repo, datasheet folder)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/raw/main/datasheet/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  status: candidate
+  wayback: null
+  notes: Beken BK4819 datasheet V1.0 per filename; raw link returns 302 then 200 (application/octet-stream); contents not read; blob page https://gitee.com/TinyRT/BK4819/blob/main/datasheet/BK4819_Datasheet_V1.0.pdf
+- id: S0024
+  title: BK4819 Registers_V1.1.pdf (TinyRT/BK4819 repo)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/raw/main/datasheet/BK4819%20Registers_V1.1.pdf
+  license: leaked
+  status: candidate
+  wayback: null
+  notes: Register description V1.1 per filename; link works (302 then 200); contents not read; likely the full register map
+- id: S0025
+  title: BK4819V3Registers_List_20201218.pdf (TinyRT/BK4819 repo)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/raw/main/datasheet/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 register list dated 2020-12-18 per filename; link works; contents not read
+- id: S0026
+  title: TinyRT/BK4819 Arduino library repo (datasheet folder landing)
+  kind: web
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/tree/main/datasheet
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Gitee folder listing of the three PDFs above; parent repo https://gitee.com/TinyRT/BK4819 (Arduino lib by IU0IJV)
+- id: S0027
+  title: BK4819 Application Note v1.0.pdf (EEVblog attachment)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://www.eevblog.com/forum/beginners/bk4819-programming-guide/?action=dlattach;attach=2469533
+  license: leaked
+  status: candidate
+  wayback: null
+  notes: About 1.3 MB; attached to EEVblog thread by OP who asks for fuller programming guide; HTTP 200 octet-stream; contents not read; possibly same as machine-translated app note on 101010.pl
+- id: S0028
+  title: Unidentified 25-page Chinese PDF (hobbielektronika forum attachment)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://hobbielektronika.hu/forum/getfile.php?id=291458
+  license: unknown
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 'UNVERIFIED relevance: 25 pages, US Letter, 978 KB, zh-CN, has TOC links; text not extractable by fetch; surfaced for BK4819 query; may be unrelated'
+- id: S0029
+  title: JLCPCB part page BK4829 (C9900111561)
+  kind: web
+  chips:
+  - bk4829
+  url: https://jlcpcb.com/partdetail/BK-BK4829/C9900111561/C9900111561
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: "Only evidence of a BK4829 parts-library entry: QFN-32 4x4mm, 'New Arrivals'; no datasheet link on page"
+- id: S0030
+  title: FCC ID XBPUV-K5 (Quansheng UV-K5) filing page
+  kind: web
+  chips:
+  - bk4819
+  url: https://fcc.report/FCC-ID/XBPUV-K5
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Candidate for internal photos/exhibits; fetch returned HTTP 403, so exhibits not verified and unknown whether chip is named
+- id: S0031
+  title: FCC ID XBPTK11 (Quansheng) filing page
+  kind: web
+  chips:
+  - bk4819
+  url: https://fccid.io/XBPTK11
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Has Internal Photos PDF per search snippet; HTTP 403 on fetch; chip NOT confirmed as BK4819/BK4829 (low confidence)
+- id: S0032
+  title: Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9 (schematic/PCB repo)
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Reverse-engineered schematic, PCB design files, 3D renders for UV-K5 V1.4; file names inside not enumerated (repo page not fetched)
+- id: S0033
+  title: Quansheng_UV-K5_PCB_R51-V1.4 (PCB photos repo)
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: High-res layer photos of sanded PCB (JPG folders); no PDFs
+- id: S0034
+  title: 101010.pl UVK5 tag page (links machine-translated BK4819 app note)
+  kind: web
+  chips:
+  - bk4819
+  url: https://101010.pl/tags/uvk5
+  license: unknown
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: Per search summary, a post links a machine-translated BK4819 programming app note (Chinese original 2021) hosted at prkele.prk.tky.fi; fetch gave no links, host not resolved; needs manual check
+- id: S0035
+  title: G0FTD Quansheng pages (claims BK4819 datasheet in resources)
+  kind: web
+  chips:
+  - bk4819
+  url: https://sites.google.com/view/andy-g0ftd/quansheng-uv5r-ht
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Search snippet says datasheet in resources area; fetch 404 (sibling page https://sites.google.com/view/andy-g0ftd/quansheng-v3-dondji-fw also seen); qsl.net g0ftd tree not enumerated
+- id: S0036
+  title: hampager.de UV-K5 wiki page
+  kind: web
+  chips:
+  - bk4819
+  url: https://hampager.de/dokuwiki/doku.php?id=uvk5
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Notes on BK4819 filters/pre-emphasis limits for data modes; not a datasheet; not fetched
+- id: S0037
+  title: 2ftg/UVK5_reversing — Reverse engineered UV-K5 schematics
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/2ftg/UVK5_reversing
+  license: CC0-1.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Reverse engineered UV-K5 schematics; 1 code-search queries hit, e.g. RX_path_sch.kicad_sch, TX_chain_sch.kicad_sch
+- id: S0038
+  title: 4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 12 code-search queries hit, e.g. archive/builds/build_id-f198c1c/build_id-f198c1c.final/App/driver/bk4829.c
+- id: S0039
+  title: 999-fl/TD-H3-Plus — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/999-fl/TD-H3-Plus
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. README.md
+- id: S0040
+  title: agrif/uvk5-rust — Rust on the Quansheng UV-K5 Radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/agrif/uvk5-rust
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Rust on the Quansheng UV-K5 Radio; 5 code-search queries hit, e.g. bk4819/Cargo.toml, bk4819/src/doc_table.rs
+- id: S0041
+  title: aklofas/kicad-happy-testharness — Test harness for kicad-happy skills and analyzers
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/aklofas/kicad-happy-testharness
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Test harness for kicad-happy skills and analyzers; 5 code-search queries hit, e.g. reference/findasifrahman/pcb_kicad_rf_scom_bk48_v3/sicomm_slaveboard_BK4819_v2/assertions/emc/sicomm_slaveboard_BK4819_v2.kicad_sch.json, reference/findasifrahman/pcb_kicad_rf_scom_bk48_v3/sicomm_slaveboard_BK4819_v2/
+- id: S0042
+  title: Alexuresp/PUNKTRACKER_2.5 — PUNKTRACKER 2.5 firmware for Quansheng UV-K5 with AFC Doppler tracking
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Alexuresp/PUNKTRACKER_2.5
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: PUNKTRACKER 2.5 firmware for Quansheng UV-K5 with AFC Doppler tracking; 12 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0043
+  title: amoxu/Baofeng-UV-5RM-5RH-RE — Reverse Engineering of Baofeng UV-5RM/UV-5RH
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/amoxu/Baofeng-UV-5RM-5RH-RE
+  license: BSD-3-Clause
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Reverse Engineering of Baofeng UV-5RM/UV-5RH; 4 code-search queries hit, e.g. README.md
+- id: S0044
+  title: angelllive/uv-k5-v2-fagci-port — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/angelllive/uv-k5-v2-fagci-port
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 9 code-search queries hit, e.g. bus/bk4819-bus.c, bus/bk4819-bus.h
+- id: S0045
+  title: armel/armel.github.io — A personal & experimental Jekyll blog from Armel FAUVEAU.
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/armel/armel.github.io
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A personal & experimental Jekyll blog from Armel FAUVEAU.; 5 code-search queries hit, e.g. flash-map/flash-map.js, manual/pages/Menu.md
+- id: S0046
+  title: armel/k1-teardown — Quansheng K1 teardown and analysis
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/armel/k1-teardown
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng K1 teardown and analysis; 5 code-search queries hit, e.g. openocd/fw_function_map.txt
+- id: S0047
+  title: armel/uv-k5-chirp-driver — Quansheng UV-K5 radio CHIRP driver for F4HWN firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/armel/uv-k5-chirp-driver
+  license: CC-BY-SA-4.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng UV-K5 radio CHIRP driver for F4HWN firmware; 2 code-search queries hit, e.g. archive/uvk5_egzumer_f4hwn.py, archive/uvk5_egzumer_f4hwn_fr.py
+- id: S0048
+  title: arodland/radtel950-sotto — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/arodland/radtel950-sotto
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 7 code-search queries hit, e.g. Makefile, README.md
+- id: S0049
+  title: atsunatsu/linear-k6-ft4 — FT4-first linear satellite control bridge and serial capture tooling f
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/atsunatsu/linear-k6-ft4
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: FT4-first linear satellite control bridge and serial capture tooling for CEC/DigiManager.; 6 code-search queries hit, e.g. uvk5cec-0.3q/driver/bk4819.h
+- id: S0050
+  title: BB-KING777/uv-k5-ja — uv-k5 quansheng si4732 firmware japanese
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/BB-KING777/uv-k5-ja
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: uv-k5 quansheng si4732 firmware japanese; 22 code-search queries hit, e.g. App/driver/bk4819.c, App/driver/bk4819.h
+- id: S0051
+  title: bcanata/uv-k5-firmware-ta1js — TA1JS APRS edition of the Quansheng UV-K5/K6/5R firmware — self-contai
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/bcanata/uv-k5-firmware-ta1js
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: TA1JS APRS edition of the Quansheng UV-K5/K6/5R firmware — self-contained APRS station (Bell 202 TX/RX + messa; 21 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0052
+  title: bg7nzl/uv-k5-v1-firmware — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/bg7nzl/uv-k5-v1-firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 14 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0053
+  title: Brico-Hams/Radio-Web-install — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/Brico-Hams/Radio-Web-install
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 6 code-search queries hit, e.g. ayuda-atlas-uv-k5-v3.de.html, ayuda-atlas-uv-k5-v3.en.html
+- id: S0054
+  title: 'byt3n33dl3/BrutalHookExec — Playing with WPA frequency sessions framworks, check-lists of customs '
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/byt3n33dl3/BrutalHookExec
+  license: ISC
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Playing with WPA frequency sessions framworks, check-lists of customs firmware and intensity of RF.; 17 code-search queries hit, e.g. lib/driver/bk4819-regs.h, lib/driver/bk4819.c
+- id: S0055
+  title: cdomotor-g/atlas — Centralised projects management tool
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/cdomotor-g/atlas
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Centralised projects management tool; 2 code-search queries hit, e.g. data/fallback/quansheng-v1.json
+- id: S0056
+  title: cdomotor-g/quansheng_alert — Firmware repo for quansheng hand-held radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/cdomotor-g/quansheng_alert
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware repo for quansheng hand-held radio; 7 code-search queries hit, e.g. driver/bk4819.c
+- id: S0057
+  title: cdomotor-g/quansheng_alert_ALL — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/cdomotor-g/quansheng_alert_ALL
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. docs/index.html
+- id: S0058
+  title: 'Chicago-Offline/codeplugger — Programming a radio should be a build, not a CPS session. codeplugger '
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Chicago-Offline/codeplugger
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Programming a radio should be a build, not a CPS session. codeplugger combines shared RF facts with your versi; 2 code-search queries hit, e.g. radios/quansheng_uvk5_f4hwn/capabilities.json
+- id: S0059
+  title: Dennisman219/cfw — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Dennisman219/cfw
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 5 code-search queries hit, e.g. platforms/uv-k1-k5v3/3_hardware/BK4819.cpp, platforms/uv-k1-k5v3/3_hardware/BK4819.h
+- id: S0060
+  title: 'dfrederick15/dm32uv-firmware-map — Static map of the Baofeng DM-32UV stock firmware DM32.NRF.01.049: memo'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/dfrederick15/dm32uv-firmware-map
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Static map of the Baofeng DM-32UV stock firmware DM32.NRF.01.049: memory layout, functions, hardware, menus, c; 2 code-search queries hit, e.g. docs/firmware-notes.md, tables/labels.csv'
+- id: S0061
+  title: Dim0s/quansheng-UV-K5v3-K1-firmware-pack — сборник прошивок для раций quansheng UV K5v3 и K1
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/Dim0s/quansheng-UV-K5v3-K1-firmware-pack
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: сборник прошивок для раций quansheng UV K5v3 и K1; 7 code-search queries hit, e.g. BD1AHN/f4hwn.fusion.chirp.v5.8.0.py, Brass/v2.0/brass.k1-k5v3.chirp.v2.0.py
+- id: S0062
+  title: dkxce/Quansheng-UV-K5 — Quansheng UV-K5
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/dkxce/Quansheng-UV-K5
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng UV-K5; 19 code-search queries hit, e.g. Firmwares_Spectrum_Scanner_II/dkxce_river_v0.3.6/driver/bk4819-regs.h, Firmwares_Spectrum_Scanner_II/dkxce_river_v0.3.6/driver/bk4819.c
+- id: S0063
+  title: 'dobrishinov/uvk1-kchat-suite — KChat, KLink and KRelay: text messaging, link checks and a one-hop rel'
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/dobrishinov/uvk1-kchat-suite
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'KChat, KLink and KRelay: text messaging, link checks and a one-hop relay between Quansheng UV-K1 / UV-K5 V3 ra; 7 code-search queries hit, e.g. kchat/NOTES.md, kchat/README.md'
+- id: S0064
+  title: donttellmeimcute/DM32-nxdn-p25 — Open25-DM32 multimode firmware (FM, DMR, P25, NXDN, ysf) for the Baofe
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/donttellmeimcute/DM32-nxdn-p25
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Open25-DM32 multimode firmware (FM, DMR, P25, NXDN, ysf) for the Baofeng DM-32UV — Motorola talk permit, pink ; 3 code-search queries hit, e.g. docs/monitor-scan-cw.md, docs/nxdn-modem.md
+- id: S0065
+  title: donttellmeimcute/Radtel-rt-1000-pro — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/donttellmeimcute/Radtel-rt-1000-pro
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 4 code-search queries hit, e.g. firmware/include/bk4819.h
+- id: S0066
+  title: 'dosei/uvk1-japanese — Receive-only, Japanese-localized firmware for Quansheng UV-K1 / UV-K5 '
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/dosei/uvk1-japanese
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Receive-only, Japanese-localized firmware for Quansheng UV-K1 / UV-K5 V3 (based on F4HWN Fusion) / UV-K1 受信専用・; 21 code-search queries hit, e.g. App/driver/bk4829.c
+- id: S0067
+  title: 'downwithbgp/scan-01 — Scan 01: An easy way to scan radio'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/downwithbgp/scan-01
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Scan 01: An easy way to scan radio; 2 code-search queries hit, e.g. README.md, utils/main.cpp'
+- id: S0068
+  title: dusansimic/k5core — Universal firmware base for Quansheng UV-K5/K1 family.
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/dusansimic/k5core
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Universal firmware base for Quansheng UV-K5/K1 family.; 17 code-search queries hit, e.g. core/drivers/bk4819.c, docs/research/19-5tone-bk4819.md
+- id: S0069
+  title: dusansimic/rt470x-custom-firmware — Custom firmware for Radtel RT-470X handheld transciever.
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/dusansimic/rt470x-custom-firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Custom firmware for Radtel RT-470X handheld transciever.; 11 code-search queries hit, e.g. core/drivers/bk4819.c
+- id: S0070
+  title: dusansimic/rt470x-firmware — original Radtel RT-470X firmware decompiled and analyzed for future cu
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/dusansimic/rt470x-firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: original Radtel RT-470X firmware decompiled and analyzed for future custom firmware implementations; 4 code-search queries hit, e.g. docs/bk4819-regwrites.md, docs/bk4819.md
+- id: S0071
+  title: EthanYan6/Mangosteen — 泉盛uvk1、uvk6 v3版固件。UI全部重新设计。主页卡片式，提醒、设置弹窗式。全中文，有拼音输入法，有短信功能（可发中文），独创Yan
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/EthanYan6/Mangosteen
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 泉盛uvk1、uvk6 v3版固件。UI全部重新设计。主页卡片式，提醒、设置弹窗式。全中文，有拼音输入法，有短信功能（可发中文），独创Yan ID，可以直接发送呼号，不再需要MDC1200那样先发id，再靠通讯录解析。; 26 code-search queries hit, e.g. App/driver/bk4819-regs.h, App/driver/bk4819.c
+- id: S0072
+  title: EthanYan6/s0v4-r7 — 基于俄罗斯fagci的s0v4开发，添加了仿摩托罗拉R7的主页面，适用于老款的泉盛UVK6
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/EthanYan6/s0v4-r7
+  license: unknown
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 基于俄罗斯fagci的s0v4开发，添加了仿摩托罗拉R7的主页面，适用于老款的泉盛UVK6; 13 code-search queries hit, e.g. src/driver/bk4819-regs.h, src/driver/bk4819.c
+- id: S0073
+  title: EthanYan6/Syrup — 基于F4HWN5.9.0二次开发。UI全部重新设计，首页接收与发射有特殊动画，收音机页面添加频谱EQ图。汉化中文固件，有中文输入法。有cw练
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/EthanYan6/Syrup
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 基于F4HWN5.9.0二次开发。UI全部重新设计，首页接收与发射有特殊动画，收音机页面添加频谱EQ图。汉化中文固件，有中文输入法。有cw练习器。; 18 code-search queries hit, e.g. App/driver/bk4819.h, App/driver/bk4829.c
+- id: S0074
+  title: F6CYK/uvk5-cw — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/F6CYK/uvk5-cw
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 3 code-search queries hit, e.g. driver/bk4819.c
+- id: S0075
+  title: fagci/hawk5 — R3s0v4
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/hawk5
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: R3s0v4; 17 code-search queries hit, e.g. src/driver/bk4819-regs.h, src/driver/bk4819.c
+- id: S0076
+  title: fagci/k1-fw — Firmware for K1 and K5/v3
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/fagci/k1-fw
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware for K1 and K5/v3; 21 code-search queries hit, e.g. src/driver/bk4819-regs.h, src/driver/bk4829.c
+- id: S0077
+  title: fagci/k1-scaner — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/fagci/k1-scaner
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 15 code-search queries hit, e.g. src/driver/bk4829.c, src/driver/bk4829.h
+- id: S0078
+  title: fagci/quansheng-uv-k5-fazotron-fw — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/quansheng-uv-k5-fazotron-fw
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 6 code-search queries hit, e.g. src/driver/bk4819-regs.hpp, src/driver/bk4819.cpp
+- id: S0079
+  title: fagci/rt860-fw — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/rt860-fw
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 3 code-search queries hit, e.g. info/legacy/bk4819/Makefile
+- id: S0080
+  title: fagci/rt880-fw — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/fagci/rt880-fw
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 6 code-search queries hit, e.g. src/driver/bk4819.cpp, src/driver/bk4819.h
+- id: S0081
+  title: fagci/uv-k5-firmware-fagci-mod — OSFW based on https://github.com/DualTachyon/uv-k5-firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/uv-k5-firmware-fagci-mod
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: OSFW based on https://github.com/DualTachyon/uv-k5-firmware; 17 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0082
+  title: fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN — Fused CEC with F4HWN for the UV-K5 V3 and the UV-K1
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Fused CEC with F4HWN for the UV-K5 V3 and the UV-K1; 9 code-search queries hit, e.g. App/CMakeLists.txt, App/apps/beam/beam_app.c
+- id: S0083
+  title: "FerriteFW/docs — Ferrite's manual: the specification, rule by rule"
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/FerriteFW/docs
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: "Ferrite's manual: the specification, rule by rule; 3 code-search queries hit, e.g. manual/12-squelch.md, manual/18-vox-mic.md"
+- id: S0084
+  title: 'FerriteFW/ferrite — Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyF'
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/FerriteFW/ferrite
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial); 14 code-search queries hit, e.g. drivers/bk4829/Cargo.toml, drivers/bk4829/src/lib.rs'
+- id: S0085
+  title: findasifrahman/pcb_kicad_rf_scom_bk48_v3 — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/findasifrahman/pcb_kicad_rf_scom_bk48_v3
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 4 code-search queries hit, e.g. PCB_sicomm_bk4819.kicad_sch, jlcpcb/gerber/sicomm_slaveboard_BK4819_v2-EdgeCuts.gbr
+- id: S0086
+  title: gabizro/opensheng — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/gabizro/opensheng
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 3 code-search queries hit, e.g. inc/bk4819.h, src/bk4819.c
+- id: S0087
+  title: gabizro/uv-k5-firmware-custom — A customized version of https://github.com/DualTachyon/uv-k5-firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/gabizro/uv-k5-firmware-custom
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A customized version of https://github.com/DualTachyon/uv-k5-firmware; 13 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0088
+  title: 'galenoferreira/cyndaquil — Cyndaquil: unofficial fork of Ferrite, firmware for the Radtel RT-950 '
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/galenoferreira/cyndaquil
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Cyndaquil: unofficial fork of Ferrite, firmware for the Radtel RT-950 Pro (noncommercial, PolyForm NC 1.0.0); 11 code-search queries hit, e.g. drivers/bk4829/Cargo.toml, drivers/bk4829/src/lib.rs'
+- id: S0089
+  title: gaozichen2012/tp69-lvgl — ec100y open with lvgl
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/gaozichen2012/tp69-lvgl
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: ec100y open with lvgl; 5 code-search queries hit, e.g. bk4819.c, bk4819.h
+- id: S0090
+  title: gartnl/myuv5r — personal variant on v0.20.1 by egzumer
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/gartnl/myuv5r
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: personal variant on v0.20.1 by egzumer; 16 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0091
+  title: geograms/geogram-k5 — Connecting the Quangsheng UV-K5 to the geogram platform
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/geograms/geogram-k5
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Connecting the Quangsheng UV-K5 to the geogram platform; 1 code-search queries hit, e.g. utils/main.cpp
+- id: S0092
+  title: geovannyAvelar/landell — An emulator for the Quansheng UV-K5 handheld radio, written in C.
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/geovannyAvelar/landell
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: An emulator for the Quansheng UV-K5 handheld radio, written in C.; 7 code-search queries hit, e.g. src/DP32G030/bk4819.c
+- id: S0093
+  title: gjdothard/DM32Plus — DM32Plus firmware and codeplug editor, an offshoot of RadioFoundry.
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/gjdothard/DM32Plus
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: DM32Plus firmware and codeplug editor, an offshoot of RadioFoundry.; 3 code-search queries hit, e.g. docs/spec/radios.md, tools/generic_allow.txt
+- id: S0094
+  title: Gogu-Qs/UV-K5-Gogufw-Lite — UV-K5 port of GOGUFW Messenger for UV-K1. Focused on reliable messagin
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Gogu-Qs/UV-K5-Gogufw-Lite
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 port of GOGUFW Messenger for UV-K1. Focused on reliable messaging, ACK handling and Range Check rather t; 16 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0095
+  title: 'guanzi008/uv-k10pro-firmware — Independent experimental Quansheng UV-K10 Pro firmware: PY32F071 bring'
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/guanzi008/uv-k10pro-firmware
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Independent experimental Quansheng UV-K10 Pro firmware: PY32F071 bring-up, read-only hardware diagnostics, and; 14 code-search queries hit, e.g. v7/board/bk4829.c'
+- id: S0096
+  title: Hertzz58/Radtel-RT950-Pro-Firmware — Bare metal firmware for the Radtel RT950 Pro
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/Hertzz58/Radtel-RT950-Pro-Firmware
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Bare metal firmware for the Radtel RT950 Pro; 10 code-search queries hit, e.g. include/drivers/bk4829.h, src/drivers/bk4829.c
+- id: S0097
+  title: HX-Wrdzgzs/uv-k5-losehu132-wrdzgzs — LOSEHU132 UV-K5/UV-K6 自定义固件，集成中文功能、可复核构建产物与全国中继数据协作规划。
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/HX-Wrdzgzs/uv-k5-losehu132-wrdzgzs
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: LOSEHU132 UV-K5/UV-K6 自定义固件，集成中文功能、可复核构建产物与全国中继数据协作规划。; 15 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0098
+  title: hyggx/bahuang-firmware — 八荒固件，泉盛 UV-K6 V3 / UV-K1 / UV-K1(8) (PY32F071) 定制固件。Custom firmware fo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/hyggx/bahuang-firmware
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 八荒固件，泉盛 UV-K6 V3 / UV-K1 / UV-K1(8) (PY32F071) 定制固件。Custom firmware for Quansheng UV-K6 V3 / UV-K1 / UV-K1(8); 19 code-search queries hit, e.g. App/driver/bk4819-regs.h, App/driver/bk4819.c
+- id: S0099
+  title: igimalek/FW-KA52M-K1-K5V3 — Firmware for the UV-K1 with incredible usability. List scanning, bandp
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/igimalek/FW-KA52M-K1-K5V3
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware for the UV-K1 with incredible usability. List scanning, bandpass, spectrum analyzer, multi-select, se; 20 code-search queries hit, e.g. App/driver/bk4819-regs.h, App/driver/bk4819.h
+- id: S0100
+  title: igimalek/FW-SU75-K5V1 — Firmware for the UV-K5 V1 with incredible usability. List scanning, ba
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/igimalek/FW-SU75-K5V1
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware for the UV-K5 V1 with incredible usability. List scanning, bandpass, spectrum analyzer, multi-select,; 17 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0101
+  title: INDIAJULIETVICTOR/BK4819 — Code Library for Arduino system based development tool
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/INDIAJULIETVICTOR/BK4819
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Code Library for Arduino system based development tool; 17 code-search queries hit, e.g. src/BK4819.cpp, src/BK4819.h
+- id: S0102
+  title: IvanMaestroGTR/TrueMDC-9M2RTX-UVK5-Firmware — Based on Losehu Firmware, with extended support on MDC1200 and Fleetsy
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/IvanMaestroGTR/TrueMDC-9M2RTX-UVK5-Firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Based on Losehu Firmware, with extended support on MDC1200 and Fleetsync; 16 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0103
+  title: iz4wna/quansheng-radio-fw — Firmware Quansheng UV K5 Radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/iz4wna/quansheng-radio-fw
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware Quansheng UV K5 Radio; 15 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0104
+  title: ja2izu/25Ja — UV-K1の日本語化のツール公開です。CPSは別のNeonPlugJAを使います
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/ja2izu/25Ja
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: UV-K1の日本語化のツール公開です。CPSは別のNeonPlugJAを使います; 18 code-search queries hit, e.g. App/driver/bk4819-regs.h, App/driver/bk4819.h
+- id: S0105
+  title: jakegarrett13-afk/UV-5R_MINI_RADIO_MOD — Replace firmware for Baofeng UV-5R MINI to include new apps like texti
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/jakegarrett13-afk/UV-5R_MINI_RADIO_MOD
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Replace firmware for Baofeng UV-5R MINI to include new apps like texting and frequency scan. CAUTION: CHIRP wi; 2 code-search queries hit, e.g. fw/native/app_text.h, fw/native/mini_app.c'
+- id: S0106
+  title: jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod — Replace firmware for Baofeng UV-5RM PLUS to include new apps like text
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Replace firmware for Baofeng UV-5RM PLUS to include new apps like texting and spectrum. CAUTION: CHIRP will no; 2 code-search queries hit, e.g. UV-5RM Custom Firmware/firmware-source/src/drivers/fd6818b.rs'
+- id: S0107
+  title: jakegarrett13-afk/UV-5RM-Radio-Mod — Replace firmware for Baofeng UV-5RM to include new apps like texting a
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/jakegarrett13-afk/UV-5RM-Radio-Mod
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Replace firmware for Baofeng UV-5RM to include new apps like texting and spectrum. CAUTION: CHIRP will no long; 5 code-search queries hit, e.g. UV-5RM Custom Firmware/firmware-source/apps/textapp/src/logic.rs, UV-5RM Custom Firmware/firmware-source/src/board/rf.rs'
+- id: S0108
+  title: Jamie793/A36Plus_Radio — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Jamie793/A36Plus_Radio
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 5 code-search queries hit, e.g. Drivers/BK4819/bk4819.c, Drivers/BK4819/bk4819.h
+- id: S0109
+  title: jewelux/quansheng-K5-talking-ardf-rx — K5 Modification foxhunting RX
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/jewelux/quansheng-K5-talking-ardf-rx
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: K5 Modification foxhunting RX; 11 code-search queries hit, e.g. firmware-v1/driver/bk4819.h, firmware-v3/App/driver/bk4819.h
+- id: S0110
+  title: JKI757/C62_Teardown — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/JKI757/C62_Teardown
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 3 code-search queries hit, e.g. README.md, mcu_connections.md
+- id: S0111
+  title: JKI757/radtel-950-pro — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/JKI757/radtel-950-pro
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 9 code-search queries hit, e.g. docs/handover-evidence/source-handover.md, docs/pinout-legacy.md
+- id: S0112
+  title: jsvana/sheng.school — Cheesy school-style site for the Quansheng K1 CW Trainer — learn Morse
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/jsvana/sheng.school
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Cheesy school-style site for the Quansheng K1 CW Trainer — learn Morse on a $20 radio. Live at https://sheng.s; 9 code-search queries hit, e.g. fw/App/driver/bk4819.h, fw/App/driver/bk4829.c
+- id: S0113
+  title: juthomas/Serial-Over-UV-K5 — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/juthomas/Serial-Over-UV-K5
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 2 code-search queries hit, e.g. README.md, utils/main.cpp
+- id: S0114
+  title: k5njm/uv-5rm-research — Baofeng UV-5RM / 5RH custom firmware research, protocol implementation
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/k5njm/uv-5rm-research
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Baofeng UV-5RM / 5RH custom firmware research, protocol implementations (APRS, Horus, RS41), and hardware tear; 11 code-search queries hit, e.g. HAB-TRACKING-APPS.md, HARDWARE.md
+- id: S0115
+  title: K5Quan/Robzyl_K1_ — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/K5Quan/Robzyl_K1_
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 16 code-search queries hit, e.g. App/driver/bk4819.h, App/driver/bk4829.c
+- id: S0116
+  title: Kezii/rQuansheng —  WIP Quansheng UV-K5 grounds-up reimplementation, made in Rust
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Kezii/rQuansheng
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: WIP Quansheng UV-K5 grounds-up reimplementation, made in Rust; 8 code-search queries hit, e.g. cross/bk4819_reg_macros/Cargo.toml, cross/bk4819_reg_macros/src/lib.rs
+- id: S0117
+  title: KO4CGQ/uvstudio-plus — Fork of F4HWN's UV Studio with a CHIRP-style memory editor for Quanshe
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/KO4CGQ/uvstudio-plus
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Fork of F4HWN's UV Studio with a CHIRP-style memory editor for Quansheng UV-K1 / UV-K5 V3 radios running F4HWN; 1 code-search queries hit, e.g. js/memories.js
+- id: S0118
+  title: koocyton/k5-firmware-egzumer-cn — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/koocyton/k5-firmware-egzumer-cn
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 2 code-search queries hit, e.g. README.md, utils/main.cpp
+- id: S0119
+  title: koocyton/koocyton.github.io — koocyton`s blog
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/koocyton/koocyton.github.io
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: koocyton`s blog; 1 code-search queries hit, e.g. public/quansheng-flashtools/app.js
+- id: S0120
+  title: Krzysiek4421/quansheng-v23 — Testowy soft
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Krzysiek4421/quansheng-v23
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Testowy soft; 1 code-search queries hit, e.g. README.md
+- id: S0121
+  title: Krzysiek4421/test — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Krzysiek4421/test
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. utils/main.cpp
+- id: S0122
+  title: kwesthaus/CQham.ru-Quansheng-UV-K5-Mod-for-23cm-1297MHz — Translation/export of forum thread (and attached PCB pictures) that ot
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/kwesthaus/CQham.ru-Quansheng-UV-K5-Mod-for-23cm-1297MHz
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Translation/export of forum thread (and attached PCB pictures) that otherwise requires russian proxy, russian ; 1 code-search queries hit, e.g. README.md
+- id: S0123
+  title: LCiccio/RT-890-firmware-mods-RRL — Firmware modded by IU8RRL forked and modded from https://github.com/OE
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/LCiccio/RT-890-firmware-mods-RRL
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware modded by IU8RRL forked and modded from https://github.com/OEFW-community/RT-890-custom-firmware; 11 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.d
+- id: S0124
+  title: LerwinB/uv-k6v3-aprs — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/LerwinB/uv-k6v3-aprs
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 12 code-search queries hit, e.g. App/driver/bk4819.h, App/driver/bk4829.c
+- id: S0125
+  title: 'limehawk/td-h3-fw — Open firmware for the TIDRADIO TD-H3: a cheap radio that works like th'
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/limehawk/td-h3-fw
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Open firmware for the TIDRADIO TD-H3: a cheap radio that works like the big handhelds. MIT.; 9 code-search queries hit, e.g. fw/bk4819.c'
+- id: S0126
+  title: losehu/UVE5 — 用于UVK5的ESP32S3替换MCU的引导以及应用程序
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/losehu/UVE5
+  license: MIT
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 用于UVK5的ESP32S3替换MCU的引导以及应用程序; 20 code-search queries hit, e.g. src/app/driver/bk4819-regs.h, src/app/driver/bk4819.cpp
+- id: S0127
+  title: losehu/uv-k5-bootloader-custom — a custom bootloader for uv-k5
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/losehu/uv-k5-bootloader-custom
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: a custom bootloader for uv-k5; 2 code-search queries hit, e.g. utils/main.cpp
+- id: S0128
+  title: losehu/uv-k5-firmware-custom — 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/losehu/uv-k5-firmware-custom
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware; 22 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0129
+  title: lsongdev/uvk6-reborn — Experimental fork of Hawk5 for the DP32G030-based Quansheng UV-K6, inc
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/lsongdev/uvk6-reborn
+  license: AGPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Experimental fork of Hawk5 for the DP32G030-based Quansheng UV-K6, including radios modified with SI4732.; 11 code-search queries hit, e.g. src/drivers/bk48x9/bk4829.c
+- id: S0130
+  title: lzh173/UVk6V3-VM — 泉盛k6 V3版本虚拟机
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/lzh173/UVk6V3-VM
+  license: AGPL-3.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 泉盛k6 V3版本虚拟机; 3 code-search queries hit, e.g. docs/ANALYSIS.md, mcu_vm.py
+- id: S0131
+  title: 'M0LTE/quansheng-packet — Packet-only firmware for the Quansheng UV-K5: flat audio path, tuned d'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/M0LTE/quansheng-packet
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Packet-only firmware for the Quansheng UV-K5: flat audio path, tuned deviation and fast turnaround (fork of mo; 10 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h'
+- id: S0132
+  title: machshev/afik — A modular Rust platform for embedded radio firmware, simulation, and p
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/machshev/afik
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A modular Rust platform for embedded radio firmware, simulation, and programming tools.; 13 code-search queries hit, e.g. crates/radio-bk4819/Cargo.toml, crates/radio-bk4819/src/lib.rs
+- id: S0133
+  title: 'MarcBoettinger/uv-k1-k5v3_Doppler — # Doppler 1.0 (overlay app, F4HWN Labs ABI 1 / API 3) - adjusts the fr'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/MarcBoettinger/uv-k1-k5v3_Doppler
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: '# Doppler 1.0 (overlay app, F4HWN Labs ABI 1 / API 3) - adjusts the frequency according to Doppler; 1 code-search queries hit, e.g. README.md'
+- id: S0134
+  title: MCKero6423/uv-k1-k5v3-firmware-custom-v2 — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/MCKero6423/uv-k1-k5v3-firmware-custom-v2
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 3 code-search queries hit, e.g. App/driver/bk4819.c, App/driver/bk4829.c
+- id: S0135
+  title: MCKero6423/uv-k1-k5v3-firmware-cw-sat — UV-K1 / UV-K5 V3 CW firmware with linear satellite transponder support
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/MCKero6423/uv-k1-k5v3-firmware-cw-sat
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K1 / UV-K5 V3 CW firmware with linear satellite transponder support (MAIN RX / SUB TX + inverse Doppler tra; 15 code-search queries hit, e.g. App/driver/bk4819.c, App/driver/bk4819.h
+- id: S0136
+  title: MCKero6423/uv-k5-v3-emulator — QEMU machine for the Puya PY32F071, running Quansheng UV-K5 V3 firmwar
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/MCKero6423/uv-k5-v3-emulator
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: QEMU machine for the Puya PY32F071, running Quansheng UV-K5 V3 firmware on a PC; 12 code-search queries hit, e.g. AGENTS.md, AGENTS.zh-CN.md
+- id: S0137
+  title: 'melihkarakelle/bmks-survival-radio — Survival firmware for the Quansheng UV-K5: ready channel groups, fast '
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/melihkarakelle/bmks-survival-radio
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Survival firmware for the Quansheng UV-K5: ready channel groups, fast scan with skip list, FM radio with backg; 19 code-search queries hit, e.g. firmware/driver/bk4819-regs.h, firmware/driver/bk4819.c'
+- id: S0138
+  title: miramir/uv-k5-firmware — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/miramir/uv-k5-firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 11 code-search queries hit, e.g. src/driver/bk4819-regs.h, src/driver/bk4819.c
+- id: S0139
+  title: mjwgeek/Radtel-RT830-Custom-Firmware — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/mjwgeek/Radtel-RT830-Custom-Firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. README.md
+- id: S0140
+  title: motorello/RT-890-OEFW-more — Radtel RT-890 custom firmware derived from 'OEFW-community' and 'M70CM
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/motorello/RT-890-OEFW-more
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Radtel RT-890 custom firmware derived from 'OEFW-community' and 'M70CM-890' repositories, with some efforts to; 9 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0141
+  title: N76SIX1/UV-K1Series_ApeX-Edition_v7.6.0 — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/N76SIX1/UV-K1Series_ApeX-Edition_v7.6.0
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 23 code-search queries hit, e.g. App/driver/bk4819.h, App/driver/bk4829.c
+- id: S0142
+  title: N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 32 code-search queries hit, e.g. App/driver/bk4829.c, _ref/App__driver__bk4819.c
+- id: S0143
+  title: N7SIX/UV-K5Series_ApeX-Edition_v7.6.0 — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/N7SIX/UV-K5Series_ApeX-Edition_v7.6.0
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 17 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0144
+  title: naizhao/Pilot-Kit-Box-ESP32-P4 — Pilot Kit Box (ESP32-P4 Edition)
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/naizhao/Pilot-Kit-Box-ESP32-P4
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Pilot Kit Box (ESP32-P4 Edition); 8 code-search queries hit, e.g. firmware/main/airband_bk4819.c
+- id: S0145
+  title: naskogb/890-Ruyage — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/naskogb/890-Ruyage
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 9 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0146
+  title: nicodotgit/uv-k5-firmware-custom — This is a fork of F4HWN https://github.com/armel/uv-k5-firmware-custom
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nicodotgit/uv-k5-firmware-custom
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: This is a fork of F4HWN https://github.com/armel/uv-k5-firmware-custom; 14 code-search queries hit, e.g. driver/bk4819.c
+- id: S0147
+  title: nicsure/nicAI950 — AI Generated firmware for the Radtel RT-950-Pro
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/nicsure/nicAI950
+  license: GPL-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: AI Generated firmware for the Radtel RT-950-Pro; 4 code-search queries hit, e.g. README.md, nicAI_RT-950-Pro_Firmware_prompt.txt
+- id: S0148
+  title: nicsure/nicAI950_gcc — AI Generated firmware for the Radtel RT-950 Pro converted to GCC tool-
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/nicsure/nicAI950_gcc
+  license: GPL-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: AI Generated firmware for the Radtel RT-950 Pro converted to GCC tool-chain; 3 code-search queries hit, e.g. README.md, nicAI_RT-950-Pro_Firmware_prompt.txt
+- id: S0149
+  title: nicsure/nicFW880_950_Docs — MD files of the Wiki
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/nicFW880_950_Docs
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: MD files of the Wiki; 1 code-search queries hit, e.g. RMS880.wiki/Advanced-Menu.md
+- id: S0150
+  title: nicsure/nicFW950_BTLE_CAT_Interface — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/nicFW950_BTLE_CAT_Interface
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. index.html
+- id: S0151
+  title: nicsure/QuanshengDock — Allows the Quansheng UV-K5 radio to be controlled by a PC.
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/QuanshengDock
+  license: GPL-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Allows the Quansheng UV-K5 radio to be controlled by a PC.; 1 code-search queries hit, e.g. QuanshengDock/ExtendedVFO/Messenger.xaml.cs
+- id: S0152
+  title: nicsure/TIDStation — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/TIDStation
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. smeter.asm
+- id: S0153
+  title: Nosen92/F4HWN-app-ccir-selcall-decoder — A small app for decoding CCIR 5-tone chirps
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/Nosen92/F4HWN-app-ccir-selcall-decoder
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A small app for decoding CCIR 5-tone chirps; 7 code-search queries hit, e.g. docs/bk4829-findings.md
+- id: S0154
+  title: 'nsnw/uv-k5-aprs — K5-APRS: APRS station firmware for the Quansheng UV-K5 — receive, beac'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nsnw/uv-k5-aprs
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'K5-APRS: APRS station firmware for the Quansheng UV-K5 — receive, beacon, digipeat, messaging and KISS TNC, no; 14 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h'
+- id: S0155
+  title: nsnw/uv-k5-minimal — Minimal firmware for the Quansheng UV-K5
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nsnw/uv-k5-minimal
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Minimal firmware for the Quansheng UV-K5; 12 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0156
+  title: oborisov/attengene — Retrieval-augmented chat over public clinical-genetics knowledge bases
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/oborisov/attengene
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Retrieval-augmented chat over public clinical-genetics knowledge bases (ClinVar, GeneReviews, NephroGenetics).; 2 code-search queries hit, e.g. data/genereviews/GRshortname_NBKid_genesymbol_dzname.txt, data/genereviews/NBKid_shortname_genesymbol.txt
+- id: S0157
+  title: OE3ANC/oe3anc-ht — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/OE3ANC/oe3anc-ht
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 10 code-search queries hit, e.g. drivers/bk4819/CMakeLists.txt, drivers/bk4819/bk4819.h
+- id: S0158
+  title: OneOfEleven/k5prog-win — A windows GUI version of k5prog
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/OneOfEleven/k5prog-win
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A windows GUI version of k5prog; 1 code-search queries hit, e.g. Unit1.h
+- id: S0159
+  title: OpenRTX/OpenRTX — Modular Open Source Radio Firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/OpenRTX/OpenRTX
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Modular Open Source Radio Firmware; 5 code-search queries hit, e.g. AGENTS.md, platform/targets/RT-4D/pinmap.h
+- id: S0160
+  title: OpenRTX/openrtx.github.io — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/OpenRTX/openrtx.github.io
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 4 code-search queries hit, e.g. docRepository.md, hardware/c62.md
+- id: S0161
+  title: ouchmouni/uvk5-1 — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/ouchmouni/uvk5-1
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. utils/main.cpp
+- id: S0162
+  title: P-E-lab/Falcon-firmware-UV-K1-K5v3 — Falcon firmware for UV-K1 / UV-K5 (v3), derived from Sonic and compati
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Falcon firmware for UV-K1 / UV-K5 (v3), derived from Sonic and compatible with F4HWN; 25 code-search queries hit, e.g. sources/runtime/App/driver/bk4819-regs.h, sources/runtime/App/driver/bk4819.h
+- id: S0163
+  title: phdlee/uvk5cec — Adds various experimental features to the uvk5 radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/phdlee/uvk5cec
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Adds various experimental features to the uvk5 radio; 23 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0164
+  title: piotr022/UV_K5_playground — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/piotr022/UV_K5_playground
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 5 code-search queries hit, e.g. libs/k5_uv_system/api.s, libs/k5_uv_system/system.hpp
+- id: S0165
+  title: pskillen/mm9pdy-sdr-workbench — Receive-only RTL-SDR bench for checking what a radio puts on the air
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/pskillen/mm9pdy-sdr-workbench
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Receive-only RTL-SDR bench for checking what a radio puts on the air; 1 code-search queries hit, e.g. README.md
+- id: S0166
+  title: qbs524/BA7IQE.github.io — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/qbs524/BA7IQE.github.io
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. js/profiles/fagci.js, js/smr-joaquim-uv-kx.js
+- id: S0167
+  title: qbs524/uv-k1-k5v3-firmware-custom-main-chn — Chinese version of the F4HWN UV-K1 firmware
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/qbs524/uv-k1-k5v3-firmware-custom-main-chn
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Chinese version of the F4HWN UV-K1 firmware; 19 code-search queries hit, e.g. App/driver/bk4819-regs.h, App/driver/bk4819.c
+- id: S0168
+  title: qrp73/K5TOOL — UV-K5 toolkit utility to read/write EEPROM and flashing firmware for Q
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/qrp73/K5TOOL
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 toolkit utility to read/write EEPROM and flashing firmware for Quansheng UV-K5 and UV-R5 radios; 3 code-search queries hit, e.g. Packets/ReadMe.txt
+- id: S0169
+  title: qshosfw/hermes — Hermes Link, an FSK packet radio protocol targeting limited transceive
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/qshosfw/hermes
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Hermes Link, an FSK packet radio protocol targeting limited transceivers such as the BK4819 in the Quansheng U; 8 code-search queries hit, e.g. src/docs/content/docs/rfc/physical/04-bk4819-registers.mdx
+- id: S0170
+  title: qshosfw/kern — open source firmware platform for Quansheng radios
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/qshosfw/kern
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: open source firmware platform for Quansheng radios; 12 code-search queries hit, e.g. src/drivers/src/bk4829.rs, src/drivers/src/bk4829/af.rs
+- id: S0171
+  title: radio3-network/geogram-k5 — Connecting the Quangsheng UV-K5 to the geogram network
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/radio3-network/geogram-k5
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Connecting the Quangsheng UV-K5 to the geogram network; 2 code-search queries hit, e.g. README.md, utils/main.cpp
+- id: S0172
+  title: radio-devel/rt-4d-calibration-cli — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/radio-devel/rt-4d-calibration-cli
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 2 code-search queries hit, e.g. .config/rt4d_oem_v325.yaml, README.md
+- id: S0173
+  title: 'RadioFoundry/RadioFoundry — Open-source (MIT) multi-mode firmware for DMR radios: one codebase, ma'
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/RadioFoundry/RadioFoundry
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Open-source (MIT) multi-mode firmware for DMR radios: one codebase, many models. Tier II & III DMR, P25, NXDN,; 11 code-search queries hit, e.g. drivers/rf/bk4819/bk4819.c, drivers/rf/bk4819/bk4819.h'
+- id: S0174
+  title: radiosification/dm32-m17 — Firmware for Baofeng DM-32UV that supports transmit and receive of M17
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/radiosification/dm32-m17
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware for Baofeng DM-32UV that supports transmit and receive of M17 digital mode; 1 code-search queries hit, e.g. firmware/boards/dm32/dm32_m17.inc
+- id: S0175
+  title: rafal007111/DM32UV_NRF_01_049_Reverse_Engineering — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/rafal007111/DM32UV_NRF_01_049_Reverse_Engineering
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. docs/RE_NOTES.md, docs/RX_CALL_PATH_ANALYSIS.md
+- id: S0176
+  title: rampa069/nicfw880-manual — Manual de usuario completo para nicFW880 - RT-880/RT-880G firmware (en
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/rampa069/nicfw880-manual
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Manual de usuario completo para nicFW880 - RT-880/RT-880G firmware (english and spanish); 2 code-search queries hit, e.g. posts_temp/release_5.08.01.md
+- id: S0177
+  title: rampa069/RT880-template — Template for RADTEL880 (and RT880G)
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/rampa069/RT880-template
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Template for RADTEL880 (and RT880G); 3 code-search queries hit, e.g. driver/bk4819.d
+- id: S0178
+  title: 'RE3CON/1o11 — Walki Talkie QuanSheng UV-K5/K6/UV-5R Plus Custom Firmware Merge from:'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/1o11
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Walki Talkie QuanSheng UV-K5/K6/UV-5R Plus Custom Firmware Merge from: ▪ @OneOfEleven and ▪ @fagci Mod w. Spec; 13 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h'
+- id: S0179
+  title: 'RE3CON/UV-Kitchen — Quansheng UV-K5, UV-K6, UV-5R Plus Firmware 2.01.31 and 3.00.15 Mods, '
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/UV-Kitchen
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng UV-K5, UV-K6, UV-5R Plus Firmware 2.01.31 and 3.00.15 Mods, Patches written in Python.; 4 code-search queries hit, e.g. v2.01.31_mods/readme.md, v2.01.31_mods/utils/util_051f_ramreader.md
+- id: S0180
+  title: reppad/radtel-rt-890-oefw — Just a playground, see below for project. (forked from DualTachyon/rad
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/reppad/radtel-rt-890-oefw
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Just a playground, see below for project. (forked from DualTachyon/radtel-rt-890-oefw); 5 code-search queries hit, e.g. driver/bk4819.c
+- id: S0181
+  title: reppad/yet-another-uv-k5-11o1-fagci-merge — I just wanted to try to do it myself. No more updates for the moment a
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/reppad/yet-another-uv-k5-11o1-fagci-merge
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: I just wanted to try to do it myself. No more updates for the moment as the firmware is now too big for the ra; 14 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0182
+  title: ricktek954/newchirp — A modern desktop channel editor for amateur and GMRS radios.
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/ricktek954/newchirp
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A modern desktop channel editor for amateur and GMRS radios.; 6 code-search queries hit, e.g. docs/BQ889_PROTOCOL.md, drivers/newchirp_bq889_probe.py
+- id: S0183
+  title: Robby69400/Sonic — K1 FW
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/Robby69400/Sonic
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: K1 FW; 22 code-search queries hit, e.g. App/driver/bk4819-regs.h, App/driver/bk4819.h
+- id: S0184
+  title: robinonsay/cw-message-gateway — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/robinonsay/cw-message-gateway
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. firmware/uv-k1/README.md
+- id: S0185
+  title: rzwcl/K6-LBJ-RX — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/rzwcl/K6-LBJ-RX
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 7 code-search queries hit, e.g. research/lbjrx_v04/K6_BK4819_FIFO_ADAPTER.md, research/tdcsrx_rx03/K6_BK4819_FIFO_ADAPTER.md
+- id: S0186
+  title: SarahRoseLives/DM32Mayhem — HackRF Mayhem Insipired Firmware for the DM32
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/SarahRoseLives/DM32Mayhem
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: HackRF Mayhem Insipired Firmware for the DM32; 6 code-search queries hit, e.g. firmware/drivers/rf/bk4819/bk4819_superhet.h
+- id: S0187
+  title: SarahRoseLives/P32 — P32 Firmware - Professional Radio, Without The Professional Price.
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/SarahRoseLives/P32
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: P32 Firmware - Professional Radio, Without The Professional Price.; 3 code-search queries hit, e.g. docs/spec/radios.md, tools/generic_allow.txt
+- id: S0188
+  title: silenty4ng/uv-k5-firmware-chinese-lts — 基于萝卜固件 117 版的长期支持
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/silenty4ng/uv-k5-firmware-chinese-lts
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: 基于萝卜固件 117 版的长期支持; 21 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0189
+  title: sophiel-meow/bf-5rh-firmware-open — Open re-implementation of the Baofeng UV-5RH firmware
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/sophiel-meow/bf-5rh-firmware-open
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Open re-implementation of the Baofeng UV-5RH firmware; 5 code-search queries hit, e.g. src/board/rf.rs, src/drivers/fd6818b.rs
+- id: S0190
+  title: sophiel-meow/bf-k61-firmware-aura — Open re-implementation of the Baofeng UV-K61 firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/sophiel-meow/bf-k61-firmware-aura
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Open re-implementation of the Baofeng UV-K61 firmware; 2 code-search queries hit, e.g. src/app/mod.rs, src/drivers/fd6818.rs
+- id: S0191
+  title: spm81/MCFW_UV-K5_Open_Source_Firmware — MCFW - Matoz Custom Firmware Based on Fagci OEFW https://github.com/fa
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/spm81/MCFW_UV-K5_Open_Source_Firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: MCFW - Matoz Custom Firmware Based on Fagci OEFW https://github.com/fagci/uv-k5-firmware-fagci-mod and DualTac; 16 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0192
+  title: spm81/Multi-UVTools — QuanSheng UV-K5 (All models) & UV-K1 UVTOOL and more...
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/spm81/Multi-UVTools
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: QuanSheng UV-K5 (All models) & UV-K1 UVTOOL and more...; 1 code-search queries hit, e.g. js/profiles/fagci.js, js/smr-joaquim-uv-kx.js
+- id: S0193
+  title: spm81/Quansheng_UV-K5 — Quansheng UV-K5
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/spm81/Quansheng_UV-K5
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng UV-K5; 2 code-search queries hit, e.g. Software/CHIRP Modules/uvk5_unlimited_fixed_matoz31c.py
+- id: S0194
+  title: sq5bpf/uvk5-reverse-engineering — Efforts to reverse engineer the Quanscheng UV-K5 radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/sq5bpf/uvk5-reverse-engineering
+  license: CC-BY-SA-4.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Efforts to reverse engineer the Quanscheng UV-K5 radio; 2 code-search queries hit, e.g. uvk5.py
+- id: S0195
+  title: 'ssjrocks/talkpod-super-firmware — Replacement firmware for the Talkpod A36SE / A36plus 5 W: new UI, wide'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/ssjrocks/talkpod-super-firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Replacement firmware for the Talkpod A36SE / A36plus 5 W: new UI, wide TX, UV-K5 messaging, POCSAG paging, Mor; 7 code-search queries hit, e.g. Makefile, README.md'
+- id: S0196
+  title: stefanlenselink/H3Plus — Reverse-engineering notes, tools and a firmware patcher for the TIDRAD
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/stefanlenselink/H3Plus
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Reverse-engineering notes, tools and a firmware patcher for the TIDRADIO H3 Plus handheld transceiver; 2 code-search queries hit, e.g. tools/strings.py
+- id: S0197
+  title: 'stefendy-dotcom/NUSA-UVK5-APRS-DIGI-IGATE — Description: APRS digipeater firmware for Quansheng UV-K5 with Bell 20'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/stefendy-dotcom/NUSA-UVK5-APRS-DIGI-IGATE
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Description: APRS digipeater firmware for Quansheng UV-K5 with Bell 202 / AX.25, WIDE2 n-N, hardware-timer TX ; 4 code-search queries hit, e.g. UV-K5 DIGIPEATER/firmware/README.md, UV-K5 GPS APRS TRACKER/README.md'
+- id: S0198
+  title: "suleyman-kaya/asurak — Aksaray Üniversitesi Radyo Amatörleri Kulübü (Radio Amateurs' Club of "
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/suleyman-kaya/asurak
+  license: BSD-2-Clause
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Aksaray Üniversitesi Radyo Amatörleri Kulübü (Radio Amateurs' Club of Aksaray University); 2 code-search queries hit, e.g. firmwares/build/uvmod_kitchen/readme.md, firmwares/build/uvmod_kitchen/src/new_0x051f_handler/readme.md
+- id: S0199
+  title: TA1EEI/f4hwn-uvk5-turkce — F4HWN  Quansheng UV-K5, UV-K5(8) ve UV-5R Plus Cihazları için Türkçe D
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/TA1EEI/f4hwn-uvk5-turkce
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: F4HWN  Quansheng UV-K5, UV-K5(8) ve UV-5R Plus Cihazları için Türkçe Dağıtımı; 1 code-search queries hit, e.g. utils/main.cpp
+- id: S0200
+  title: Tempitor/Tempest — Firmware modification for popular handheld radios.
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Tempitor/Tempest
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware modification for popular handheld radios.; 2 code-search queries hit, e.g. ha1g/src/tools/verify_mon.py
+- id: S0201
+  title: Tokeloshe/vuurwerk-firmware — Custom firmware for the Quansheng UV-K5. Voice-seeking spectrum, adapt
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Tokeloshe/vuurwerk-firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Custom firmware for the Quansheng UV-K5. Voice-seeking spectrum, adaptive squelch, TX compressor, bandscope, a; 25 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0202
+  title: tomaszkuehn/TD-H9-aprs-smartbeacon — Firmware to provide new features for TD-H9 radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/tomaszkuehn/TD-H9-aprs-smartbeacon
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware to provide new features for TD-H9 radio; 1 code-search queries hit, e.g. README.md
+- id: S0203
+  title: Toysoft/phdlee-uvk5cec — https://github.com/phdlee/uvk5cec
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/phdlee-uvk5cec
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: https://github.com/phdlee/uvk5cec; 17 code-search queries hit, e.g. driver/bk4819.c, driver/bk4819.h
+- id: S0204
+  title: Toysoft/Quansheng_UV-K5_Firmware- — https://github.com/amnemonic/Quansheng_UV-K5_Firmware/
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5_Firmware-
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: https://github.com/amnemonic/Quansheng_UV-K5_Firmware/; 1 code-search queries hit, e.g. uvmod_kitchen/readme.md
+- id: S0205
+  title: troilus/lbjradioweb — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/troilus/lbjradioweb
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 2 code-search queries hit, e.g. README.md, js/calibration-fields.js
+- id: S0206
+  title: tschloeter/RT-890 — Fork of OEFW Community's Radtel RT-890 Firmware for RX-only radio scan
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/tschloeter/RT-890
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Fork of OEFW Community's Radtel RT-890 Firmware for RX-only radio scanning applications; 3 code-search queries hit, e.g. driver/bk4819.c
+- id: S0207
+  title: Unstable-Python/OUTPOST — Open-source modular handheld SDR, amateur radio, LoRa mesh, GPS naviga
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/Unstable-Python/OUTPOST
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Open-source modular handheld SDR, amateur radio, LoRa mesh, GPS navigation, and emergency communications platf; 4 code-search queries hit, e.g. hardware/REV-B-BK4819-DATASHEET-REVIEW.md
+- id: S0208
+  title: va3bpf/OpenDMR — Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR r
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/va3bpf/OpenDMR
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR radio; 2 code-search queries hit, e.g. docs/fd6818-registers.md
+- id: S0209
+  title: V-Blackbird/UVK5_8_v2 — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/V-Blackbird/UVK5_8_v2
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 14 code-search queries hit, e.g. App/driver/bk4819.c, App/driver/bk4819.h
+- id: S0210
+  title: VE3XLT/uv-k5-firmware-custom — This is a fork of f4hwn firmware to enable the scramble feature and wh
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/VE3XLT/uv-k5-firmware-custom
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: This is a fork of f4hwn firmware to enable the scramble feature and whatever other tweaks I like; 16 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0211
+  title: 'visionik/c62-analysis — Analysis of the Retevis C62 stock firmware: reports, notes, reconstruc'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/visionik/c62-analysis
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Analysis of the Retevis C62 stock firmware: reports, notes, reconstructed C and tools; 3 code-search queries hit, e.g. README.md, digital-mode-report.md'
+- id: S0212
+  title: voltcraftmakes/td-m11 — TIDradio TD-M11 FRS/GMRS/PMR446 radio
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/voltcraftmakes/td-m11
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: TIDradio TD-M11 FRS/GMRS/PMR446 radio; 1 code-search queries hit, e.g. README.md
+- id: S0213
+  title: wabulutian/uv-k5-firmware-cpeval — A modified Fagci Firmware for evaluating the coprocessor module
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/wabulutian/uv-k5-firmware-cpeval
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: A modified Fagci Firmware for evaluating the coprocessor module; 15 code-search queries hit, e.g. driver/bk4819-regs.h, driver/bk4819.c
+- id: S0214
+  title: wizado7/Radtel950 — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/wizado7/Radtel950
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 9 code-search queries hit, e.g. source/include/drivers/bk4829.h
+- id: S0215
+  title: x3n01d/Delta-Firmware-Custom — Delta-based custom firmware for Quansheng UV-K1 / UV-K5 V3
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/x3n01d/Delta-Firmware-Custom
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Delta-based custom firmware for Quansheng UV-K1 / UV-K5 V3; 8 code-search queries hit, e.g. src/drivers/bsp/bk4819.h
+- id: S0216
+  title: x3n01d/X4N4X-firmware — Custom firmware for Quansheng UV-K1 / UV-K5 V3 (PY32F071), based on F4
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/x3n01d/X4N4X-firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Custom firmware for Quansheng UV-K1 / UV-K5 V3 (PY32F071), based on F4HWN — X4N4X; 20 code-search queries hit, e.g. App/driver/bk4819.c, App/driver/bk4819.h
+- id: S0217
+  title: xsystemgr/RFastic — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/xsystemgr/RFastic
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 6 code-search queries hit, e.g. drivers/bk4819_fsk.c, drivers/bk4819_fsk.h
+- id: S0218
+  title: 'YaziAranea/RT880-UV98-Rust-Firmware — Custom firmware for Radtel RT-880 (RT880) and iRadio UV-98 Plus (UV98 '
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/YaziAranea/RT880-UV98-Rust-Firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Custom firmware for Radtel RT-880 (RT880) and iRadio UV-98 Plus (UV98 Plus), written in Rust. Альтернативная п; 12 code-search queries hit, e.g. FEATURES-NEXT-RU.txt, NEXT-DEEPSEEK-DUAL-RX-RU.txt
+- id: S0219
+  title: YO3GEO/uv-k5-firmware-custom — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/YO3GEO/uv-k5-firmware-custom
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. utils/main.cpp
+- id: S0220
+  title: YO3GEO/uvk6 — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/YO3GEO/uvk6
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 1 code-search queries hit, e.g. utils/main.cpp
+- id: S0221
+  title: zawe2020/closecall — repo
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/zawe2020/closecall
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 2 code-search queries hit, e.g. App/CMakeLists.txt
+- id: S0222
+  title: zendata/quansheng — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/zendata/quansheng
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 3 code-search queries hit, e.g. README.md, radio.c
+- id: S0223
+  title: zylka5/uvstudio — Fork of F4HWN's UV Studio with a CHIRP-style memory editor for Quanshe
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/zylka5/uvstudio
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Fork of F4HWN's UV Studio with a CHIRP-style memory editor for Quansheng UV-K1 / UV-K5 V3 radios running F4HWN; 1 code-search queries hit, e.g. js/memories.js
+- id: S0224
+  title: zz2286/STM32_learn — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/zz2286/STM32_learn
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 4 code-search queries hit, e.g. Demos/F103C8T6_hal-lib_demo/#_Application/BK4819_SPI_#_HAL_GPIO_EXTI_USART_DMA_SPI/Core/Inc/bk4819.h, Demos/F103C8T6_hal-lib_demo/#_Application/BK4819_SPI_#_HAL_GPIO_EXTI_USART_DMA_SPI/MDK-ARM/04_HAL_GPIO_EXTI_USART_DMA_SPI/bk4819.d
+- id: S0225
+  title: DualTachyon/radtel-rt-890-oefw — Radtel RT-890 Open Firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/DualTachyon/radtel-rt-890-oefw
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Radtel RT-890 open firmware (RT-890 uses BK4819); Radtel RT-890 Open Firmware [repo/topic/README discovery; chip relevance unverified]
+- id: S0226
+  title: RE3CON/K5-Wiki — Quansheng Wiki
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/K5-Wiki
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng K5 wiki; Quansheng Wiki [repo/topic/README discovery; chip relevance unverified]
+- id: S0227
+  title: RE3CON/uv-mod — Quansheng UV-K5, UV-K5(8), UV-5R Plus Firmware Patcher, Tools, Mods an
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/uv-mod
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: firmware patcher/tools for UV-K5; Quansheng UV-K5, UV-K5(8), UV-5R Plus Firmware Patcher, Tools, Mods and more.... [repo/topic/README discovery; chip relevance unverified]
+- id: S0228
+  title: sq5bpf/k5emulator — Quansheng UV-K5 emulator
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/sq5bpf/k5emulator
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 emulator; Quansheng UV-K5 emulator [repo/topic/README discovery; chip relevance unverified]
+- id: S0229
+  title: sq5bpf/k5prog — Quansheng UV-K5 EEPROM programmer
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/sq5bpf/k5prog
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 EEPROM programmer; Quansheng UV-K5 EEPROM programmer [repo/topic/README discovery; chip relevance unverified]
+- id: S0230
+  title: armel/tk11-teardown — Quansheng TK11 teardown and analysis
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/armel/tk11-teardown
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Quansheng TK11 teardown and analysis; Quansheng TK11 teardown and analysis [repo/topic/README discovery; chip relevance unverified]
+- id: S0231
+  title: armel/k5_tinkering — Tinkering with the Quansheng UV-K5 HT
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/armel/k5_tinkering
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: tinkering with UV-K5 HT; Tinkering with the Quansheng UV-K5 HT [repo/topic/README discovery; chip relevance unverified]
+- id: S0232
+  title: mdlougheed/DP32G030-Reference-Manual — Machine Translation of the DP32G030 Microcontroller Reference Manual -
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/mdlougheed/DP32G030-Reference-Manual
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: MCU reference manual (host MCU of K5; chip context); Machine Translation of the DP32G030 Microcontroller Reference Manual - as used in Quansheng UV-K5 & K6 Radios [repo/topic/README discovery; chip relevance unverified]
+- id: S0233
+  title: joaquimorg/UV-KX — Open implementation of the Quansheng UV-K5/K6/5R firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/joaquimorg/UV-KX
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: open implementation of UV-K5/K6/5R firmware; Open implementation of the Quansheng UV-K5/K6/5R firmware [repo/topic/README discovery; chip relevance unverified]
+- id: S0234
+  title: mobilinkd/uv-k6-digital-mod — UV-K6 Mods for Digital Modulation
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/mobilinkd/uv-k6-digital-mod
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K6 digital modulation mods (BK4819 modulation hacks); UV-K6 Mods for Digital Modulation [repo/topic/README discovery; chip relevance unverified]
+- id: S0235
+  title: nicsure/nicFW890 — Source for the Radtel RT-890 version of nicFW
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/nicFW890
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-890 nicFW source; Source for the Radtel RT-890 version of nicFW [repo/topic/README discovery; chip relevance unverified]
+- id: S0236
+  title: M7OCM/890-II — Custom firmware for Radtel RT-890 PCB V2.1
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/M7OCM/890-II
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: custom firmware for RT-890 PCB V2.1; Custom firmware for Radtel RT-890 PCB V2.1 [repo/topic/README discovery; chip relevance unverified]
+- id: S0237
+  title: dob963/D10S_K-_2026-11-14 — Advanced standalone Spectrum Analyzer firmware for QuanshengUV-K1 / UV
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/dob963/D10S_K-_2026-11-14
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: spectrum analyzer firmware for UV-K1 / BK4829; Advanced standalone Spectrum Analyzer firmware for QuanshengUV-K1 / UV - K1 (8) V3 PY32F071 / BK4829. [repo/topic/README discovery; chip relevance unverified]
+- id: S0238
+  title: fagci/uvk5-fagci-reborn — Rewritten uv-k5 firmware, except drivers
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/uvk5-fagci-reborn
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: rewritten UV-K5 firmware except drivers; Rewritten uv-k5 firmware, except drivers [repo/topic/README discovery; chip relevance unverified]
+- id: S0239
+  title: fagci/uv-k5-cpp-firmware — Trying to make uv-k5 c++ firmware barebone.
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/uv-k5-cpp-firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: C++ UV-K5 firmware barebone; Trying to make uv-k5 c++ firmware barebone. [repo/topic/README discovery; chip relevance unverified]
+- id: S0240
+  title: whosmatt/uvmod — Web-based firmware patcher for various Quansheng radios
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/whosmatt/uvmod
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: web firmware patcher; Web-based firmware patcher for various Quansheng radios [repo/topic/README discovery; chip relevance unverified]
+- id: S0241
+  title: muzkr/k5_fw1 — Firmware for Quansheng UV-K5/-K6, both V1 & V2
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/muzkr/k5_fw1
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: firmware for UV-K5/K6; Firmware for Quansheng UV-K5/-K6, both V1 & V2 [repo/topic/README discovery; chip relevance unverified]
+- id: S0242
+  title: wabulutian/UVK5-Coprocessor — A coprocessor unit for Quansheng UVK5
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/wabulutian/UVK5-Coprocessor
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: coprocessor unit for UVK5; A coprocessor unit for Quansheng UVK5 [repo/topic/README discovery; chip relevance unverified]
+- id: S0243
+  title: phdlee/cboard-uvk5 — C-Board for UV-K5 - external DSP board firmware (FT8, APRS, and more)
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/phdlee/cboard-uvk5
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: external DSP board firmware; C-Board for UV-K5 - external DSP board firmware (FT8, APRS, and more) [repo/topic/README discovery; chip relevance unverified]
+- id: S0244
+  title: armel/uv-k5-firmware-custom-feat-F4HWN — Quanscheng UV-K5 radio F4HWN firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/armel/uv-k5-firmware-custom-feat-F4HWN
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: F4HWN firmware (UV-K5); Quanscheng UV-K5 radio F4HWN firmware [repo/topic/README discovery; chip relevance unverified]
+- id: S0245
+  title: lishuangtong/SpectrumLink — UV-K1/K1(8) 64-point RSSI spectrum dashboard with Web Serial, SDR-styl
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/lishuangtong/SpectrumLink
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K1 RSSI spectrum dashboard (BK4829 RSSI); UV-K1/K1(8) 64-point RSSI spectrum dashboard with Web Serial, SDR-style waterfall, 3D history and ADS-B visual [repo/topic/README discovery; chip relevance unverified]
+- id: S0246
+  title: SP9TKN/quansheng-descrambler — Quansheng UV-K5 voice scrambler (inversion) descrambler with automatic
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/SP9TKN/quansheng-descrambler
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: voice scrambler descrambler/POCSAG; Quansheng UV-K5 voice scrambler (inversion) descrambler with automatic tone detection + POCSAG decoder, Window [repo/topic/README discovery; chip relevance unverified]
+- id: S0247
+  title: cnt7/BAOFENG-UV-K6-Firmware — BAOFENG-UV-K6_RADIO-Open_Source_Firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/cnt7/BAOFENG-UV-K6-Firmware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: open source firmware UV-K6; BAOFENG-UV-K6_RADIO-Open_Source_Firmware [repo/topic/README discovery; chip relevance unverified]
+- id: S0248
+  title: fagci/s0v4 — r3r3b0rn =D
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/s0v4
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: issue about BK4819_GetRSSI and open squelch; fagci firmware; r3r3b0rn =D [repo/topic/README discovery; chip relevance unverified]
+- id: S0249
+  title: tcarwash/flux_radio — Alternative Firmware For B-Chip Baofeng K6, based on Aura
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/tcarwash/flux_radio
+  license: MIT
+  lang: en
+  status: candidate
+  wayback: null
+  notes: issues on FD6818B (BK4819-compatible) TX FIFO/REG40 deviation; Alternative Firmware For B-Chip Baofeng K6, based on Aura [repo/topic/README discovery; chip relevance unverified]
+- id: S0250
+  title: assyr1an/Quansheng_UV-K5_Firmware_AKIRA — Custom firmware for the Quansheng UV-K5 — authenticated encrypted radi
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/assyr1an/Quansheng_UV-K5_Firmware_AKIRA
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: custom UV-K5 firmware (topic bk4819); Custom firmware for the Quansheng UV-K5 — authenticated encrypted radio-to-radio messaging (RFC 8439 ChaCha20- [repo/topic/README discovery; chip relevance unverified]
+- id: S0251
+  title: rebezhir/openquack — Сугубо русскоязычный проект открытого ПО для Quansheng UV-K5, UV-K5(8)
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/rebezhir/openquack
+  license: Apache-2.0
+  lang: en
+  parent: S0081
+  status: candidate
+  wayback: null
+  notes: README link in egzumer/kamilsss655; Сугубо русскоязычный проект открытого ПО для Quansheng UV-K5, UV-K5(8), UV-5R PLUS, UV-K6 / This project is ON [repo/topic/README discovery; chip relevance unverified]
+- id: S0252
+  title: qshosfw/matoz — CFW based on Matoz, Fagci, DualTachyon
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/qshosfw/matoz
+  license: Apache-2.0
+  lang: en
+  parent: S0191
+  status: candidate
+  wayback: null
+  notes: README link; CFW based on Matoz, Fagci, DualTachyon [repo/topic/README discovery; chip relevance unverified]
+- id: S0253
+  title: losehu/uv-k5-firmware-chinese — 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/losehu/uv-k5-firmware-chinese
+  license: Apache-2.0
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: README link; 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware [repo/topic/README discovery; chip relevance unverified]
+- id: S0254
+  title: kamilsss655/uvk5-chirp-driver — Quanscheng UV-K5 radio CHIRP driver
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/kamilsss655/uvk5-chirp-driver
+  license: CC-BY-SA-4.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'README link; CHIRP driver; Quanscheng UV-K5 radio CHIRP driver [repo/topic/README discovery; chip relevance unverified] [parent hint: https://github.com/egzumer/uvk5-chirp-driver]'
+- id: S0255
+  title: kamilsss655/ESPRI — ESPRI (ESP Radio Interface) project providing extended functionalities
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/kamilsss655/ESPRI
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: README link; ESP radio interface; ESPRI (ESP Radio Interface) project providing extended functionalities to ham radios [repo/topic/README discovery; chip relevance unverified]
+- id: S0256
+  title: 'FerriteFW/console — Ferrite Console: install, update and program a radio running Ferrite ('
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/FerriteFW/console
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'README link of ferrite; Ferrite Console: install, update and program a radio running Ferrite (macOS, Linux, Windows, browser) [repo/topic/README discovery; chip relevance unverified]'
+- id: S0257
+  title: joaquimorg/uv-k5-firmware-custom — This is a fork of Egzumer https://github.com/egzumer/uv-k5-firmware-cu
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/joaquimorg/uv-k5-firmware-custom
+  license: Apache-2.0
+  lang: en
+  parent: S0004
+  status: candidate
+  wayback: null
+  notes: README link; This is a fork of Egzumer https://github.com/egzumer/uv-k5-firmware-custom [repo/topic/README discovery; chip relevance unverified]
+- id: S0258
+  title: ludwich66/Quansheng_UV-K5_Wiki — Quansheng UV-K5 Firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki
+  license: unknown
+  lang: en
+  parent: S0007
+  status: candidate
+  wayback: null
+  notes: README link wiki; Quansheng UV-K5 Firmware [repo/topic/README discovery; chip relevance unverified]
+- id: S0259
+  title: piotr022/k5prog — Quansheng UV-K5 EEPROM programmer
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/piotr022/k5prog
+  license: GPL-3.0
+  lang: en
+  parent: S0229
+  status: candidate
+  wayback: null
+  notes: README link; Quansheng UV-K5 EEPROM programmer [repo/topic/README discovery; chip relevance unverified]
+- id: S0260
+  title: fagci/qs-uvk5-firmware-modder — Quansheng UV-K5 firmware encoder/decoder
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/qs-uvk5-firmware-modder
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: firmware encoder/decoder; Quansheng UV-K5 firmware encoder/decoder [repo/topic/README discovery; chip relevance unverified]
+- id: S0261
+  title: RD2W/rustsheng — Cross-platform Rust CLI to read/write EEPROM and flash firmware on Qua
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/RD2W/rustsheng
+  license: GPL-3.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Rust CLI EEPROM/flash; Cross-platform Rust CLI to read/write EEPROM and flash firmware on Quansheng UV-K5 radios over serial. [repo/topic/README discovery; chip relevance unverified]
+- id: S0262
+  title: muzkr/ichi — Bootloader Updater for Quansheng UV-K5 (V3) and Variants
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/muzkr/ichi
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: bootloader updater; Bootloader Updater for Quansheng UV-K5 (V3) and Variants [repo/topic/README discovery; chip relevance unverified]
+- id: S0263
+  title: muzkr/moto — Modern Bootloader for Quansheng UV-K5 (V3) and Variants
+  kind: code
+  chips:
+  - bk4819
+  - bk4829
+  url: https://github.com/muzkr/moto
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: bootloader; Modern Bootloader for Quansheng UV-K5 (V3) and Variants [repo/topic/README discovery; chip relevance unverified]
+- id: S0264
+  title: je1rav/UV-K5_upconverter — repo
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/je1rav/UV-K5_upconverter
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: HF upconverter [repo/topic/README discovery; chip relevance unverified]
+- id: S0265
+  title: xawen RT-890 custom firmware
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/xawen/RT-890-custom-firmware
+  license: Apache-2.0 (OEFW base)
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-890 fork of OEFW; AT32F421 config header
+- id: S0266
+  title: M7OCM 890
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/M7OCM/890
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-890 PCB 2.0 custom firmware; BK4819 GPIO0->GPIO3 pin change noted across revisions
+- id: S0267
+  title: M7OCM mono890
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/M7OCM/mono890
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-890 custom firmware reducing LCD RF interference
+- id: S0268
+  title: omegatee RT-890 APRS GPS
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/omegatee/RT-890-APRS-GPS-Feat
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-890 fork adding APRS/GPS
+- id: S0269
+  title: gmtii RT-890 custom firmware (OEFW community)
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/OEFW-community/RT-890-custom-firmware
+  license: Apache-2.0
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-890 community fork
+- id: S0270
+  title: Radtel RT-880 development (AllStarLink)
+  kind: forum
+  chips:
+  - bk4819
+  url: https://community.allstarlink.org/t/radtel-rt-880-development/23813
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-880/RT-880G/iRadio UV-98 Pro custom firmware work; chip not confirmed in snippet
+- id: S0271
+  title: RadioReference RT-880 thread
+  kind: forum
+  chips:
+  - bk4819
+  url: https://forums.radioreference.com/threads/radtel-rt-880.487798/page-2
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RT-880 firmware/CPS discussion; chip claim unverified
+- id: S0272
+  title: Radtel RT-950 Pro Ferrite firmware article
+  kind: web
+  chips:
+  - bk4829
+  url: https://hamradio.my/ferrite-firmware-radtel-rt-950-pro/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'RT-950 Pro: dual BK4829 + SI4732 + AT32F403A, Rust firmware'
+- id: S0273
+  title: GOGUFW UV-K1 Messenger article
+  kind: web
+  chips:
+  - bk4829
+  url: https://hamradio.my/gogufw-uv-k1-messenger-quansheng-text-messaging-firmware/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K1 and UV-K5 V3 = PY32F071 + BK4829; K5 V1/V2 = BK4819
+- id: S0274
+  title: Gogu-Qs GOGUFW UV-K1 Messenger
+  kind: code
+  chips:
+  - bk4829
+  url: https://github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K1/K5 V3 messenger firmware (Quansheng, for variant record)
+- id: S0275
+  title: Beken BK4829 datasheet
+  kind: pdf
+  chips:
+  - bk4829
+  url: https://offer-product.oss-cn-beijing.aliyuncs.com/product/offer/attachment/4244365270/file/subPdf_780851_345626_20240325-175332196.pdf
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4829 datasheet v1.0
+- id: S0276
+  title: 'AKL Radio: Know more about BK4829'
+  kind: web
+  chips:
+  - bk4829
+  - bk4819
+  url: https://www.aklradio.com/know-more-about-radio-chipset-bk4829
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Generic chip description, no models named
+- id: S0277
+  title: pkkshadow UV-5RM-Radio-Mod
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/pkkshadow/UV-5RM-Radio-Mod
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-5RM/5RHBK custom firmware with texting/spectrum
+- id: S0278
+  title: Retevis C62 TETRA article (RTL-SDR.com)
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.rtl-sdr.com/decoding-tetra-voice-on-a-retevis-c62-handheld-with-custom-openrtx-firmware/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: C62 uses BK4819 per article; MCU CSK6011B
+- id: S0279
+  title: 'M17 Project: Retevis C62 OpenRTX port'
+  kind: web
+  chips:
+  - bk4819
+  url: https://m17project.org/2026/08/05/retevis-c62-openrtx-port-and-the-cskburn-update/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: C62 OpenRTX port, cskburn flashing
+- id: S0280
+  title: Retevis RA89 review
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.radioranked.com/radios/retevis-ra89
+  lang: en
+  status: candidate
+  wayback: null
+  notes: RA89 described as UV-K5 rebadge with BK4819 (claim)
+- id: S0281
+  title: OpenEmbed MeshWalkie (Hackster)
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.hackster.io/news/openembed-s-meshwalkie-is-a-meshstastic-compatible-replacement-brain-for-the-boafeng-uv-k6-c7bc2e09957b
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Meshtastic brain replacement for UV-K6 (page 403, unverified)
+- id: S0282
+  title: Beken BK4819 datasheet (qsl.net)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://www.qsl.net/g0ftd/other/Quansheng%20UV5R%20Plus%20and%20variants/Quansheng%20UV5R%20and%20variants%20stuff/Parts%20and%20Misc%20stuff/BK4819.PDF
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Rev1.0 datasheet
+- id: S0283
+  title: Sunrise Digit BK4829N module/solution
+  kind: web
+  chips:
+  - bk4829
+  url: http://www.sunrisedigit.com/product/71-cn.html
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Chinese vendor BK4829N intercom solution
+- id: S0284
+  title: 'IEEE Spectrum: Hackable handheld'
+  kind: web
+  chips:
+  - bk4819
+  url: https://spectrum.ieee.org/quansheng-uv-k5-hacking
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 modding overview
+- id: S0285
+  title: Quansheng UV-K5 OARC wiki
+  kind: web
+  chips:
+  - bk4819
+  url: https://wiki.oarc.uk/_export/xhtml/radios:quansheng-uv-k5
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 wiki
+- id: S0286
+  title: Elecrow UV4732 HF module for UV-K5
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.elecrow.com/sharepj/uv4732-03-uv-k5-hf-full-band-receiving-module-511.html
+  lang: en
+  status: candidate
+  wayback: null
+  notes: SI4732 add-on module for UV-K5/K6
+- id: S0287
+  title: 'code.popov.link mirror of egzumer uv-k5-firmware-custom: driver/bk4819.c'
+  kind: code
+  chips:
+  - bk4819
+  url: https://code.popov.link/mirrors/uv-k5-firmware-custom/src/branch/main/driver/bk4819.c
+  license: unknown
+  lang: en
+  parent: S0003
+  status: candidate
+  wayback: null
+  notes: Gitea mirror of egzumer custom firmware BK4819 driver (bit-banged 3-wire serial, register writes); raw URLs are behind Anubis bot protection.
+- id: S0288
+  title: 'code.popov.link mirror: driver/bk4819.h'
+  kind: code
+  chips:
+  - bk4819
+  url: https://code.popov.link/mirrors/uv-k5-firmware-custom/src/branch/main/driver/bk4819.h
+  license: unknown
+  lang: en
+  parent: S0003
+  status: candidate
+  wayback: null
+  notes: Header with BK4819 API declarations; includes separate register-definition header (bk4819-regs.h).
+- id: S0289
+  title: 'CSDN: BK4818 vs BK4819 communication (toy radio, register init code)'
+  kind: web
+  chips:
+  - bk4819
+  url: https://blog.csdn.net/haha___520/article/details/152864228
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Blog on a radio chip labelled BK4818/BK4819 with register write code (regs 0x81, 0x84, 0x85...); chip identity ambiguous; fetch failed (HTTP 521).
+- id: S0290
+  title: 'CSDN: BK4819 RF chip architecture analysis'
+  kind: web
+  chips:
+  - bk4819
+  url: https://blog.csdn.net/gitblog_00323/article/details/162238329
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Likely auto-generated gitblog article about BK4819 architecture; reliability low, unfetched.
+- id: S0291
+  title: 'CSDN: Quansheng UV-K5 schematic analysis (signal path)'
+  kind: web
+  chips:
+  - bk4819
+  url: https://blog.csdn.net/gitblog_01054/article/details/154855358
+  lang: zh
+  parent: S0033
+  status: candidate
+  wayback: null
+  notes: Auto-generated-style article on the reverse-engineered KiCad schematic; derivative.
+- id: S0292
+  title: 'CSDN: Quansheng UV-K5 core chip BK4819 pins and RF performance'
+  kind: web
+  chips:
+  - bk4819
+  url: https://damodev.csdn.net/6a4330f8662f9a54cb862614.html
+  lang: zh
+  parent: S0033
+  status: candidate
+  wayback: null
+  notes: QFN-32 pin grouping and VNA data from PCB reverse-engineering project; pin descriptions reported inconsistent, verify.
+- id: S0293
+  title: 'CSDN modelers mirror: UV-K5 core chip BK4819 analysis'
+  kind: web
+  chips:
+  - bk4819
+  url: https://modelers.csdn.net/69a520517bbde9200b9adf50.html
+  lang: zh
+  parent: S0292
+  status: candidate
+  wayback: null
+  notes: Repost of same article under another CSDN subdomain.
+- id: S0294
+  title: 'CSDN: toy radio BK4802 I2C reverse-engineering (STC32 TX test)'
+  kind: web
+  chips:
+  - bk4819
+  url: https://damodev.csdn.net/688197eabb9d8e0ecec2d9eb.html
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Mostly about BK4802 (out of scope) but cited alongside BK4819 driver; low relevance, kept as lead only.
+- id: S0295
+  title: 'AliExpress Wiki: BK4819 programming'
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.aliexpress.com/s/wiki-ssr/article/bk4819-programming
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Generic, partly AI-generated overview; no register info. Low value.
+- id: S0296
+  title: 'pttcn: Quansheng UVK5 teardown'
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.pttcn.net/plus/m_view.php?aid=33198
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Teardown article naming BK4819 as RF main chip.
+- id: S0297
+  title: bg7bag UV-K5 user guide (bilingual)
+  kind: web
+  chips:
+  - bk4819
+  url: https://bg7bag.com/manual/uvk5/
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Chinese/English user guide for UV-K5; user-level, possibly mentions BK4819.
+- id: S0298
+  title: 'Mastodon: ftg on BK4819 programming application note'
+  kind: web
+  chips:
+  - bk4819
+  url: https://mastodon.radio/@ftg/110800029211162046
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Lead to BK4819 programming application note V3 (April 2021), Chinese original plus machine-translated English via Telegram group - key datasheet/register lead.
+- id: S0299
+  title: Zhihu article testing Quansheng UV-K6 V3 RF specs
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.zhihu.com/tardis/jm/art/2027107922581144295
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: RF test of UV-K6 V3; chip mention unverified (fetch empty).
+- id: S0300
+  title: 'CNX Software: UV-K5 18-1300 MHz firmware'
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.cnx-software.com/2023/07/08/quansheng-uv-k5-multiband-radio-gets-experimental-firmware-to-work-in-the-18mhz-1300-mhz-bands/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Frequency limits of BK4819 (gap 630-840 MHz).
+- id: S0301
+  title: "Jason's blog: UV-K5 hardware bug and egzumer firmware"
+  kind: web
+  chips:
+  - bk4819
+  url: https://jasonsblog.ddns.net/index.php/2024/10/28/quansheng-uv-k5-hardware-bug-and-egzumer-firmware/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Blog on a hardware bug in UV-K5.
+- id: S0302
+  title: 'OARC wiki: Quansheng UV-K5'
+  kind: web
+  chips:
+  - bk4819
+  url: https://wiki.oarc.uk/radios:quansheng-uv-k5
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Community wiki page for UV-K5.
+- id: S0303
+  title: alldatasheet AI page K5-R2 (BK4819 mention)
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.alldatasheet.com/ai/ai.jsp?Searchword=K5-R2
+  lang: en
+  status: candidate
+  wayback: null
+  notes: AI-generated page, unreliable; no real datasheet.
+- id: S0304
+  title: szlcsc datasheet PDF (Beken link, unidentified chip)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://atta.szlcsc.com/upload/public/pdf/source/20251231/CE4A00F1005B52CD11F8824E8BFD73D6.pdf
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: Beken PDF on LCSC CDN; part number not determined (compressed), may not be BK4819 - needs checking.
+- id: S0305
+  title: eevblog — BK4819 application note attachment (in programming guide thread)
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.eevblog.com/forum/beginners/bk4819-programming-guide/?action=dlattach&attach=2469533
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 'Direct attachment: Beken BK4819 Application Note v1.0 with register descriptions (partly Chinese)'
+- id: S0306
+  title: eevblog — Quansheng UV-K5(8) firmware modding
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.eevblog.com/forum/rf-microwave/quansheng-uv-k5(8)-firmware-modding/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Large firmware modding thread, BK4819 behavior in custom firmware; multi-page
+- id: S0307
+  title: eevblog — Quansheng UV-K5 AM/FM/DTMF 2 way radio modifications
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.eevblog.com/forum/rf-microwave/quansheng-uv-k5-amfmdtmf-2-way-radio-modifications/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Hardware/firmware mods incl. AM, audio filtering, Si4732 side-mods; the big UV-K5 thread
+- id: S0308
+  title: eevblog — Quansheng UV-K5 HW mod board v5.0 (flex PCB)
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.eevblog.com/forum/rf-microwave/quansheng-uv-k5-hw-mod-board-v5-0-(flex-pcb)/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Hardware mod board (Si4732 etc.) interfacing with the K5; pages 1-2
+- id: S0309
+  title: eevblog — Quansheng UV5 (new 2024 V5.00.03) wont allow FW change or chirp
+  kind: forum
+  chips:
+  - bk4819
+  - bk4829
+  url: https://www.eevblog.com/forum/rf-microwave/quansheng-uv5-(new-2024-v5-00-03)-wont-allow-fw-change-or-chirp-any-clues/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: New hardware revision (V2/V3 MCU change), flashing issues; 7+ pages; chip relevance mostly revision context
+- id: S0310
+  title: 4pda — Quansheng UV-K1 / K5 / K5(8) / K5(99) / K6 - Discussion
+  kind: forum
+  chips:
+  - bk4819
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1071343
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Main Russian discussion; hardware revisions V1/V2/V3/K1 MCUs, BK4819 vs BK4829 comparison, SSB on BK4829; pages around st=12940 mention BK4829
+- id: S0311
+  title: 4pda — Quansheng UV-K1 / K5 ... Discussion (page st=12940, BK4829 comparison)
+  kind: forum
+  chips:
+  - bk4829
+  - bk4819
+  url: https://4pda.to/forum/index.php?showtopic=1071343&st=12940
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Page noting BK4819 (V1) vs BK4829 (V3) behave identically; SSB remarks; MCU boot ID list
+- id: S0312
+  title: 4pda — Quansheng UV-K5 / K5(8) / K5(99) / K6 / K1 - Purchase
+  kind: forum
+  chips:
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1123371
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Buying thread; mentions muzkr open-source low-level driver for PY32F071 radios, mislabeled V3 units
+- id: S0313
+  title: 4pda — Radtel RT-920 - Discussion
+  kind: forum
+  chips:
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1115018
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: RT-920 (BK4829) thread; SSB working on BK4829 per users
+- id: S0314
+  title: 4pda — Quansheng TK11 - Discussion
+  kind: forum
+  chips:
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1107723
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: TK11 radio thread (possible BK4829-related); low relevance, verify
+- id: S0315
+  title: vrtp — Quansheng UV-K5(8)
+  kind: forum
+  chips:
+  - bk4819
+  url: https://vrtp.ru/index.php?showtopic=34715
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Quotes BK4819 datasheet overview (18-660/840-1300 MHz, FSK modem), notes Qinlong clone chip in some units
+- id: S0316
+  title: radiokot — Retuning UV-K5 preselector to Satcom
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.radiokot.ru/forum/viewtopic.php?f=28&t=189595
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Front-end filter rework for satcom band
+- id: S0317
+  title: radiokot — Quansheng UV-K5
+  kind: forum
+  chips:
+  - bk4819
+  url: https://radiokot.ru/forum/viewtopic.php?f=28&t=194709
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: General UV-K5 thread on Radiokot
+- id: S0318
+  title: qrz.ru — Quansheng UV-K5(8) (kavkaz.qrz.ru)
+  kind: forum
+  chips:
+  - bk4819
+  url: http://kavkaz.qrz.ru/voip/uv-k5-8.html
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Page about UV-K5(8) hardware
+- id: S0319
+  title: qrz.ru — А ещё есть и QUANSHENG-и
+  kind: forum
+  chips:
+  - bk4819
+  url: https://forum.qrz.ru/392-ukv-kitayskie-ukv-transivery/56544-eschyo-est-i-quansheng-i.html
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Forum thread on Quansheng radios
+- id: S0320
+  title: cqham — Quansheng uv-k5 on 23cm 1297 MHz
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.cqham.ru/forum/showthread.php/46386-Quansheng-uv-k5-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%B0%D0%BF%D0%B0%D0%B7%D0%BE%D0%BD-23cm-1297-MHz
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: 23 cm conversion; BK4819 output power/deviation/DSP filter tweaks, squelch sensitivity measurements; page 4 notable
+- id: S0321
+  title: cqham — Quansheng UV-K5 on 27MHz
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.cqham.ru/forum/showthread.php/47416-Quansheng-UV-K5-%D0%BD%D0%B0-27MHz
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: 27 MHz firmware modification with BK4819 settings
+- id: S0322
+  title: cqham — Quansheng uvk5(8) nothing heard
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.cqham.ru/forum/archive/index.php/t-46615.html
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Troubleshooting thread, low technical content
+- id: S0323
+  title: elektroda — Quansheng UV-K5 (Solved)
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.elektroda.pl/rtvforum/topic4122432.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: Usage thread (AM/FM modulation issue)
+- id: S0324
+  title: elektroda — Quansheng UV-K5(99) with SI4732 HF Full Band v2.0
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.elektroda.pl/rtvforum/topic4160641.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: Si4732 HF hardware mod; offset measurements
+- id: S0325
+  title: elektroda — Quansheng UV K5(8)K6 v3 does not start after Egzumer update
+  kind: forum
+  chips:
+  - bk4829
+  url: https://www.elektroda.pl/rtvforum/topic4156538.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: V3 firmware compatibility, K5TOOL recovery
+- id: S0326
+  title: elektroda — Quansheng UV K5(8)/K6 does not turn on after firmware update
+  kind: forum
+  chips:
+  - bk4829
+  url: https://www.elektroda.pl/rtvforum/topic4148699.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: V3 MCU change bricking; low chip content
+- id: S0327
+  title: elektroda — Quansheng UV-K5(8) v3 and UV-K6 - does Egzumer work on 2026 128 kbit flash
+  kind: forum
+  chips:
+  - bk4829
+  url: https://www.elektroda.pl/rtvforum/topic4175415.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: 2026 flash revision, Fusion firmware; low chip content
+- id: S0328
+  title: elektroda — Quansheng UV-K5 reprogramming CP21XX driver problem
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.elektroda.pl/rtvforum/topic4005170.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: Programming cable issues; low relevance
+- id: S0329
+  title: elektroda — Quansheng tag search page
+  kind: forum
+  chips:
+  - bk4819
+  url: https://poszukaj.elektroda.pl/szukaj,quansheng.html
+  lang: pl
+  status: candidate
+  wayback: null
+  notes: Index of elektroda threads on Quansheng; lead for more topics (incl. known topic4056286, topic4118348)
+- id: S0330
+  title: funkbasis — Quansheng UV-K5
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.funkbasis.de/viewtopic.php?t=56853
+  lang: de
+  status: candidate
+  wayback: null
+  notes: German thread; posts quote BK4819 datasheet (no register description), filter GPIOs, 630 MHz TX limit; 5+ pages
+- id: S0331
+  title: funkbasis — Software Quansheng UV-K5
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.funkbasis.de/viewtopic.php?t=56781
+  lang: de
+  status: candidate
+  wayback: null
+  notes: Firmware thread, 27+ pages; AM/S-meter, RT-890 100-520MHz notes
+- id: S0332
+  title: mikrocontroller.net — Firmware entschluesseln, Updateprogramm als Hilfe?
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.mikrocontroller.net/topic/558990
+  lang: de
+  status: candidate
+  wayback: null
+  notes: Firmware decryption/reverse engineering of UV-K5 update; BK4819 notes
+- id: S0333
+  title: mikrocontroller.net — Rattlegram + COFDMTV
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.mikrocontroller.net/topic/560608
+  lang: de
+  status: candidate
+  wayback: null
+  notes: Mentions UV-K5/BK4819 in data-mode context; verify relevance
+- id: S0334
+  title: radioreference — Quansheng UV-K5 (8) and chirp
+  kind: forum
+  chips:
+  - bk4819
+  url: https://forums.radioreference.com/threads/quansheng-uv-k5-8-and-chirp.469574/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Usage; quotes BK4819 overview, 800 MHz weakness
+- id: S0335
+  title: radioreference — IEEE article about hacking Quansheng's UV-K5
+  kind: forum
+  chips:
+  - bk4819
+  url: https://forums.radioreference.com/threads/ieee-article-about-hacking-quansheng%E2%80%99s-uv-k5.471372/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Discussion of hacking article; AM fix, spectrum; page 2
+- id: S0336
+  title: radioreference — Third Party Firmware for UV-K6
+  kind: forum
+  chips:
+  - bk4819
+  url: https://forums.radioreference.com/threads/third-party-firmware-for-uv-k6.473322/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware options, AM limitations
+- id: S0337
+  title: radioreference — Baofeng UV-K5+
+  kind: forum
+  chips:
+  - bk4819
+  - bk4829
+  url: https://forums.radioreference.com/threads/baofeng-uv-k5.498676/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Clone radio thread; low content
+- id: S0338
+  title: groups.io — UKMicrowaves - Anyone using Quansheng UV-K5
+  kind: forum
+  chips:
+  - bk4819
+  url: https://groups.io/g/UKMicrowaves/topic/anyone_using_quansheng_uv_k5/110994187
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Notes chip FM-only, CPU-generated BFO for SSB, digital AGC AM
+- id: S0339
+  title: groups.io — SaltLakeTen - Quansheng UV-K5 modified
+  kind: forum
+  chips:
+  - bk4819
+  url: https://groups.io/g/SaltLakeTen/topic/quansheng_uv_k5_modified/109629752
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware/mod discussion
+- id: S0340
+  title: groups.io — blind-hams-discuss - new firmware for the UV-K5
+  kind: forum
+  chips:
+  - bk4819
+  url: https://groups.io/g/blind-hams-discuss/topic/new_firmware_for_the/107933336
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware discussion; low technical content
+- id: S0341
+  title: trm-radio blog — Hardware Filter Modifications for UV-K5 Band Extensions? (blog, with comments)
+  kind: web
+  chips:
+  - bk4819
+  url: https://trm-radio.blogspot.com/2023/11/hardware-filter-modifications-for.html
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Blog with comment discussion on TX filter/BK4819 range beyond 600 MHz
+- id: S0342
+  title: hackaday.com — Easy modifications for inexpensive radios
+  kind: web
+  chips:
+  - bk4819
+  url: https://hackaday.com/2023/06/23/easy-modifications-for-inexpensive-radios
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 freq range 18-660/840-1300 MHz, firmware mods
+- id: S0343
+  title: hackaday.com — Open HT surgery gives cheap transceiver all band capabilities
+  kind: web
+  chips:
+  - bk4819
+  url: https://hackaday.com/2024/03/22/open-ht-surgery-gives-cheap-transceiver-all-band-capabilities
+  lang: en
+  status: candidate
+  wayback: null
+  notes: hardware mod of UV-K5 receive path
+- id: S0344
+  title: hackaday.com — UV-K5 all band mod part 2
+  kind: web
+  chips:
+  - bk4819
+  url: https://hackaday.com/2024/06/20/uv-k5-all-band-mod-part-2-easier-install-better-audio-and-two-antennas
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Si4732 swap kit alongside BK4819
+- id: S0345
+  title: hackaday.com — Hacking a Quansheng handheld to transmit digital modes
+  kind: web
+  chips:
+  - bk4819
+  url: https://hackaday.com/2024/07/05/hacking-a-quansheng-handheld-to-transmit-digital-modes
+  lang: en
+  status: candidate
+  wayback: null
+  notes: FSK/digital modes via BK4819 on UV-K6
+- id: S0346
+  title: hackaday.com — Update your Chinese radio without the pain
+  kind: web
+  chips:
+  - bk4819
+  url: https://hackaday.com/2023/08/13/update-your-chinese-radio-without-the-pain
+  lang: en
+  status: candidate
+  wayback: null
+  notes: web flasher article (little chip content)
+- id: S0347
+  title: hackaday.com — tag uv-k5
+  kind: web
+  chips:
+  - bk4819
+  url: https://hackaday.com/tag/uv-k5/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: index of UV-K5 articles
+- id: S0348
+  title: cnx-software — Quansheng firmware flashed from web browser
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.cnx-software.com/2023/08/18/quansheng-multiband-radios-firmware-can-be-flashed-and-customized-from-a-web-browser/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: web flasher (UVMOD)
+- id: S0349
+  title: m17project.org — An unmodified C62 can not decode TETRA, or can it?
+  kind: web
+  chips:
+  - bk4819
+  url: https://m17project.org/2026/10/27/an-unmodified-c62-can-not-decode-tetra-or-can-it/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: SP5WWP post on BK4819 register tweaks for TETRA
+- id: S0350
+  title: M17 Foundation wiki — Radio compatibility list
+  kind: web
+  chips:
+  - bk4819
+  url: https://wiki.m17foundation.org/index.php?title=Radio_compatibility_list
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 flat audio mode for M17
+- id: S0351
+  title: trm-radio blog — A Multi-Pronged Approach to BK4819 HT Band Expansion
+  kind: web
+  chips:
+  - bk4819
+  url: https://trm-radio.blogspot.com/2024/05/a-multi-pronged-approach-to-bk4819-ht.html
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 band expansion approaches
+- id: S0352
+  title: habr — UV-K5 article (RU)
+  kind: web
+  chips:
+  - bk4819
+  url: https://habr.com/ru/companies/ru_mts/articles/814011/
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Russian write-up on UV-K5 hardware
+- id: S0353
+  title: habr — UV-K5/K1 article (RU)
+  kind: web
+  chips:
+  - bk4819
+  url: https://habr.com/ru/articles/817783
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Russian write-up on Quansheng hardware
+- id: S0354
+  title: 'OERadio — Quansheng UV-K5: the handheld radio the community is hacking'
+  kind: web
+  chips:
+  - bk4819
+  url: https://oeradio.at/en/quansheng-uv-k5-the-handheld-radio-the-community-is-hacking/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: community roundup
+- id: S0355
+  title: wiki.oarc.uk — Quansheng UV-K5
+  kind: web
+  chips:
+  - bk4819
+  url: https://wiki.oarc.uk/_export/raw/radios:quansheng-uv-k5
+  lang: en
+  status: candidate
+  wayback: null
+  notes: amateur radio wiki page on UV-K5
+- id: S0356
+  title: commsgearreport — Quansheng UV-K5 complete guide
+  kind: web
+  chips:
+  - bk4819
+  url: https://commsgearreport.com/quansheng-uv-k5-complete-guide/
+  lang: en
+  status: candidate
+  wayback: null
+  notes: overview; low chip-level content
+- id: S0357
+  title: DeepWiki — ludwich66/Quansheng_UV-K5_Wiki
+  kind: web
+  chips:
+  - bk4819
+  url: https://deepwiki.com/ludwich66/Quansheng_UV-K5_Wiki
+  lang: en
+  status: candidate
+  wayback: null
+  notes: AI wiki of UV-K5 hardware reverse-engineering notes
+- id: S0358
+  title: GitHub wiki — Quansheng_UV-K5_Wiki Parts
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 part listing, datasheet link
+- id: S0359
+  title: GitHub wiki — egzumer fw Development notes
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/egzumer/uv-k5-firmware-custom/wiki/Development-notes
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 AGC registers REG_7E, 10-14, 49; cites BK4819 Registers PDF v1.1
+- id: S0360
+  title: GitHub wiki — egzumer fw Spectrumanalyzer
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/egzumer/uv-k5-firmware-custom/wiki/Spectrumanalyzer
+  lang: en
+  status: candidate
+  wayback: null
+  notes: spectrum analyzer using BK4819 RSSI
+- id: S0361
+  title: alldatasheet — BK4829 datasheet
+  kind: web
+  chips:
+  - bk4829
+  url: https://www.alldatasheet.com/datasheet-pdf/view/2171272/BEKEN/BK4829.html
+  lang: en
+  status: candidate
+  wayback: null
+  notes: datasheet mirror
+- id: S0362
+  title: Summercon 2023 — Sub 1 GHz and other radio/side channel attacks
+  kind: video
+  chips:
+  - bk4819
+  url: https://infocondb.org/con/summercon/summercon-2023/sub-1-ghz-and-other-radioside-channel-attacks
+  lang: en
+  status: candidate
+  wayback: null
+  notes: conference talk incl. Jailbreaking Quansheng UV-K5
+- id: S0363
+  title: Google Slides — UV-K5 presentation
+  kind: web
+  chips:
+  - bk4819
+  url: https://docs.google.com/presentation/d/1rifeVOnMMo6TSuJtmKL40a601EMF06Jw/htmlpresent
+  lang: en
+  status: candidate
+  wayback: null
+  notes: slide deck about UV-K5 hacking (unverified)
+- id: S0364
+  title: armel/uv-k1-k5v3-firmware-custom releases
+  kind: code
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/releases
+  lang: en
+  status: candidate
+  wayback: null
+  notes: F4HWN Fusion firmware for UV-K1/K5 V3 (firmware, other worker)
+- id: S0365
+  title: iu2frl — uvtools web flasher
+  kind: web
+  chips:
+  - bk4819
+  url: https://iu2frl.github.io/uvtools-frl
+  lang: en
+  status: candidate
+  wayback: null
+  notes: web flasher/configurator
+- id: S0366
+  title: spm81 — Multi UVTools
+  kind: web
+  chips:
+  - bk4829
+  url: https://spm81.github.io/Multi-UVTools
+  lang: en
+  status: candidate
+  wayback: null
+  notes: web flasher for V3/K1
+- id: S0367
+  title: fagci — bk4819-regs.h
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/fagci/uv-k5-firmware-fagci-mod/blob/main/driver/bk4819-regs.h
+  lang: en
+  status: candidate
+  wayback: null
+  notes: named register bitfield header
+- id: S0368
+  title: 'gitee TinyRT: examples demo_v3.ino'
+  kind: code
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v3/demo_v3.ino
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Arduino BK4819 demo sketch (17.6 KB); sibling demo_v7/v9/v10 in examples/
+- id: S0369
+  title: 'gitee TinyRT: examples demo_v7.ino'
+  kind: code
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v7/demo_v7.ino
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Arduino BK4819 demo sketch
+- id: S0370
+  title: 'gitee TinyRT: examples demo_v9.ino'
+  kind: code
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v9/demo_v9.ino
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Arduino BK4819 demo sketch
+- id: S0371
+  title: 'gitee TinyRT: examples demo_v10.ino'
+  kind: code
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v10/demo_v10.ino
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Arduino BK4819 demo sketch
+- id: S0372
+  title: gitee TinyRT BK4819 datasheet V1.0 (blob view)
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://gitee.com/TinyRT/BK4819/blob/main/datasheet/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  parent: S0026
+  status: candidate
+  wayback: null
+  notes: 2184266 B, 22 pp, md5 5cd8c856; identical to ludwich66/amnemonic/spm81 copies and prkele V1.01 (Wayback)
+- id: S0373
+  title: prkele.prk.tky.fi BK4819 Datasheet V1.01 (Wayback copy)
+  kind: pdf
+  chips:
+  - bk4819
+  url: http://web.archive.org/web/20230510093649/https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_Datasheet_V1.01.pdf
+  license: leaked
+  lang: en
+  parent: S0298
+  status: candidate
+  wayback: null
+  notes: Wayback snapshot 2023-05-10 of ftg's host; md5 identical to gitee V1.0 (5cd8c856, 2184266 B)
+- id: S0374
+  title: prkele.prk.tky.fi BK4819 Datasheet V1.01
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_Datasheet_V1.01.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: original ftg host link (host dead, curl fails); copy of V1.0 per Wayback
+- id: S0375
+  title: prkele.prk.tky.fi BK4819 V3 Registers List 20201218
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_V3_Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: original ftg host link (host dead); no Wayback snapshot; same-named doc md5 0314b932 elsewhere
+- id: S0376
+  title: prkele.prk.tky.fi BK4819(V3) Application Note machine-translated English
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819(V3)%20Application%20Note%2020210428_machine_translated_English.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: original ftg host link (host dead); copy at ludwich66 repo md5 0ab72ab6
+- id: S0377
+  title: prkele.prk.tky.fi BK4819(V3) Application Note Chinese
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819(V3)%20Application%20Note%2020210428_Chinese.pdf
+  license: leaked
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: original ftg host link (host dead); copy at ludwich66 repo md5 5de04115
+- id: S0378
+  title: OpenRTX docRepository (links to BK4819 doc set)
+  kind: web
+  chips:
+  - bk4819
+  url: https://raw.githubusercontent.com/OpenRTX/openrtx.github.io/main/docRepository.md
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Raw markdown listing BK4819 datasheet/app-note/register-list links on prkele host
+- id: S0379
+  title: 'Datasheet copy: qsl.net G0NHF BK4819 Chip Spec (dead)'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://www.qsl.net/g/g0nhf/97534887543-765/Documents/BK4819%20Chip%20Spec.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Search result titled 'BK4819 Rev.1.0 Copyright 2018 by Beken'; URL now returns qsl.net 404 HTML (checked 2026-12-01); possibly an older 2018 edition
+- id: S0380
+  title: datasheet4u BK4819 page
+  kind: web
+  chips:
+  - bk4819
+  url: https://datasheet4u.com/datasheets/BEKEN/BK4819/1563375
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Third-party datasheet host; lists Rev 1.0 (c)2018, ~859 KB PDF (size differs from 2184266 / 1564408 B copies, so distinct file); direct PDF needs captcha-ish flow
+- id: S0381
+  title: datasheet4u BK4819 PDF viewer
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://datasheet4u.com/datasheet-pdf/BEKEN/BK4819/pdf.php?id=1563375
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: PDF viewer wrapper HTML (19 KB), real file not directly fetched
+- id: S0382
+  title: alldatasheet BK4819 PDF page
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://www.alldatasheet.com/datasheet-pdf/pdf/1756567/BEKEN/BK4819.html
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: 22 pp, ~2 MB listed (likely Word-printed V1.0 variant); 403 to curl
+- id: S0383
+  title: alldatasheet BK4819 page-1 HTML view
+  kind: web
+  chips:
+  - bk4819
+  url: https://www.alldatasheet.com/html-pdf/1756567/BEKEN/BK4819/173/1/BK4819.html
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Per-page HTML rendering of datasheet (page 1/22)
+- id: S0384
+  title: alldatasheet BK4819 download
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://www.alldatasheet.com/datasheet-pdf/download/1756567/BEKEN/BK4819.html
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Download page (security code)
+- id: S0385
+  title: alldatasheet BK4829 PDF page
+  kind: pdf
+  chips:
+  - bk4829
+  url: https://www.alldatasheet.com/datasheet-pdf/pdf/2171272/BEKEN/BK4829.html
+  license: leaked
+  lang: en
+  parent: S0361
+  status: candidate
+  wayback: null
+  notes: BK4829 Datasheet DS-BK4829-E01 V1.0 2023/5/26, 28 pp, ~1119 KB listed; 403 to curl
+- id: S0386
+  title: alldatasheet BK4829 pdfapp download
+  kind: pdf
+  chips:
+  - bk4829
+  url: https://pdfapp.alldatasheet.com/datasheet-pdf/download/2171272/BEKEN/BK4829.html
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Download page for the same BK4829 doc
+- id: S0387
+  title: alldatasheet BK4829 page-2 HTML view
+  kind: web
+  chips:
+  - bk4829
+  url: https://htmlapp.alldatasheet.com/html-pdf/2171272/BEKEN/BK4829/353/2/BK4829.html
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: HTML rendering of datasheet page 2/28
+- id: S0388
+  title: datasheet4u BK4829 page
+  kind: web
+  chips:
+  - bk4829
+  url: https://datasheet4u.com/datasheets/BEKEN/BK4829/1563390
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Third-party host; BK4829 DS V1.0 2023/5/26, ~1.09 MB
+- id: S0389
+  title: datasheet4u BK4829 PDF viewer
+  kind: pdf
+  chips:
+  - bk4829
+  url: https://datasheet4u.com/datasheet-pdf/BEKEN/BK4829/pdf.php?id=1563390
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: PDF viewer wrapper for BK4829 DS
+- id: S0390
+  title: 'ludwich66 wiki: hardware/KiCad/bk4819.kicad_sym'
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bk4819.kicad_sym
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: KiCad symbol for BK4819 (pinout)
+- id: S0391
+  title: 'ludwich66 wiki: Block_Diagram pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/Block_Diagram/Quansheng_UV-K5_Block_Diagram_v01.drawio.pdf
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: UV-K5 block diagram (drawio) showing BK4819 role
+- id: S0392
+  title: 'ludwich66 wiki: X-Ray bok1.jpg'
+  kind: image
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/X-Ray/sloping/bok1.jpg
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: X-ray image of board (BK4819 region possibly)
+- id: S0393
+  title: 'ludwich66 wiki page: Block Diagram'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Block_Diagram
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0394
+  title: 'ludwich66 wiki page: RX schematic'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_RX
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0395
+  title: 'ludwich66 wiki page: TX schematic'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_TX
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0396
+  title: 'ludwich66 wiki page: Schematics'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematics
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0397
+  title: 'ludwich66 wiki page: KiCad symbols'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0398
+  title: 'ludwich66 wiki page: UV-K1 PCB'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/UV%E2%80%90K1-PCB
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0399
+  title: 'ludwich66 wiki page: Hardware'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0400
+  title: 'ludwich66 wiki page: Parts details'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0401
+  title: 'ludwich66 wiki page: PCB overview'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-Overview
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0402
+  title: 'ludwich66 wiki page: Overview of versions'
+  kind: web
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Overview_Versions
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Wiki page likely mentioning BK4819/BK4829 (not deeply read)
+- id: S0403
+  title: 'fcc: XBPUV-K5 internal photos (6401563)'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://fccid.io/XBPUV-K5/Internal-Photos/Internal-Photos-6401563
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: FCC internal photos PDF ~2 MB, 2023-03-09; chip likely visible, name not verified (not opened)
+- id: S0404
+  title: 'fcc: XBPUV-K5 internal photos (6401589)'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://fccid.io/XBPUV-K5/Internal-Photos/Internal-Photos-6401589
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Second internal photos exhibit, 2023-03-09 (not opened)
+- id: S0405
+  title: fcc.report XBPUV-K5 exhibit 6401583
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://fcc.report/FCC-ID/XBPUV-K5/6401583.pdf
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Exhibit PDF; type not verified (schematic/block diagram listed as exhibits, possibly metadata-only)
+- id: S0406
+  title: 'fcc: XBPTK11 FCC page'
+  kind: web
+  chips:
+  - bk4829
+  url: https://fccid.io/XBPTK11/Users-Manual/User-manual-8368895
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: TK11 filing; internal photos PDF ~2.7 MB dated 2025-06-10 listed on main page (TK11 chip BK4829-family likely)
+- id: S0407
+  title: 'fcc: XBPTK11-8 filing'
+  kind: web
+  chips:
+  - bk4829
+  url: https://fccid.io/XBPTK11-8
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: TK11-8 variant with identical internal photos exhibit
+- id: S0408
+  title: 'fcc: Radtel RT-890 (2AZSA-RT890)'
+  kind: web
+  chips:
+  - bk4819
+  url: https://fccid.io/2AZSA-RT890
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Only external photos + label listed; no internal photos found
+- id: S0409
+  title: 'fcc: Radtel RT-950 (2AZSA-RT950)'
+  kind: web
+  chips:
+  - bk4829
+  url: https://fccid.io/2AZSA-RT950
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: External photos + label only (no internal)
+- id: S0410
+  title: 'fcc: Radtel RT-730 (2AZSA-RT730)'
+  kind: web
+  chips:
+  - bk4819
+  url: https://fccid.io/2AZSA-RT730
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Has internal photos (2024-06-19, ~2.8 MB); chip unverified, different model
+- id: S0411
+  title: 'fcc: Baofeng UV-5RM (2AJGM-5RM)'
+  kind: web
+  chips:
+  - bk4819
+  url: https://fccid.io/2AJGM-5RM
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Likely UV-5RM filing (Po Fung, 2024-02-23); internal photos not confirmed
+- id: S0412
+  title: 'fcc: Quansheng XBPTG-UV'
+  kind: web
+  chips:
+  - bk4819
+  url: https://fccid.io/XBPTG-UV
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Other Quansheng grant; unverified chip
+- id: S0413
+  title: 'fcc: Quansheng grantee XBP listing'
+  kind: web
+  chips:
+  - bk4819
+  - bk4829
+  url: https://fccid.io/XBP
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: All Quansheng FCC IDs; fccid.io/fcc.report return 403/Cloudflare to curl and WebFetch
+- id: S0414
+  title: 4pda TK11 thread st=740
+  kind: forum
+  chips:
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1107723&st=740
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Mentions RT-920 SSB / BK4829 vs BK4819
+- id: S0415
+  title: 4pda UV-K1/K5 thread st=14400
+  kind: forum
+  chips:
+  - bk4819
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1071343&st=14400
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: V1 (BK4819) vs V3 (BK4829) comparison posts, SSB on BK4829 doubt
+- id: S0416
+  title: 4pda UV-K5 thread st=5760
+  kind: forum
+  chips:
+  - bk4819
+  url: https://4pda.to/forum/index.php?showtopic=1071343&st=5760
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Early UV-K5 thread page returned for BK4819 query; not deeply read
+- id: S0417
+  title: 4pda RT-920 thread st=40
+  kind: forum
+  chips:
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1115018&st=40
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: RT-920 (BK4829) sensitivity vs BK4819 radios, SSB RX-only
+- id: S0418
+  title: 4pda RT-880/UV-98 thread
+  kind: forum
+  chips:
+  - bk4819
+  url: https://4pda.to/forum/index.php?showtopic=1109963&st=620
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: RT-880 (BK4819) discussion
+- id: S0419
+  title: 4pda UV-K5 purchase thread st=20
+  kind: forum
+  chips:
+  - bk4819
+  - bk4829
+  url: https://4pda.to/forum/index.php?showtopic=1123371&st=20
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: V3 hardware/purchase info, BK4819 vs BK4829
+- id: S0420
+  title: 4pda UV-5R Plus thread
+  kind: forum
+  chips:
+  - bk4819
+  url: https://4pda.to/forum/index.php?showtopic=1073782
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Quansheng UV-5R Plus
+- id: S0421
+  title: 4pda RT-860 thread
+  kind: forum
+  chips:
+  - bk4819
+  url: https://4pda.to/forum/index.php?showtopic=1103131&st=100
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: RT-860/UV-88 (BK4819)
+- id: S0422
+  title: 'Habr: UV-K5/K6 hardware mods'
+  kind: web
+  chips:
+  - bk4819
+  url: https://habr.com/ru/companies/ru_mts/articles/817783/
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Part 2 of Habr series (part 1 known)
+- id: S0423
+  title: radiokot UV-K5 preselector post
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.radiokot.ru/forum/viewtopic.php?f=28&t=189595&p=4463233
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Post pointing to ludwich66 wiki docs
+- id: S0424
+  title: cqham 23cm UV-K5 archive page
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.cqham.ru/forum/archive/index.php/t-46386.html
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Archive version of known 23cm thread; mentions BK4819 TX power register
+- id: S0425
+  title: cqham IJV firmware manual attachment
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://www.cqham.ru/forum/attachment.php?attachmentid=399245&d=1710551576
+  license: proprietary
+  lang: en
+  status: candidate
+  wayback: null
+  notes: IJV firmware manual PDF (peripheral, not chip doc)
+- id: S0426
+  title: Telegram @quansheng_uvk5_spectrum (fagci)
+  kind: web
+  chips:
+  - bk4819
+  url: https://t.me/s/quansheng_uvk5_spectrum
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: Public web preview; hosts fagci firmware .bin and spectrum help PDFs only; no chip docs
+- id: S0427
+  title: Telegram @openquack
+  kind: web
+  chips:
+  - bk4819
+  url: https://t.me/s/openquack
+  license: unknown
+  lang: ru
+  status: candidate
+  wayback: null
+  notes: OpenQUACK open-firmware channel; no chip docs found in previews
+- id: S0428
+  title: 'GH discussion egzumer #643 BK4829 REGISTER MANUAL'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/egzumer/uv-k5-firmware-custom/discussions/643
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Request/thread for BK4829 register manual, Jan 2025
+- id: S0429
+  title: 'GH discussion armel #36 BK4829 register list?'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/36
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4829 register list question
+- id: S0430
+  title: 'GH discussion armel #805 info that could be exploited'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/805
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Mentions BK4829 datasheet content
+- id: S0431
+  title: 'GH discussion armel #532 audio LPF'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/532
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4829 register/LPF discussion
+- id: S0432
+  title: 'GH discussion armel #316 DSB TX'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/316
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: DSB TX feasibility on BK4829
+- id: S0433
+  title: 'GH discussion armel #433 406 MHz ELT'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/433
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4829 registers mention
+- id: S0434
+  title: 'GH discussion armel #460 FSK tail tone'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/460
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4829 FSK registers
+- id: S0435
+  title: 'GH discussion losehu #185 bk4829 chip holder'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/losehu/uv-k5-firmware-custom/discussions/185
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Asks for BK4829 register list; BK4819 regs partially work
+- id: S0436
+  title: 'GH PR armel #822 POCSAG TX'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/armel/uv-k1-k5v3-firmware-custom/pull/822
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Measured BK4829 vs BK4819 FSK deviation register differences
+- id: S0437
+  title: 'GH PR FerriteFW/ferrite #338'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/FerriteFW/ferrite/pull/338
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: One owner per chip tone register BK4829/BK4819
+- id: S0438
+  title: 'blowfang PR #312 UV-21 BK4829 FIFO byte order'
+  kind: forum
+  chips:
+  - bk4829
+  url: https://github.com/baitisj/blowfang/pull/312
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Reports BK4829 FIFO byte order differs; repo baitisj/blowfang not in known list
+- id: S0439
+  title: baitisj/blowfang
+  kind: code
+  chips:
+  - bk4829
+  - bk4819
+  url: https://github.com/baitisj/blowfang
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware/research repo with UV-K6 and UV-21 BK48xx PRs
+- id: S0440
+  title: jh4vaj UV-K1 teardown
+  kind: web
+  chips:
+  - bk4829
+  url: https://www.jh4vaj.com/archives/52665
+  license: unknown
+  lang: ja
+  status: candidate
+  wayback: null
+  notes: 'Japanese teardown: UV-K1/K5 V3 BK4829, PY32F071, 26 MHz clock'
+- id: S0441
+  title: EthanYan6 Dondji UV-K1/K5V3 site
+  kind: web
+  chips:
+  - bk4829
+  url: https://ethanyan6.github.io/Dondji/
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Project page for UV-K1/UV-K5(K6) V3
+- id: S0442
+  title: hagensieker UV-K6 review
+  kind: web
+  chips:
+  - bk4819
+  url: https://hagensieker.com/2024/03/12/quansheng-uv-k6-radio-review/
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Blog review mentioning chip
+- id: S0443
+  title: deepwiki armel uv-k1 architecture
+  kind: web
+  chips:
+  - bk4829
+  url: https://deepwiki.com/armel/uv-k1-k5v3-firmware-custom/3-system-architecture
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Generated architecture docs incl. bk4829 driver
+- id: S0444
+  title: mobilinkd UV-K6 digital mod notebook
+  kind: code
+  chips:
+  - bk4819
+  url: https://github.com/mobilinkd/uv-k6-digital-mod/blob/master/UV-K6.ipynb
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Jupyter notebook for UV-K6 mod (known repo, file new)
+- id: S0445
+  title: hackaday UV-K5 ftg mastodon post
+  kind: web
+  chips:
+  - bk4819
+  url: https://mastodon.radio/@ftg/112315986744215202
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: ftg post on reverse-engineered packet protocol
+- id: S0446
+  title: Scribd f4hwn ENG guide
+  kind: pdf
+  chips:
+  - bk4819
+  - bk4829
+  url: https://www.scribd.com/document/974711337/f4hwn-ENG
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Firmware guide (peripheral)
+- id: S0447
+  title: m7spi egzumer wiki PDF
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://m7spi.co.uk/wp-content/uploads/simple-file-list/Quansheng/Quansheng-Manuals/WIKI-UVK58-EGZUMER-PDF.pdf
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Egzumer firmware wiki as PDF (peripheral)
+- id: S0448
+  title: qsl.net g0ftd IJV V3 manual
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://qsl.net/g/g0ftd/other/Quansheng%20UV5R%20Plus%20and%20variants/Quansheng%20UV5R%20and%20variants%20stuff/Untested%20firmware/IJV%20V3/QS_UV-K5_-_Manual_Firmware_IJV_V3-ENG-Vertical.pdf
+  license: proprietary
+  lang: en
+  status: candidate
+  wayback: null
+  notes: IJV firmware manual (peripheral)
+- id: S0449
+  title: EEVblog BK4819 programming guide msg5759819
+  kind: forum
+  chips:
+  - bk4819
+  url: https://www.eevblog.com/forum/beginners/bk4819-programming-guide/msg5759819/
+  license: unknown
+  lang: en
+  status: candidate
+  wayback: null
+  notes: Dec 2024 request for leaked programming guide; attach 2469533 = Application Note v1.0 (md5 08ce9509)
+- id: S0450
+  title: mikrocontroller.net topic 581121
+  kind: forum
+  chips:
+  - bk4819
+  - bk4829
+  url: https://www.mikrocontroller.net/topic/581121
+  license: unknown
+  lang: de
+  status: candidate
+  wayback: null
+  notes: Claims AM/SSB TX not possible on BK4819/BK4829
+- id: S0451
+  title: Patreon nicsure
+  kind: web
+  chips:
+  - bk4829
+  url: https://www.patreon.com/cw/nicsure
+  license: proprietary
+  lang: en
+  status: candidate
+  wayback: null
+  notes: nicFW880/950 firmware posts (dual-chip BK4829 notes)
+- id: S0452
+  title: Patreon nicFW950 6.00.17d
+  kind: web
+  chips:
+  - bk4829
+  url: https://www.patreon.com/nicsure/posts/nicfw950-6-00-174397840
+  license: proprietary
+  lang: en
+  status: candidate
+  wayback: null
+  notes: nicFW950 release notes (AM TX on BK4829)
+- id: S0453
+  title: 'Quansheng_UV-K5_Firmware: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/HEAD/hardware/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0454
+  title: 'Quansheng_UV-K5_Firmware: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/HEAD/hardware/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0455
+  title: 'Quansheng_UV-K5_Firmware: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/HEAD/hardware/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0456
+  title: 'k1-teardown: BK4829-BEKEN.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/armel/k1-teardown/blob/HEAD/datasheet/BK4829-BEKEN.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0457
+  title: 'tk11-teardown: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/armel/tk11-teardown/blob/HEAD/datasheet/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0458
+  title: 'tk11-teardown: BK4819-BEKEN.PDF'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/armel/tk11-teardown/blob/HEAD/datasheet/BK4819-BEKEN.PDF
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0459
+  title: 'tk11-teardown: BK4829-BEKEN.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/armel/tk11-teardown/blob/HEAD/datasheet/BK4829-BEKEN.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0460
+  title: 'uv-k5-firmware-ta1js: BK4819 Application Note v1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/bcanata/uv-k5-firmware-ta1js/blob/HEAD/docs/bk4819/BK4819%20Application%20Note%20v1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Application Note v1.0 (Beken, 36 pp, created 2021-09-23; same as EEVblog attach 2469533)
+- id: S0461
+  title: 'uv-k5-firmware-ta1js: BK4819 Datasheet v1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/bcanata/uv-k5-firmware-ta1js/blob/HEAD/docs/bk4819/BK4819%20Datasheet%20v1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0462
+  title: 'uv-k5-firmware-ta1js: BK4819 Registers_V1.1.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/bcanata/uv-k5-firmware-ta1js/blob/HEAD/docs/bk4819/BK4819%20Registers_V1.1.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Registers V1.1 (28 pp; same as gitee TinyRT copy)
+- id: S0463
+  title: 'uv-k5-firmware-ta1js: BK4819 Technical Reference Manual_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/bcanata/uv-k5-firmware-ta1js/blob/HEAD/docs/bk4819/BK4819%20Technical%20Reference%20Manual_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK48xx doc, unclassified
+- id: S0464
+  title: 'Quansheng-UV-K5: BK4819.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/dkxce/Quansheng-UV-K5/blob/HEAD/Firmwares_Spectrum_Scanner_II/PATCH/BK4819.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK48xx doc, unclassified
+- id: S0465
+  title: 'Quansheng-UV-K5: BK4819V3Registers_List.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/dkxce/Quansheng-UV-K5/blob/HEAD/Firmwares_Spectrum_Scanner_II/PATCH/BK4819V3Registers_List.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0466
+  title: 'BK4819: BK4819 Registers_V1.1.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/INDIAJULIETVICTOR/BK4819/blob/HEAD/datasheet/BK4819%20Registers_V1.1.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Registers V1.1 (28 pp; same as gitee TinyRT copy)
+- id: S0467
+  title: 'BK4819: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/INDIAJULIETVICTOR/BK4819/blob/HEAD/datasheet/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0468
+  title: 'BK4819: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/INDIAJULIETVICTOR/BK4819/blob/HEAD/datasheet/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0469
+  title: 'A36Plus_Radio: BK4819 Application Note v1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Jamie793/A36Plus_Radio/blob/HEAD/datasheets/BK4819/BK4819%20Application%20Note%20v1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Application Note v1.0 (Beken, 36 pp, created 2021-09-23; same as EEVblog attach 2469533)
+- id: S0470
+  title: 'A36Plus_Radio: BK4819 Datasheet V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Jamie793/A36Plus_Radio/blob/HEAD/datasheets/BK4819/BK4819%20Datasheet%20V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0471
+  title: 'A36Plus_Radio: BK4819(V3)Registers 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Jamie793/A36Plus_Radio/blob/HEAD/datasheets/BK4819/BK4819(V3)Registers%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0472
+  title: 'Robzyl_K1_: 4829.docx'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/K5Quan/Robzyl_K1_/blob/HEAD/App/Datasheets/4829.docx
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0473
+  title: 'Robzyl_K1_: BK4829 Registers Table(1) (2).pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/K5Quan/Robzyl_K1_/blob/HEAD/App/Datasheets/BK4829%20Registers%20Table(1)%20(2).pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0474
+  title: 'Robzyl_K1_: BK4829.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/K5Quan/Robzyl_K1_/blob/HEAD/App/Datasheets/BK4829.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0475
+  title: 'rQuansheng: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Kezii/rQuansheng/blob/HEAD/docs/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0476
+  title: 'rQuansheng: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Kezii/rQuansheng/blob/HEAD/docs/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0477
+  title: 'rQuansheng: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Kezii/rQuansheng/blob/HEAD/docs/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0478
+  title: 'uvk6-reborn: BK4819.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/lsongdev/uvk6-reborn/blob/HEAD/docs/datasheets/BK4819.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0479
+  title: 'uvk6-reborn: BK4829.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/lsongdev/uvk6-reborn/blob/HEAD/docs/datasheets/BK4829.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0480
+  title: 'Quansheng_UV-K5_Wiki: BK4819 Application Note v1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/HEAD/hardware/BK4819%20Application%20Note%20v1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Application Note v1.0 (Beken, 36 pp, created 2021-09-23; same as EEVblog attach 2469533)
+- id: S0481
+  title: 'Quansheng_UV-K5_Wiki: BK4819(V3) Application Note 20210428_Chinese.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/HEAD/hardware/BK4819(V3)%20Application%20Note%2020210428_Chinese.pdf
+  license: leaked
+  lang: zh
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0482
+  title: 'Quansheng_UV-K5_Wiki: BK4819(V3) Application Note 20210428_machine_translated_English.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/HEAD/hardware/BK4819(V3)%20Application%20Note%2020210428_machine_translated_English.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28 machine-translated English (1572898 B)
+- id: S0483
+  title: 'Quansheng_UV-K5_Wiki: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/HEAD/hardware/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0484
+  title: 'Quansheng_UV-K5_Wiki: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/HEAD/hardware/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0485
+  title: 'Quansheng_UV-K5_Wiki: BK4829 Datasheet_26-05-2023_DS-BK4829-E01 V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/HEAD/hardware/BK4829%20Datasheet_26-05-2023_DS-BK4829-E01%20V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0486
+  title: 'nicAI950: BK4829.Registers.Table.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/nicAI950/blob/HEAD/BK4829.Registers.Table.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK48xx doc, unclassified
+- id: S0487
+  title: 'nicAI950_gcc: BK4829.Registers.Table.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/nicsure/nicAI950_gcc/blob/HEAD/BK4829.Registers.Table.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK48xx doc, unclassified
+- id: S0488
+  title: 'Quansheng-UV-K6-Firmware-and-Channel-Toolkit: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/oldpotatoes66/Quansheng-UV-K6-Firmware-and-Channel-Toolkit/blob/HEAD/Quansheng_UV-K5_Firmware/hardware/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0489
+  title: 'Quansheng-UV-K6-Firmware-and-Channel-Toolkit: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/oldpotatoes66/Quansheng-UV-K6-Firmware-and-Channel-Toolkit/blob/HEAD/Quansheng_UV-K5_Firmware/hardware/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0490
+  title: 'Quansheng-UV-K6-Firmware-and-Channel-Toolkit: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/oldpotatoes66/Quansheng-UV-K6-Firmware-and-Channel-Toolkit/blob/HEAD/Quansheng_UV-K5_Firmware/hardware/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0491
+  title: 'RT-890-APRS-GPS-Feat: BK4819V3Registers_List_20201218__2_.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/omegatee/RT-890-APRS-GPS-Feat/blob/HEAD/Documents/BK4819V3Registers_List_20201218__2_.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0492
+  title: 'Quansheng_UV-K5_Firmware: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/Quansheng_UV-K5_Firmware/blob/HEAD/hardware/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0493
+  title: 'Quansheng_UV-K5_Firmware: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/Quansheng_UV-K5_Firmware/blob/HEAD/hardware/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0494
+  title: 'Quansheng_UV-K5_Firmware: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/RE3CON/Quansheng_UV-K5_Firmware/blob/HEAD/hardware/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0495
+  title: 'Sonic: 4829.docx'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Robby69400/Sonic/blob/HEAD/Datasheets/4829.docx
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0496
+  title: 'Sonic: BK4829 Registers Table.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Robby69400/Sonic/blob/HEAD/Datasheets/BK4829%20Registers%20Table.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0497
+  title: 'Sonic: BK4829.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Robby69400/Sonic/blob/HEAD/Datasheets/BK4829.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0498
+  title: 'Quansheng_UV-K5: BK4819(V3) Application Note 20210428_machine_translated_English.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/spm81/Quansheng_UV-K5/blob/HEAD/Doc/BK4819(V3)%20Application%20Note%2020210428_machine_translated_English.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28 machine-translated English (1572898 B)
+- id: S0499
+  title: 'Quansheng_UV-K5: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/spm81/Quansheng_UV-K5/blob/HEAD/Doc/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0500
+  title: 'Quansheng_UV-K5: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/spm81/Quansheng_UV-K5/blob/HEAD/Doc/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0501
+  title: 'Quansheng_UV-K5: BK4819_Datasheet_V1.01.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/spm81/Quansheng_UV-K5/blob/HEAD/Doc/BK4819_Datasheet_V1.01.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0502
+  title: 'asurak: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/suleyman-kaya/asurak/blob/HEAD/firmwares/build/hardware/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0503
+  title: 'asurak: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/suleyman-kaya/asurak/blob/HEAD/firmwares/build/hardware/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0504
+  title: 'asurak: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/suleyman-kaya/asurak/blob/HEAD/firmwares/build/hardware/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0505
+  title: 'Quansheng_UV-K5: BK4819(V3) Application Note 20210428_machine_translated_English.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5/blob/HEAD/Doc/BK4819(V3)%20Application%20Note%2020210428_machine_translated_English.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28 machine-translated English (1572898 B)
+- id: S0506
+  title: 'Quansheng_UV-K5: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5/blob/HEAD/Doc/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0507
+  title: 'Quansheng_UV-K5: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5/blob/HEAD/Doc/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0508
+  title: 'Quansheng_UV-K5: BK4819_Datasheet_V1.01.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5/blob/HEAD/Doc/BK4819_Datasheet_V1.01.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0509
+  title: 'Quansheng_UV-K5_Firmware-: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5_Firmware-/blob/HEAD/hardware/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0510
+  title: 'Quansheng_UV-K5_Firmware-: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/Toysoft/Quansheng_UV-K5_Firmware-/blob/HEAD/hardware/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0511
+  title: 'td-m11: BK4819(V3) Application Note 20210428.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/voltcraftmakes/td-m11/blob/HEAD/docs/BK4819(V3)%20Application%20Note%2020210428.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819(V3) Application Note 2021-04-28, Chinese original (1161750 B)
+- id: S0512
+  title: 'td-m11: BK4819V3Registers_List_20201218.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/voltcraftmakes/td-m11/blob/HEAD/docs/BK4819V3Registers_List_20201218.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 V3 Registers List 2020-12-18 (byte-identical to gitee TinyRT copy, md5 0314b932)
+- id: S0513
+  title: 'td-m11: BK4819_Datasheet_V1.0.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/voltcraftmakes/td-m11/blob/HEAD/docs/BK4819_Datasheet_V1.0.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0514
+  title: 'closecall: 4829.docx'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/zawe2020/closecall/blob/HEAD/App/Datasheets/4829.docx
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0515
+  title: 'closecall: BK4829 Registers Table.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/zawe2020/closecall/blob/HEAD/App/Datasheets/BK4829%20Registers%20Table.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)
+- id: S0516
+  title: 'closecall: BK4829.pdf'
+  kind: pdf
+  chips:
+  - bk4819
+  url: https://github.com/zawe2020/closecall/blob/HEAD/App/Datasheets/BK4829.pdf
+  license: leaked
+  lang: en
+  status: candidate
+  wayback: null
+  notes: BK4819 Datasheet V1.0 (Word-printed, 22 pp, created 2020-11-20); byte-identical to gitee TinyRT copy (md5 5cd8c856)

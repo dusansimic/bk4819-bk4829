@@ -1,0 +1,55 @@
+min_version = "2026.11.0"
+
+[tools]
+python = "3.14.10"
+uv = "0.13.10"
+cmake = "4.5.1"
+ninja = "1.13.2"
+"vfox:jdx/vfox-gcc-arm-none-eabi" = "13.3.Rel1~amd64"
+"conda:clang-format" = "23.1.6"
+"conda:clang-tools" = "23.1.6"
+
+[tasks."catalog:check"]
+description = "Validate sources/catalog.yaml (pass --strict for stricter checks)"
+usage = 'flag "--strict" help="Require commit/sha256 for read/canonical entries"'
+run = 'uv run --project tools python -I -m bkdoc catalog-check ${usage_strict:+--strict}'
+
+[tasks."wayback:todo"]
+description = "Write sources/reports/wayback-todo.txt (URLs to archive)"
+run = "uv run --project tools python -I -m bkdoc wayback-todo"
+
+[tasks."wayback:import"]
+description = "Import 'original archived' URL pairs into catalog wayback: fields"
+usage = 'arg "<file>" help="File with original/archived URL pairs"'
+run = 'uv run --project tools python -I -m bkdoc wayback-import "${usage_file}"'
+
+[tasks."cache:fetch"]
+description = "Fetch sources into .cache/ (Phase 2)"
+run = 'echo "not implemented yet (Phase 2)"; exit 1'
+
+[tasks.dedup]
+description = "Deduplicate sources (Phase 2)"
+run = 'echo "not implemented yet (Phase 2)"; exit 1'
+
+[tasks."ref:build"]
+description = "Build reference drivers (Phase 4)"
+run = 'echo "not implemented yet (Phase 4)"; exit 1'
+
+[tasks."ref:test"]
+description = "Test reference drivers (Phase 4)"
+run = 'echo "not implemented yet (Phase 4)"; exit 1'
+
+[tasks."ref:arm-check"]
+description = "Cross-compile reference drivers with arm-none-eabi-gcc (Phase 4)"
+run = 'echo "not implemented yet (Phase 4)"; exit 1'
+
+[tasks.lint]
+description = "ruff check + format check on tools/"
+run = [
+  "uv run --project tools ruff check tools",
+  "uv run --project tools ruff format --check tools",
+]
+
+[tasks."tools:test"]
+description = "Run tools/ pytest suite"
+run = "uv run --project tools pytest"

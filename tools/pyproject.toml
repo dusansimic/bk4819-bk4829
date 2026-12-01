@@ -1,0 +1,38 @@
+[project]
+name = "bkdoc"
+version = "0.1.0"
+description = "Maintenance CLI for the bk4819-bk4829 source catalog"
+readme = "README.md"
+authors = [
+    { name = "Dušan Simić" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "pypdf>=7.2.0",
+    "rapidfuzz>=3.14.6",
+    "ruamel-yaml>=0.19.1",
+]
+
+[project.scripts]
+bkdoc = "bkdoc.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

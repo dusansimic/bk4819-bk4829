@@ -1,0 +1,9 @@
+.cache/
+build/
+mise.local.toml
+.env*
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
