@@ -7,6 +7,8 @@ from pathlib import Path
 
 from bkdoc import (
     apply,
+    audit_copy,
+    audit_sim,
     catalog,
     cite_check,
     dedup,
@@ -125,6 +127,35 @@ def _cmd_status_table(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_audit_similarity(args: argparse.Namespace) -> int:
+    entries = catalog.load(args.catalog)
+    refs = audit_sim.reference_files(args.reference)
+    res = audit_sim.run(
+        refs, entries, args.index, args.k, args.min_exact, args.min_structural, args.jobs
+    )
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(audit_sim.format_report(res, args.top) + "\n", encoding="utf-8")
+    code = res.code_hits()
+    longest = max((r.length for r in code), default=0)
+    print(
+        f"{len(refs)} reference files vs {res.corpus_count} corpus files: "
+        f"{len(code)} code run(s), {len(res.runs) - len(code)} data-table run(s), "
+        f"longest code run {longest}; report: {args.output}"
+    )
+    return 1 if args.fail_on_code and code else 0
+
+
+def _cmd_audit_copy(args: argparse.Namespace) -> int:
+    rep = audit_copy.run(Path.cwd(), args.cache, args.index, args.trivial)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(audit_copy.format_report(rep) + "\n", encoding="utf-8")
+    print(
+        f"{rep.committed} committed files; {len(rep.matches)} identical to third-party, "
+        f"{len(rep.binaries)} committed binary file(s); report: {args.output}"
+    )
+    return 1 if rep.matches or rep.binaries else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="bkdoc")
     p.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
@@ -172,6 +203,28 @@ def build_parser() -> argparse.ArgumentParser:
     st.add_argument("--docs", type=Path, default=DOCS)
     st.add_argument("--write", type=Path, help="replace the block between status markers")
     st.set_defaults(func=_cmd_status_table)
+    au = sub.add_parser("audit-similarity", help="clean-room similarity audit of reference/")
+    au.add_argument("--reference", type=Path, default=Path("reference"))
+    au.add_argument("--index", type=Path, default=Path(".cache/index.tsv"))
+    au.add_argument("--output", type=Path, default=Path("sources/reports/clean-room-audit.md"))
+    au.add_argument("-k", type=int, default=25, help="k-gram size in tokens")
+    au.add_argument("--min-exact", "--min", dest="min_exact", type=int, default=40)
+    au.add_argument("--min-structural", type=int, default=60)
+    au.add_argument("--top", type=int, default=5, help="runs listed per reference file")
+    au.add_argument("--jobs", type=int, default=None, help="parallelism (capped at cpu_count-2)")
+    au.add_argument("--fail-on-code", action="store_true", help="exit 1 on any code run")
+    au.set_defaults(func=_cmd_audit_similarity)
+    ac = sub.add_parser("audit-copy", help="check no third-party file is committed")
+    ac.add_argument("--cache", type=Path, default=Path(".cache"))
+    ac.add_argument("--index", type=Path, default=Path(".cache/index.tsv"))
+    ac.add_argument("--output", type=Path, default=Path("sources/reports/copy-audit.md"))
+    ac.add_argument(
+        "--trivial",
+        type=int,
+        default=audit_copy.TRIVIAL_BYTES,
+        help="ignore text files smaller than this many bytes",
+    )
+    ac.set_defaults(func=_cmd_audit_copy)
     return p
 
 

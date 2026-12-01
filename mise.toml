@@ -40,22 +40,59 @@ description = "Write dedup evidence reports to .cache/dedup/ (pass options after
 run = 'uv run --project tools python -I -m bkdoc dedup'
 
 [tasks."ref:build"]
-description = "Build reference drivers (Phase 4)"
-run = 'echo "not implemented yet (Phase 4)"; exit 1'
+description = "Build the reference drivers and host tests (build/host)"
+run = "cmake -S reference -B build/host -G Ninja && cmake --build build/host"
 
 [tasks."ref:test"]
-description = "Test reference drivers (Phase 4)"
-run = 'echo "not implemented yet (Phase 4)"; exit 1'
+description = "Build and run the reference driver host tests (set GV_STRICT=1 to fail on pending golden vectors)"
+run = [
+  "cmake -S reference -B build/host -G Ninja",
+  "cmake --build build/host",
+  "ctest --test-dir build/host --output-on-failure",
+]
 
 [tasks."ref:arm-check"]
-description = "Cross-compile reference drivers with arm-none-eabi-gcc (Phase 4)"
-run = 'echo "not implemented yet (Phase 4)"; exit 1'
+description = "Cross-compile the reference library for Cortex-M0+ and print object sizes"
+run = [
+  "cmake -S reference -B build/arm -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/arm-none-eabi.cmake -DCMAKE_BUILD_TYPE=MinSizeRel",
+  "cmake --build build/arm",
+  "arm-none-eabi-size -t build/arm/libbk48xx.a",
+]
+
+[tasks."docs:sources"]
+description = "Render docs/sources.md from the catalog"
+run = 'uv run --project tools python -I -m bkdoc sources-md'
+
+[tasks."docs:cite-check"]
+description = "Check citations in docs/ (pass --strict and/or paths after --)"
+run = 'uv run --project tools python -I -m bkdoc cite-check'
+
+[tasks."ref:golden"]
+description = "Collect yaml golden blocks into reference/tests/golden/ (JSON + C headers)"
+run = 'uv run --project tools python -I -m bkdoc golden'
+
+[tasks."docs:reg-index"]
+description = "Generate register index pages from frontmatter"
+run = 'uv run --project tools python -I -m bkdoc reg-index'
+
+[tasks."docs:status"]
+description = "Print README status table; pass --write README.md after -- to update"
+run = 'uv run --project tools python -I -m bkdoc status-table'
+
+[tasks."audit:similarity"]
+description = "Clean-room similarity audit of reference/ (pass --fail-on-code etc. after --)"
+run = 'uv run --project tools python -I -m bkdoc audit-similarity'
+
+[tasks."audit:copy"]
+description = "Check no third-party file is committed (hash compare vs .cache)"
+run = 'uv run --project tools python -I -m bkdoc audit-copy'
 
 [tasks.lint]
-description = "ruff check + format check on tools/"
+description = "ruff check + format check on tools/, clang-format check on reference/"
 run = [
   "uv run --project tools ruff check tools",
   "uv run --project tools ruff format --check tools",
+  "clang-format --dry-run --Werror reference/include/*.h reference/src/*.c reference/tests/*.c reference/tests/*.h",
 ]
 
 [tasks."tools:test"]
