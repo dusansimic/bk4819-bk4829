@@ -1,10 +1,11 @@
 """bkdoc command line interface."""
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
-from bkdoc import catalog, wayback
+from bkdoc import apply, catalog, dedup, fetch, wayback
 
 DEFAULT_CATALOG = Path("sources/catalog.yaml")
 DEFAULT_TODO = Path("sources/reports/wayback-todo.txt")
@@ -38,6 +39,38 @@ def _cmd_import(args: argparse.Namespace) -> int:
     return 1 if unmatched else 0
 
 
+def _cmd_apply(args: argparse.Namespace) -> int:
+    code, lines = apply.run(args.catalog, args.patch, dry_run=args.dry_run)
+    for line in lines:
+        print(line, file=sys.stderr if code else sys.stdout)
+    return code
+
+
+def _cmd_fetch(args: argparse.Namespace) -> int:
+    entries = catalog.load(args.catalog)
+    ids = {i.strip() for i in args.ids.split(",") if i.strip()} if args.ids else None
+    targets = [] if args.forks_only else fetch.select_targets(entries, ids, args.kind)
+    if args.forks or args.forks_only:
+        targets += fetch.fork_targets()
+    rows = fetch.run(targets, jobs=args.jobs, refresh=args.refresh)
+    summary = fetch.count_summary(rows)
+    for kind, c in sorted(summary["by_kind"].items()):
+        print(f"{kind}: ok={c['ok']} failed={c['failed']} (already cached={c['skipped']})")
+    for cls, n in sorted(summary["failures"].items()):
+        print(f"failure {cls}: {n}")
+    print(f"total {len(rows)}; report: {fetch.CACHE / 'fetch-report.json'}")
+    return 0
+
+
+def _cmd_dedup(args: argparse.Namespace) -> int:
+    res = dedup.run(args.catalog, jobs=args.jobs)
+    print(json.dumps(res, indent=2, sort_keys=True))
+    print(
+        f"reports: {fetch.CACHE / 'dedup'}/ (summary.md, code.json, pdf.json, web.json, lineage.*)"
+    )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="bkdoc")
     p.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
@@ -51,6 +84,21 @@ def build_parser() -> argparse.ArgumentParser:
     i = sub.add_parser("wayback-import", help="import archived URLs into the catalog")
     i.add_argument("file", type=Path)
     i.set_defaults(func=_cmd_import)
+    a = sub.add_parser("catalog-apply", help="apply a YAML patch to the catalog")
+    a.add_argument("patch", type=Path)
+    a.add_argument("--dry-run", action="store_true")
+    a.set_defaults(func=_cmd_apply)
+    f = sub.add_parser("cache-fetch", help="fetch sources into .cache/ (untrusted data)")
+    f.add_argument("--ids", help="comma-separated catalog ids")
+    f.add_argument("--kind", choices=sorted(catalog.KINDS))
+    f.add_argument("--forks", action="store_true", help="also fetch fork-candidates.yaml")
+    f.add_argument("--forks-only", action="store_true", help="only fetch fork candidates")
+    f.add_argument("--refresh", action="store_true", help="re-fetch even if cached")
+    f.add_argument("--jobs", type=int, default=None, help="parallelism (capped at cpu_count-2)")
+    f.set_defaults(func=_cmd_fetch)
+    d = sub.add_parser("dedup", help="write dedup evidence reports to .cache/dedup/")
+    d.add_argument("--jobs", type=int, default=None, help="parallelism (capped at cpu_count-2)")
+    d.set_defaults(func=_cmd_dedup)
     return p
 
 

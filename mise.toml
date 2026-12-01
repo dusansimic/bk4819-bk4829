@@ -24,12 +24,20 @@ usage = 'arg "<file>" help="File with original/archived URL pairs"'
 run = 'uv run --project tools python -I -m bkdoc wayback-import "${usage_file}"'
 
 [tasks."cache:fetch"]
-description = "Fetch sources into .cache/ (Phase 2)"
-run = 'echo "not implemented yet (Phase 2)"; exit 1'
+description = "Fetch catalog sources into .cache/ (pass options after --, e.g. --jobs 10 --forks)"
+run = 'uv run --project tools python -I -m bkdoc cache-fetch'
+
+[tasks."catalog:apply"]
+description = "Apply a YAML patch file to sources/catalog.yaml (--dry-run supported)"
+usage = '''
+arg "<patch>" help="Patch YAML file"
+flag "--dry-run" help="Validate and print, do not write"
+'''
+run = 'uv run --project tools python -I -m bkdoc catalog-apply ${usage_dry_run:+--dry-run} "${usage_patch}"'
 
 [tasks.dedup]
-description = "Deduplicate sources (Phase 2)"
-run = 'echo "not implemented yet (Phase 2)"; exit 1'
+description = "Write dedup evidence reports to .cache/dedup/ (pass options after --, e.g. --jobs 4)"
+run = 'uv run --project tools python -I -m bkdoc dedup'
 
 [tasks."ref:build"]
 description = "Build reference drivers (Phase 4)"

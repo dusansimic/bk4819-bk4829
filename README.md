@@ -54,5 +54,6 @@ Host requirement (not provided by mise): a system C compiler (gcc), e.g. `sudo d
 | `mise run wayback:import <file>` | Import `original -> archived` URL pairs into catalog `wayback:` fields |
 | `mise run lint` | ruff check + format check on `tools/` |
 | `mise run tools:test` | pytest for `tools/` |
-| `mise run cache:fetch`, `dedup` | Not implemented yet (Phase 2) |
+| `mise run cache:fetch` | Fetch catalog sources into `.cache/` |
+| `mise run dedup` | Write dedup evidence reports to `.cache/dedup/` (see `summary.md`) |
 | `mise run ref:build`, `ref:test`, `ref:arm-check` | Not implemented yet (Phase 4) |
