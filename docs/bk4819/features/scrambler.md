@@ -24,7 +24,7 @@ Related: [tones-selcall.md](tones-selcall.md) (REG_71 tone word), sequences: [..
 | Item | Value | Conf. | Sources |
 |---|---|---|---|
 | REG_31[1] | 1 = enable scramble, 0 = disable (reset 0) | DS | [S0466 p.10], [S0463 p.8] |
-| REG_71 reset | 0x8517 = 3300 Hz | DS | [S0466 p.25-26], [S0463 p.9] |
+| REG_71 reset | 0x8517 = 3300 Hz | DS | [S0466 p.25-26], [S0463 p.8] |
 | Word, 13/26 MHz crystal | `word = f_Hz * 10.32444` (3300 Hz -> 34071 = 0x8517) | DS | [S0463 p.9] |
 | Word, 12.8/19.2/25.6/38.4 MHz | `word = f_Hz * 10.48576` | DS | [S0463 p.9] |
 | Frequency range | keep the inversion frequency between 2.6 and 3.5 kHz | DS | [S0463 p.9] |
@@ -50,7 +50,7 @@ register setup and again at PTT; it disables it for DTMF and tone transmission a
 | `0x68DC + n*0x408` | 0x68DC | 0x6CE4 | 0x70EC | 0x74F4 | 0x78FC | 0x7D04 | 0x810C | 0x8514 | 0x891C | 0x8D24 |
 | exact `round(f * 10.32444)` | 0x68DC | 0x6CE4 | 0x70EC | 0x74F5 | 0x78FD | 0x7D06 | 0x810E | 0x8517 | 0x891F | 0x8D28 |
 
-The step table is arithmetic over the S0001 formula; the "exact" row is the vendor formula. They differ by up to 4 counts (0.4 Hz) at 3500 Hz. [S0001 driver/bk4819.c#L399-L406], [S0463 p.9] INFER
+The step table is arithmetic over the S0001 formula; the "exact" row is the vendor formula. They differ by up to 4 counts (0.4 Hz) at 3500 Hz. [S0001 driver/bk4819.c#L399-L406], [S0463 p.8] INFER
 
 ## Variants
 

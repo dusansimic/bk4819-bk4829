@@ -80,6 +80,7 @@ Conventions for GPIO names: both numbering schemes are given in [C010](#c010); e
 | [C064](#c064) | BK4829 | DTMF receive code register on RT-950 Pro (S0096) | resolved | [29/REG_0B](bk4829/registers/REG_0B.md), [29/REG_0D](bk4829/registers/REG_0D.md), [29/REG_0E](bk4829/registers/REG_0E.md), [bk4819/features/dtmf](bk4819/features/dtmf.md) |
 | [C065](#c065) | BK4829 | REG_28 / REG_29 meaning on BK4829 | resolved | [29/REG_28](bk4829/registers/REG_28.md), [29/REG_29](bk4829/registers/REG_29.md), [bk4829/features/compander](bk4829/features/compander.md) |
 | [C066](#c066) | BK4819, BK4829 | Mic gain field width (REG_7D) | resolved | [19/REG_7D](bk4819/registers/REG_7D.md), [29/REG_7D](bk4829/registers/REG_7D.md) |
+| [C067](#c067) | BK4819, BK4829 | DTMF threshold field width (REG_24: bits 12:7 vs 14:7) | unresolved | [19/REG_24](bk4819/registers/REG_24.md), [29/REG_24](bk4829/registers/REG_24.md), [bk4819/features/dtmf](bk4819/features/dtmf.md) |
 
 ## Bus and framing
 
@@ -647,6 +648,21 @@ Chips: BK4819, BK4829. Status: **resolved**.
 **Reference driver follows:** BK4819: 5-bit field; BK4829: 6-bit field.
 
 Affected pages: [19/REG_7D](bk4819/registers/REG_7D.md), [29/REG_7D](bk4829/registers/REG_7D.md)
+
+<a id="c067"></a>
+### C067: DTMF threshold field width (REG_24: bits 12:7 vs 14:7)
+
+Chips: BK4819, BK4829. Status: **unresolved**.
+
+- Vendor documents (V3 lists, V1.1 table, TRM, BK4829 table) define only REG_24 bits 5, 4 and 3:0; no threshold field and no width is given [S0466 p.8] [S0463 p.15-16] [S0454 p.3] [S0471 p.3] [S0486 p.10]. The reset value 0x8C5E nevertheless has bits 15, 11, 10 and 6 set [S0466 p.25] [S0486 p.38].
+- A: threshold is a 6-bit field, bits 12:7 (maximum 63): the Beken reference driver comments the value range as 0 to 63 and stock uses 24 [S0086 inc/bk_include.h#L112]; the DualTachyon header mask `0x2F << 7` is also at most 6 bits wide (and itself malformed) [S0001 driver/bk4819-regs.h#L179]; the S0002 author reports 0..63 does not work "with A and B" tones [S0002 driver/bk4819.c#L860-L870].
+- B: threshold is an 8-bit field, bits 14:7 (0..255): the K1 reference firmware names the field `<14:7>` and comments the range 0 ~ 255 and 128 ~ 247 decoding non-Quansheng radios [S0005 App/driver/bk4829.c#L970-L998], [S0002 driver/bk4819.c#L860-L876]; value 130 = 0x82 needs bit 14 (130 << 7 = 0x4100) [S0002 driver/bk4819.c#L866-L876] (computed). Stock values 24 (0x8C7E) and 15 (0x87FF) fit either width [S0001 driver/bk4819.c#L421-L432] [S0084 drivers/bk4829/src/lib.rs#L567].
+
+**Assessment:** Values of 128 or more cannot be written into a 6-bit field, and two independent firmware authors write them and report them working, so the field is at least 8 bits wide (bits 14:7). The 0..63 range comes from a vendor-derived code comment and is the stock operating range, not a hardware limit. Bit 15 stays an always-1 bit. Not confirmed by a Beken register definition, hence unresolved. Related: [C041](#c041) (best threshold value).
+
+**Reference driver follows:** 8-bit field 14:7.
+
+Affected pages: [bk4819/registers/REG_24.md](bk4819/registers/REG_24.md), [bk4829/registers/REG_24.md](bk4829/registers/REG_24.md), [bk4819/features/dtmf.md](bk4819/features/dtmf.md)
 
 ## Signaling
 

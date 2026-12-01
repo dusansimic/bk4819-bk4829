@@ -206,7 +206,7 @@ TX retune order seen in K5 stock: REG_38, REG_39, prepare TX (REG_37 = 0x1D0F, R
 | ~50 us between the two REG_30 writes | RT-950 stock (BK4829) | MULTI | [S0084 drivers/bk4829/src/lib.rs#L45-L47] [S0096 src/drivers/bk4829.c#L57-L72] |
 | 200 us | Kezii spectrum default settle after retrigger | SINGLE | [S0116 cross/rquansheng/src/spectrum.rs#L14-L23] |
 | poll REG_63 low byte until < 255, 100 us per poll | egzumer spectrum (glitch register as "settled" indicator) | SINGLE | [S0003 app/spectrum.c#L315-L322] |
-| discard first RSSI after a tune | K1/K5 spectrum and scanners | MULTI within one lineage | [S0237 docs/bk4829-upstream-evidence.md#L22] [S0237 src/radio/bk4829_scanner_adapter.c#L56] |
+| discard first RSSI after a tune | K1/K5 spectrum and scanners | MULTI within one lineage | [S0237 docs/bk4829-upstream-evidence.md#L22] [S0237 src/radio/bk4829_scanner_adapter.c#L65-L72] |
 | 10-20 ms after retune; 70 ms watch dwell | RT-950 Pro stock scan/watch/scope, as measured by Ferrite | SINGLE | [S0083 manual/21-scope.md#L41] [S0083 manual/14-scanning.md#L62, L88] |
 | 30 ms RX settle (software constant); 2 ms wake | RT-950 OEM-based firmware | SINGLE | [S0214 source/custom/voice_rx.hpp#L34-L36] |
 | 2 ms after REG_30 = 0xC1FE; 10 ms before and 5 ms after it in nicFW890; 10 ms / 5 ms / 10 ms steps in K5 stock | TX key-up | SINGLE each | [S0147 Source/radio.c#L359-L364] [S0235 nicfw/bk4819/bk4819.c#L374-L390] [S0001 radio.c#L672-L681] |

@@ -9,7 +9,7 @@ documented_by_vendor: true
 
 # REG_44: TX 300 Hz AF response coefficient 1
 
-First of two 16-bit coefficients (with REG_45) shaping the 300 Hz TX audio response; reset 0x9009 [S0466 p.17][S0466 p.25] DS. The vendor reference code adjusts it together with REG_45 through a dB-indexed table [S0086 src/bk_driver.c#L395-L545]. Mirror registers: REG_54/REG_55 (RX 300 Hz), REG_74 (TX 3 kHz), REG_75 (RX 3 kHz).
+First of two 16-bit coefficients (with REG_45) shaping the 300 Hz TX audio response; reset 0x9009 [S0466 p.17][S0466 p.25] DS. The vendor reference code adjusts it together with REG_45 through a dB-indexed table [S0086 src/bk_driver.c#L436-L545]. Mirror registers: REG_54/REG_55 (RX 300 Hz), REG_74 (TX 3 kHz), REG_75 (RX 3 kHz).
 
 ## Fields
 

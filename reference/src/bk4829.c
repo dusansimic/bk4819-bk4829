@@ -31,6 +31,11 @@ typedef struct {
  * Internal helpers
  * -------------------------------------------------------------------------------------- */
 
+/* Saturate a 64-bit word value to 16 bits (a wrapped tone/CTCSS word would be a wrong tone). */
+static uint16_t sat16(uint64_t v) {
+    return v > 0xFFFFu ? 0xFFFFu : (uint16_t)v;
+}
+
 static int rd(bk4829_t *dev, uint8_t reg, uint16_t *val) {
     if (dev == NULL || val == NULL) {
         return BK48XX_EINVAL;
@@ -753,7 +758,7 @@ int bk4829_tx_off(bk4829_t *dev, bk4829_tx_off_style_t style) {
 
 uint16_t bk4829_ctc1_word(uint16_t dhz) {
     /* dhz / 10 * 20.64888 = dhz * 2.064888; 64-bit to avoid overflow above 208 Hz. */
-    return U16(((uint64_t)dhz * 2064888u + 500000u) / 1000000u);
+    return sat16(((uint64_t)dhz * 2064888u + 500000u) / 1000000u);
 }
 
 uint16_t bk4829_ctc2_word(uint16_t dhz) {
@@ -927,11 +932,11 @@ int bk4829_subtone_scan_read(bk4829_t *dev, uint32_t scale_x1000, bk4829_subtone
  * -------------------------------------------------------------------------------------- */
 
 uint16_t bk4829_tone_word(uint32_t hz) {
-    return U16(((uint64_t)hz * 1032444u + 50000u) / 100000u);
+    return sat16(((uint64_t)hz * 1032444u + 50000u) / 100000u);
 }
 
 uint16_t bk4829_tone_word_dhz(uint32_t dhz) {
-    return U16(((uint64_t)dhz * 1032444u + 500000u) / 1000000u);
+    return sat16(((uint64_t)dhz * 1032444u + 500000u) / 1000000u);
 }
 
 uint16_t bk4829_tone_gain_word(bool en1, uint8_t gain1, bool en2, uint8_t gain2) {
@@ -1101,12 +1106,12 @@ int bk4829_set_scrambler(bk4829_t *dev, bool enable, uint16_t hz) {
  * -------------------------------------------------------------------------------------- */
 
 uint16_t bk4829_fsk_baud_word(uint16_t baud) {
-    return U16(((uint64_t)baud * 1032444u + 50000u) / 100000u);
+    return sat16(((uint64_t)baud * 1032444u + 50000u) / 100000u);
 }
 
 uint16_t bk4829_fsk_length_word(uint16_t bytes) {
     if (bytes < 1u || bytes > 2048u) {
-        return 0u;
+        return 0xFFFFu; /* never a valid word: the largest valid one is 0xFFE0 */
     }
     unsigned n = (unsigned)bytes - 1u;
     return U16(((n & 0xFFu) << 8) | (((n >> 8) & 7u) << 5));
@@ -1143,7 +1148,7 @@ int bk4829_fsk_configure(bk4829_t *dev, const bk4829_fsk_cfg_t *cfg) {
         return BK48XX_EINVAL;
     }
     uint16_t len = bk4829_fsk_length_word(cfg->length);
-    if (len == 0u || cfg->tone2_gain > 127u) {
+    if (len == 0xFFFFu || cfg->tone2_gain > 127u) {
         return BK48XX_EINVAL;
     }
     TRY(wr(dev, BK4829_REG_58, bk4829_fsk_mode_word(cfg, true)));

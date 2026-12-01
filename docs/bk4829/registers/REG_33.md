@@ -46,4 +46,6 @@ Reset value (whole word): 0xFF00 [S0486 p.39] DS
 - Bits are shadowed in firmware (a RAM copy is re-written on every change) because the register is write-mostly and several functions share it [S0005 App/driver/bk4829.c#L441]. SINGLE
 - Board specific: on the K5V3/K1 radio the PA enable is the BK4829 pin 29 output (bit 5, mask 0x20) [S0533 sim/renode/PY32_BK4819.cs#L398-L400]. SINGLE
 
+**GPIO labels:** this page uses the V1.1/BK4829-datasheet pin labels (GPIO0 = PIN2 ... GPIO6 = PIN28). Conflict [C010](../../conflicts.md#c010) (GPIO numbering) applies to BK4829 as well as BK4819: the 2021 V3 list and stock firmware use the legacy labels (PIN28 = GPIO0 ... PIN2 = GPIO6), so legacy label n = 6 - n shown here; pin number and register bit position are identical under both labelings. [S0486 p.16-19] [S0471 p.7] DS
+
 See also (source conflicts): [C010](../../conflicts.md#c010) GPIO numbering (pin to GPIOn label and register bits).

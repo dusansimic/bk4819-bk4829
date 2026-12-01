@@ -53,8 +53,16 @@ static void test_tone_words(void) {
     CHECK_EQ(bk4829_fsk_baud_word(2400), 0x60CB);
     CHECK_EQ(bk4829_fsk_length_word(2040), 0xF7E0);
     CHECK_EQ(bk4829_fsk_length_word(72), 0x4700);
-    CHECK_EQ(bk4829_fsk_length_word(0), 0);
-    CHECK_EQ(bk4829_fsk_length_word(2049), 0);
+    CHECK_EQ(bk4829_fsk_length_word(1), 0); /* N - 1 = 0 is a valid one-byte frame (R1-04) */
+    CHECK_EQ(bk4829_fsk_length_word(2048), 0xFFE0);
+    CHECK_EQ(bk4829_fsk_length_word(0), 0xFFFF);
+    CHECK_EQ(bk4829_fsk_length_word(2049), 0xFFFF);
+    /* R1-03: words saturate instead of wrapping (7000 Hz * 10.32444 = 72271 > 0xFFFF). */
+    CHECK_EQ(bk4829_tone_word(7000u), 0xFFFF);
+    CHECK_EQ(bk4829_tone_word(65535u), 0xFFFF);
+    CHECK_EQ(bk4829_tone_word_dhz(70000u), 0xFFFF);
+    CHECK_EQ(bk4829_fsk_baud_word(65535u), 0xFFFF);
+    CHECK_EQ(bk4829_ctc1_word(65000u), 0xFFFF);
     CHECK_EQ(bk4829_scrambler_word(2599), 0);
     CHECK_EQ(bk4829_scrambler_word(3501), 0);
     CHECK(bk4829_scrambler_word(3000) != 0);
@@ -106,6 +114,20 @@ static void test_arg_errors(void) {
     (void)bk4829_attach(&dev, &m.hal);
     CHECK_EQ(bk4829_attach(NULL, &m.hal), BK48XX_EINVAL);
     CHECK_EQ(bk4829_fsk_configure(&dev, NULL), BK48XX_EINVAL);
+    /* R1-04: a one-byte frame is accepted (REG_5D length field 0), zero and 2049 are not. */
+    {
+        bk4829_fsk_cfg_t cfg;
+        bk4829_fsk_cfg_aircopy(&cfg, 1u);
+        CHECK_EQ(bk4829_fsk_configure(&dev, &cfg), BK48XX_OK);
+        CHECK_EQ(m.regs[0x5D], 0x0000);
+        bk4829_fsk_cfg_aircopy(&cfg, 0u);
+        CHECK_EQ(bk4829_fsk_configure(&dev, &cfg), BK48XX_EINVAL);
+        bk4829_fsk_cfg_aircopy(&cfg, 2049u);
+        CHECK_EQ(bk4829_fsk_configure(&dev, &cfg), BK48XX_EINVAL);
+    }
+    /* R1-03: an out-of-range CTCSS frequency must not wrap into a valid word. */
+    CHECK_EQ(bk4829_ctcss_rx(&dev, 65000u, 0x20u), BK48XX_EINVAL);
+    CHECK_EQ(bk4829_ctcss_tx(&dev, 65000u, 0x20u), BK48XX_EINVAL);
     m.xfer_fail = -1;
     CHECK_EQ(bk4829_set_frequency(&dev, 145500000u), BK48XX_EBUS);
     CHECK_EQ(bk4829_reset(&dev), BK48XX_EBUS);

@@ -9,7 +9,7 @@ documented_by_vendor: true
 
 # REG_5C: FSK CRC enable
 
-Bit 6 enables the hardware CRC at the end of an FSK frame. Reset 0x56F9 (bit 6 = 1, CRC enabled) [S0466 p.21][S0466 p.26] DS. REG_56 (reset 0x1021, the CRC-CCITT polynomial value; INFER) is probably the CRC polynomial or seed; no field table exists and no implementation touches it [S0466 p.26].
+Bit 6 enables the hardware CRC at the end of an FSK frame. Reset 0x56F9 (bit 6 = 1, CRC enabled) [S0466 p.21][S0466 p.26] DS. REG_56 (reset 0x1021, the CRC-CCITT polynomial value; INFER) is probably the CRC polynomial or seed; no field table exists and no implementation touches it [S0466 p.25].
 
 ## Fields
 

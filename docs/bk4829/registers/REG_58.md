@@ -34,7 +34,7 @@ Reset value (whole word): 0x0000 [S0486 p.39] DS
 | 0x37C3 | K1 stock TX word (FFSK/FSK variant): TX mode 001, RX mode 101 ..., enable | SINGLE | [S0046 openocd/fw_annotated.c#L19931] |
 | 0x00C8 / 0x3FC2 | RT-950 Pro stock: FSK 2.4K (bits 3:1 = 100) / FFSK 1200/1800 with RX gain 3; the driver sets bit 0 | SINGLE | [S0084 drivers/bk4829/src/lib.rs#L260-L263], [S0084 drivers/bk4829/src/lib.rs#L589] |
 | 0x00E9 | Direct 2-FSK RX at 2400 baud, preamble 0x55: worked with REG_72 = 0x60CB and RX HPF off | SINGLE | [S0438] |
-| 0x0000 | Modem off | MULTI | [S0005 App/driver/bk4829.c#L1831], [S0046 openocd/fw_annotated.c#L19931], [S0084 drivers/bk4829/src/lib.rs#L660-L662] |
+| 0x0000 | Modem off | MULTI | [S0005 App/driver/bk4829.c#L1831], [S0046 openocd/fw_annotated.c#L19954], [S0084 drivers/bk4829/src/lib.rs#L660-L662] |
 
 ## Notes
 

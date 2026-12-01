@@ -72,7 +72,7 @@ codeword; an SDR read bit 13 clear with the normal codeword as 047N (the inverse
 
 1. REG_51 = 0x104A (Ferrite) or 0x9040 (K1/K10 Pro: leaves TX enable on). [S0084 drivers/bk4829/src/lib.rs#L507-L512] [S0005 App/driver/bk4829.c#L565] MULTI
 2. REG_07 = round(f x 20.64888) (mode bits 000). [S0486 p.4] DS
-3. REG_52 = 0x0292 (Ferrite). [S0084 drivers/bk4829/src/lib.rs#L513] SINGLE
+3. REG_52 = 0x0292 (Ferrite). [S0084 drivers/bk4829/src/lib.rs#L511] SINGLE
 4. Optionally REG_07 = 0x2000 | (25391/55) for tail detection (same register, mode 1). [S0084 drivers/bk4829/src/lib.rs#L532-L534] SINGLE
 
 ### Receive or transmit DCS

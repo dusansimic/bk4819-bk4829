@@ -9,14 +9,14 @@ documented_by_vendor: true
 
 # REG_19: Microphone PGA automatic gain control (MIC AGC) disable
 
-Bit 15 turns the automatic gain control of the microphone PGA off (1) or on (0). The vendor says it must be disabled for the digital-radio (DMR) use case, together with the AF level controller ALC (REG_4B bit 5). The reset value is 0x9041, i.e. the AGC is disabled after reset. [S0466 p.7] [S0463 p.27] [S0466 p.25]
+Bit 15 turns the automatic gain control of the microphone PGA off (1) or on (0). The vendor says it must be disabled for the digital-radio (DMR) use case, together with the AF level controller ALC (REG_4B bit 5). The reset value is 0x9041, i.e. the AGC is disabled after reset. [S0466 p.7] [S0463 p.27] [S0466 p.26]
 
 ## Fields
 
 | Bits | Name | Access | Reset | Description | Conf. | Sources |
 |---|---|---|---|---|---|---|
 | 15 | MIC_AGC_DISABLE | RW | 1 | 1 = MIC AGC disabled, 0 = enabled | DS | [S0466 p.7], [S0463 p.27] |
-| 14:0 | (undocumented) | RW | 0x1041 | reset 0x1041 in these bits (bit 12, bit 6, bit 0 set); firmwares preserve this value | DS | [S0466 p.25] |
+| 14:0 | (undocumented) | RW | 0x1041 | reset 0x1041 in these bits (bit 12, bit 6, bit 0 set); firmwares preserve this value | DS | [S0466 p.26] |
 
 ## Values used in practice
 

@@ -77,7 +77,7 @@ tune and run the CTCSS/CDCSS scan [S0463 p.37]. DS.
 | hawk5 scanner | `REG_38/39` cached (only changed word is written); "precise" mode writes `REG_30 = 0x0200` then restores the saved `REG_30` (recalibration), fast mode only clears `REG_30<15>` and restores | 1200 us (precise) or 50 us (fast) | `REG_67` | SINGLE | [S0075 src/driver/bk4819.c#L433-L450], [S0075 src/helper/scan.c#L36], [S0075 src/helper/scan.c#L66-L73] |
 | D10S / armel K1 scanners (BK4829) | tune, receiver setup | configured settle interval; discard the first RSSI after tuning; optional Turbo: poll `REG_63` (>= 200 busy) then accept when readings are stable | `REG_67 & 0x1FF` | SINGLE | [S0237 docs/bk4829-upstream-evidence.md#L21-L22], [S0237 docs/spectrum-algorithm.md#L25] |
 | Ferrite scope (K1 stock-derived) | `REG_38/39`; `REG_30 = 0x0200` then `0xBFF1` (VCO recalibration) | dwell about 10 ms (stock tick) | `REG_67`; bar = average of this and last sweep | SINGLE | [S0083 manual/21-scope.md#L41] |
-| AFIK (Rust) | frequency scan words; `REG_30` AF DAC bit cleared during the probe | read `REG_63` up to 8 times until < 200, then RSSI | `REG_67` | SINGLE | [S0132 crates/radio-bk4819/src/receive.rs#L116-L124], [S0132 docs/receive-control.md] |
+| AFIK (Rust) | frequency scan words; `REG_30` AF DAC bit cleared during the probe | read `REG_63` up to 8 times until < 200, then RSSI | `REG_67` | SINGLE | [S0132 crates/radio-bk4819/src/receive.rs#L116-L124] |
 
 The retrigger rule: after writing a new frequency, the VCO must be recalibrated by pulsing `REG_30<15>` (cleared then set) or
 re-writing the whole `REG_30`; without it the synthesizer may not lock to the new channel (K5 spectrum and OneOfEleven

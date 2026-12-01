@@ -100,7 +100,7 @@ page is owned by K1).
 
 | Fact | Conf. | Sources |
 |---|---|---|
-| REG_38/39 frequency word (10 Hz units, low word then high word), REG_3B/3C crystal fields and tone/CTCSS word formulas (x10.32444 and x20.64888 for 26 MHz) are the same in both vendor tables. | DS | [S0486 p.21] [S0486 p.4-5] [S0466 p.14] [S0463 p.9] |
+| REG_38/39 frequency word (10 Hz units, low word then high word), REG_3B/3C crystal fields and tone/CTCSS word formulas (x10.32444 and x20.64888 for 26 MHz) are the same in both vendor tables. | DS | [S0486 p.21] [S0486 p.4-5] [S0466 p.14] [S0463 p.8] [S0463 p.13] |
 | BK4819 documents REG_3D as the IF selection (reset 0x2AAB = 8.46 kHz IF, 0xE555 = 4.23 kHz, doubled when REG_43<5> = 1). The BK4829 table has no REG_3D text and its default table shows REG_3D = 0x0000 but REG_1D = 0x2AAB (BK4819: REG_1D 0x0000, REG_3D 0x2AAB). BK4829 stock firmware writes REG_1D = 0xE555, the value the BK4819 table names the 4.23 kHz IF. Inferred: the IF-select register moved from REG_3D to REG_1D on BK4829. K1-family firmware additionally still writes REG_3D (0x2AAB for FM, 0 for USB); the stock K1 decompile does not. | INFER | [S0466 p.14] [S0486 p.39] [S0466 p.26] [S0046 openocd/fw_annotated.c#L19420] [S0005 App/driver/bk4829.c#L178] [S0005 App/radio.c#L1207] |
 | REG_3E (band-select threshold = VCO max / 96 / 640) is documented the same on both chips; stock init writes 0x94C6 on BK4829 and 0xA037 on K5. | MULTI | [S0486 p.21] [S0466 p.14] [S0046 openocd/fw_annotated.c#L19423] [S0001 driver/bk4819.c#L64] |
 

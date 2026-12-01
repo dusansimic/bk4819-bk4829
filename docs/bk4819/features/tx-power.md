@@ -62,11 +62,11 @@ below the split and 0x22 above; OneOfEleven moves the split to 265 MHz and treat
 [S0001 driver/bk4819.c#L301-L319], [S0002 driver/bk4819.c#L556-L575], [S0003 driver/bk4819.c#L666-L688],
 [S0075 src/driver/bk4819.c#L883-L886], [S0086 src/bk4819_ll.c#L522-L538].
 
-Bias comes from calibration: stock EEPROM holds, per band (16 bytes) and per power level (low/mid/high), three
-bytes (lower-edge, middle, upper-edge); the value is interpolated across the band by frequency:
-`f <= lower -> low; f >= upper -> high; f <= mid -> mid + (mid - low)*(f - lower)/(mid - lower); else
-mid + (high - mid)*(f - mid)/(upper - mid)` (as coded, including the odd use of `mid - low` below the middle)
-[S0001 radio.c#L405-L409], [S0001 frequencies.c#L103-L118], [S0003 radio.c#L455-L480]. SINGLE lineage.
+Bias comes from calibration (firmware policy, not chip behaviour): the stock EEPROM holds, per band (16 bytes) and per power level (low/mid/high), three calibration bytes taken at the lower band edge, the band middle and the upper band edge; the firmware turns them into one bias by frequency. The three bytes are called `low`, `mid`, `high` below (bias at lower edge, middle, upper edge); the middle frequency is the average of the band limits. [S0001 radio.c#L405-L409], [S0003 radio.c#L455-L480]. SINGLE lineage.
+
+What the sources do, in order: `f <= lower` returns `low`; `f >= upper` returns `high`; `f <= middle` returns `mid + (mid - low)*(f - lower)/(middle - lower)`; otherwise `mid + (high - mid)*(f - middle)/(upper - middle)` (integer arithmetic). [S0001 frequencies.c#L103-L118], [S0003 radio.c#L455-L480] SINGLE
+
+Observation (not chip behaviour): the lower-half branch starts from `mid` instead of `low`, so the result jumps from `low` at the band edge to about `mid` just above it and then rises above `mid` up to `2*mid - low` at the middle, where the upper branch restarts at `mid`. A continuous linear interpolation would use `low + (mid - low)*(f - lower)/(middle - lower)`. This is most likely a bug in the DualTachyon-derived firmware; the other lineages' interpolation was not checked. A driver should treat the bias as a calibration input and may use the continuous form. INFER (reasoning: discontinuity at both ends of the lower half and a non-monotonic result when `mid > low`)
 
 Other PA writers:
 

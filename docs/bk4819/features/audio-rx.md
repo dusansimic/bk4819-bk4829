@@ -33,7 +33,7 @@ Reset word 0x33CF [S0466 p.25]. DS.
 
 Gain2 formula: code 1 is -25.5 dB and code 63 is +5.5 dB, so `gain_dB = (code - 52) * 0.5` for code >= 1
 (derived from the vendor range; the ARDF fork lists the same end points "1 = -25.5 dB ... 63 = +5.5 dB")
-[S0109 firmware-v1/app/ardf.c#L92-L96]. INFER. BK4829 range is -28 dB to +3.5 dB [S0486 p.26-27] so `(code - 56) * 0.5` there.
+[S0109 firmware-v1/app/ardf.c#L91-L93]. INFER. BK4829 range is -28 dB to +3.5 dB [S0486 p.26-27] so `(code - 56) * 0.5` there.
 
 ### Values written
 
@@ -41,7 +41,7 @@ Gain2 formula: code 1 is -25.5 dB and code 63 is +5.5 dB, so `gain_dB = (code - 
 |---|---|---|---|---|
 | K5 stock (FM) | `0xB000 | (VOLUME_GAIN << 4) | DAC_GAIN` with calibration defaults 58 and 8 = 0xB3A8 | EEPROM bytes at 0x1F88+6/7; out of range falls back to 58 / 8 | SINGLE | [S0001 app/app.c#L351-L358], [S0001 board.c#L735-L750] |
 | K5 stock (AM) | fixed 0xB3A8 | | SINGLE | [S0001 app/app.c#L350-L352] |
-| K5 init | 0xB3A8 | `(11<<12) | (0<<10) | (58<<4) | (8<<0)` | MULTI | [S0001 driver/bk4819.c#L46], [S0002 driver/bk4819.c#L93-L96], [S0075 src/driver/bk4819.c#L1228-L1235], [S0225 driver/bk4819.c#L473-L495] |
+| K5 init | 0xB3A8 | `(11<<12) | (0<<10) | (58<<4) | (8<<0)` | MULTI | [S0001 driver/bk4819.c#L46], [S0002 driver/bk4819.c#L93-L96], [S0075 src/driver/bk4819.c#L1228-L1235] |
 | RT-890 OEFW | per-band calibration word for narrow / wide; AM lowers a DAC nibble above 4 by 4; FM lowers it by 3 when REG_01 reads 2, 3, 6 or 7 (undocumented register) | | SINGLE | [S0225 driver/bk4819.c#L155-L169], [S0225 driver/bk4819.c#L473-L495] |
 | omegatee | `Gain2 = 0x3F`, DAC = 0xF, Gain1 = -6 dB for FM (code 1), 0 dB for AM/SSB | | SINGLE | [S0268 driver/bk4819.c#L756-L775] |
 | OpenRTX C62 | init 0xB3C1; M17 RX uses Gain1 = -6 dB, Gain2 = 0x3F | | SINGLE | [S0546 platform/drivers/baseband/BK4819.c#L68], [S0546 platform/drivers/baseband/radio_C62.cpp#L137-L138] |

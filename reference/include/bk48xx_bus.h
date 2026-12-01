@@ -24,10 +24,14 @@ extern "C" {
  * @param reg 7-bit register address (bit 7 is ignored/masked).
  * @return BK48XX_OK, BK48XX_EBUS (xfer failed), BK48XX_EINVAL (NULL argument or missing pin
  *         callbacks).
+ *
+ * KB: docs/common/serial-bus.md (Frame format, Read sequence and SDATA turnaround).
+ * Confidence: DS (frame, tNXT), MULTI (R/W polarity). Conflict: C001.
  */
 int bk48xx_bus_read(const bk48xx_hal_t *hal, uint8_t reg, uint16_t *val);
 
-/** Write a 16-bit register. Same return codes as bk48xx_bus_read. */
+/** Write a 16-bit register. Same return codes as bk48xx_bus_read.
+ * KB: docs/common/serial-bus.md (Write sequence). Confidence: DS (frame), MULTI (polarity). */
 int bk48xx_bus_write(const bk48xx_hal_t *hal, uint8_t reg, uint16_t val);
 
 #ifdef __cplusplus

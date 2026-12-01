@@ -22,7 +22,7 @@ Reset value (whole word): 0x0038 [S0486 p.39] DS
 | 9:8 | LNA_GAIN_SHORT | RW | - | LNA short-path gain: 11 = 0 dB, 10 = -11 dB, 01 = -16 dB, 00 = -19 dB | DS | [S0486 p.8] |
 | 7:5 | LNA_GAIN | RW | - | LNA gain: 111 = 0 dB, 110 = -2 dB, 101 = -4 dB, 100 = -6 dB, 011 = -9 dB, 010 = -14 dB, 001 = -19 dB, 000 = -24 dB | DS | [S0486 p.8] |
 | 4:3 | MIXER_GAIN | RW | - | Mixer gain: 11 = 0 dB, 10 = -3 dB, 01 = -6 dB, 00 = -8 dB | DS | [S0486 p.8] |
-| 2:0 | PGA_GAIN | RW | - | PGA gain: 111 = 0 dB, 110 = -3 dB, 101 = -6 dB, 100 = -9 dB, 011 = -15 dB, 010 = -21 dB, 001 = -27 dB, 000 = -33 dB | DS | [S0486 p.8] |
+| 2:0 | PGA_GAIN | RW | - | PGA gain: 111 = 0 dB, 110 = -3 dB, 101 = -6 dB, 100 = -9 dB, 011 = -15 dB, 010 = -21 dB, 001 = -27 dB, 000 = -33 dB | DS | [S0486 p.9] |
 
 ## Values used in practice
 

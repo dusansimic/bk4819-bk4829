@@ -15,7 +15,7 @@ Reset 0x4711 per the default table; not otherwise documented. Stock-derived init
 
 | Bits | Name | Access | Reset | Description | Conf. | Sources |
 |---|---|---|---|---|---|---|
-| 15:0 | (undocumented) | RW | 0x4711 | no description (one source calls its AM variants "noise gate time constants") | DS | [S0466 p.25], [S0075 src/driver/bk4819.c#L507] |
+| 15:0 | (undocumented) | RW | 0x4711 | no description (one source calls its AM variants "noise gate time constants") | DS | [S0466 p.25], [S0075 src/driver/bk4819.c#L505] |
 
 ## Values used in practice
 

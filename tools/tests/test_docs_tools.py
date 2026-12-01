@@ -205,3 +205,13 @@ def test_status_cli_no_markers(tmp_path, monkeypatch, capsys):
     assert cli.main(["--catalog", str(cat), "status-table", "--docs", "d", "--write", "R.md"]) == 0
     assert (tmp_path / "R.md").read_text() == "x"
     assert "markers not found" in capsys.readouterr().err
+
+
+def test_count_tags_with_conflict_link():
+    from bkdoc import docscan
+
+    text = (
+        "| 1 | x | CONFLICT ([C010](../conflicts.md#c010)) |\n"
+        "Some claim. CONFLICT ([C002](c.md#c002))\n"
+    )
+    assert docscan.count_tags(text)["CONFLICT"] == 2

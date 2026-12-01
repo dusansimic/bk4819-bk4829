@@ -1,5 +1,6 @@
 """Status table for the README."""
 
+import re
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -36,6 +37,16 @@ def render(entries: list[Any], docs: Path) -> str:
     lines += ["", "**Confidence tags**", "", "| " + " | ".join(TAGS) + " |"]
     lines.append("|" + "---|" * len(TAGS))
     lines.append("| " + " | ".join(str(tags[t]) for t in TAGS) + " |")
+    ref = docs.parent / "reference" / "include"
+    rows = []
+    for chip in ("bk4819", "bk4829"):
+        h = ref / f"{chip}.h"
+        if h.is_file():
+            conf = Counter(re.findall(r"Confidence:\s*([A-Z]+)", h.read_text(encoding="utf-8")))
+            rows.append(f"| {chip} | " + " | ".join(str(conf[t]) for t in TAGS) + " |")
+    if rows:
+        lines += ["", "**Driver API doc comments by confidence**", ""]
+        lines += ["| chip | " + " | ".join(TAGS) + " |", "|---|" + "---|" * len(TAGS)] + rows
     return "\n".join(lines) + "\n"
 
 

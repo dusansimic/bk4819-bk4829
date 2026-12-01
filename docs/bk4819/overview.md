@@ -27,7 +27,7 @@ several other handhelds. Companion pages: [pinout](pinout.md), [electrical](elec
 - **Receiver**: LNA (differential, single-ended input) -> quadrature mixer -> channel filter -> VGA -> sigma-delta ADC ->
   DSP (second down-conversion, demod, audio). AGC acts on LNA and VGA gain. No external SAW filter. [S0455 p.2-3] (DS)
 - **Transmitter**: single-ended buffer plus PA driver, saturated (FM is constant-envelope). Power programmable over the
-  bus; the PA bias is also available on pin VRAMP (0-3.2 V programmable, REG_36[15:8]). [S0455 p.3] [S0461 p.7, p.16] [S0463 p.29] (DS)
+  bus; the PA bias is also available on pin VRAMP (0-3.2 V programmable, REG_36[15:8]). [S0455 p.3] [S0461 p.7, p.15] [S0463 p.29] (DS)
 - **Synthesizer**: shared RX/TX; VCO, fractional-N divider, PFD, charge pump, loop filter. FM modulation is done in the PLL in TX. RX locked
   frequency = Ndiv x (f_wanted - f_IF); TX = Ndiv x f_wanted. Channel selection by programming the fractional-N through the bus; settles < 0.3 ms. [S0455 p.4] (DS)
 - **Block diagram items** (functional diagram): FSK modulator, compressor, emphasis, scrambler, CTCSS/CDCSS generation, PLL modulator,

@@ -1061,7 +1061,7 @@ uint16_t bk4819_ctcss_snap_dhz(uint16_t dhz) {
 
 uint16_t bk4819_ctcss_counts_to_dhz(uint16_t counts) {
     /* 10 / 20.64888 = 0.484289 dHz per count */
-    return U16(((uint32_t)counts * 484289u + 500000u) / 1000000u);
+    return U16(((uint32_t)(counts & 0x1FFFu) * 484289u + 500000u) / 1000000u); /* 13-bit field */
 }
 
 static int ctcss_write_ctc1(bk4819_t *ctx, uint16_t f_dhz) {

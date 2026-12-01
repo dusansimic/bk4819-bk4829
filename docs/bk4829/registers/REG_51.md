@@ -49,4 +49,6 @@ Reset value (whole word): 0x0000 [S0486 p.39] DS
 - Receive with a CTCSS detector uses the same register: mode 1 << 12, auto bandwidths, gain 74 and no TX enable bit [S0084 drivers/bk4829/src/lib.rs#L507-L511]. SINGLE
 - Bit 11 = 1 (24-bit CDCSS) selects raw 24-bit code reception in one firmware (0x8820) [S0095 v7/board/bk4829.c#L601]. SINGLE
 
+**GPIO labels:** this page uses the V1.1/BK4829-datasheet pin labels (GPIO0 = PIN2 ... GPIO6 = PIN28). Conflict [C010](../../conflicts.md#c010) (GPIO numbering) applies to BK4829 as well as BK4819: the 2021 V3 list and stock firmware use the legacy labels (PIN28 = GPIO0 ... PIN2 = GPIO6), so legacy label n = 6 - n shown here; pin number and register bit position are identical under both labelings. [S0486 p.16-19] [S0471 p.7] DS
+
 See also (source conflicts): [C010](../../conflicts.md#c010) GPIO numbering (pin to GPIOn label and register bits); [C048](../../conflicts.md#c048) REG_51[13] DCS transmit polarity.

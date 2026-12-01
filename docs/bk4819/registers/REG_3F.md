@@ -49,7 +49,7 @@ Layout is identical in the TRM, the application note and both V3 lists. [S0463 p
 | 0x3000 (FSK RX finished + FIFO almost full) | FSK receive (AIRCOPY, messenger) | MULTI | [S0001 driver/bk4819.c#L874-L877], [S0086 src/bk4819_ll.c#L769], [S0070 docs/bk4819.md#L259] |
 | 0x07FE | all sources except bits 15:11 and 0 enabled (bits 10..1): stock RT-470X, Talkpod, A36Plus init value | MULTI | [S0070 docs/bk4819.md#L72, L283], [S0195 docs/stock-firmware.md#L67], [S0108 Drivers/BK4819/bk4819.c#L144], [S0157 drivers/bk4819/radio.c#L27] |
 | 0x040C / 0x0C00 / 0x0800 | TinyRT library; TD-H3 (tail ? 0x0C00 : 0x0800 plus VOX) | SINGLE | [S0009 src/BK4819.cpp#L422], [S0125 fw/bk4819.c#L287] |
-| read-modify-write OR of FSK RX sync, FSK finished etc. | messenger/MDC1200 RX (losehu, OneOfEleven) | SINGLE | [S0128 driver/bk4819.c#L2318], [S0002 driver/bk4819.c#L2214] |
+| read-modify-write OR of FSK RX sync, FSK finished etc. | messenger/MDC1200 RX (losehu, OneOfEleven); present only as a commented-out line in both | SINGLE | [S0128 driver/bk4819.c#L2318], [S0002 driver/bk4819.c#L2214] |
 
 (All hex values for combined masks are computed from the bit layout above.)
 

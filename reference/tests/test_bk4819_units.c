@@ -90,6 +90,8 @@ static void test_tone_words(void) {
     CHECK_EQ(bk4819_ctcss_tail_detect_word(55, BK4819_XTAL_FAMILY_26), 462);
     /* counts back to 0.1 Hz: counts * 0.484289 (C049), snapped to the standard list */
     CHECK_EQ(bk4819_ctcss_counts_to_dhz(1827), 885);
+    /* R1-05: the REG_68 field is 13 bits; a full 16-bit input must not overflow uint32. */
+    CHECK_EQ(bk4819_ctcss_counts_to_dhz(0xFFFFu), bk4819_ctcss_counts_to_dhz(0x1FFFu));
     CHECK_EQ(bk4819_ctcss_snap_dhz(887), 885);
     CHECK_EQ(bk4819_ctcss_snap_dhz(1000), 1000);
     CHECK_EQ(bk4819_ctcss_tones_dhz[0], 670);

@@ -119,7 +119,7 @@ REG_24 field summary (documented fields only; others are implementation facts):
 | 5 | DTMF/SelCall enable | DS | [S0466 p.8] |
 | 4 | Detection mode: 1 = DTMF, 0 = SelCall | DS | [S0466 p.8] |
 | 3:0 | Max symbol number for SelCall detection (reset 0xE) | DS | [S0466 p.8] |
-| 14:7 | Detection threshold (stock 24; S0002 found 128..247 needed to decode non-Quansheng DTMF; vendor says 0..63; Ferrite/K1 BK4829 stock `0x87FF` = 31) | SINGLE | [S0001 driver/bk4819.c#L421-L432], [S0002 driver/bk4819.c#L866-L876], [S0086 inc/bk_include.h#L112], [S0084 drivers/bk4829/src/lib.rs#L567] |
+| 14:7 | Detection threshold, 8-bit field (stock 24; S0002 found 128..247 needed to decode non-Quansheng DTMF; the Beken reference code comment says 0..63, which is the stock range, not the field width; Ferrite/K1 BK4829 `0x87FF` = threshold 15). Not defined in any Beken register table; width per [C067](../../conflicts.md#c067) | CONFLICT | [S0001 driver/bk4819.c#L421-L432], [S0002 driver/bk4819.c#L866-L876], [S0086 inc/bk_include.h#L112], [S0084 drivers/bk4829/src/lib.rs#L567] |
 | 15, 6 | Undocumented, always 1 in written values | SINGLE | [S0001 driver/bk4819.c#L421-L432] |
 
 ## Variants between implementations
@@ -135,7 +135,7 @@ REG_24 field summary (documented fields only; others are implementation facts):
 ## Open questions
 
 - Function of REG_21 (0x06D8 DTMF, 0x06FD 5-tone) and of REG_24 bits 15 and 6.
-- Permitted threshold range and its effect on twist/level tolerance (vendor 0..63 vs 8-bit field in implementations).
+- Permitted threshold range and its effect on twist/level tolerance (0..63 comment in the Beken reference code vs 8-bit field in implementations, [C067](../../conflicts.md#c067)).
 - REG_0B[12] is described as the "DTMF/5-tone received" level in the vendor GPIO comment (output type 8) but not in the register tables. [S0086 src/bk_driver.c#L706]
 
-See also (source conflicts): [C041](../../conflicts.md#c041) DTMF decoder threshold and symbol count (REG_24); [C064](../../conflicts.md#c064) DTMF receive code register on RT-950 Pro (S0096).
+See also (source conflicts): [C067](../../conflicts.md#c067) threshold field width (bits 14:7); [C041](../../conflicts.md#c041) DTMF decoder threshold and symbol count (REG_24); [C064](../../conflicts.md#c064) DTMF receive code register on RT-950 Pro (S0096).

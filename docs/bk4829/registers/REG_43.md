@@ -37,7 +37,7 @@ Reset value (whole word): 0x4048 [S0486 p.38] DS
 | 0x345C | AM preset: RF 3.5, weak 3.0, TX LPF2 2.5 kHz, 6.25 kHz mode, bit 2 set | MULTI | [S0005 App/driver/bk4829.c#L718], [S0095 v7/board/bk4829.c#L337] |
 | 0x005C | USB receive width (UV-K10 Pro) | SINGLE | [S0095 v7/board/bk4829.c#L338] |
 | 0x5A20 | Data-mode 25 kHz receive (bench tool) | SINGLE | [S0083 manual/37-terminal-cps.md#L174] |
-| 0x7E28 | Documented maximum (5.5 kHz RF fields doubled) tried for 88-108 MHz broadcast receive | SINGLE | [S0274 App/driver/bk4829.c#L1272-L1274] |
+| 0x7E28 | Documented maximum (5.5 kHz RF fields doubled) tried for 88-108 MHz broadcast receive | SINGLE | [S0274 App/driver/bk4829.c#L1262-L1264] |
 
 ## Notes
 

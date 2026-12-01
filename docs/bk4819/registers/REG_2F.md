@@ -9,7 +9,7 @@ documented_by_vendor: false
 
 # REG_2F: Undocumented word
 
-Reset 0xF49B. Only written in hawk5 and uvk6-reborn (K5 forks that use the UV-K1 AM recipe) with 0x9890 for FM and 0x9990 for AM. [S0466 p.25] [S0075 src/driver/bk4819.c#L506-L511]
+Reset 0xF49B. Only written in hawk5 and uvk6-reborn (K5 forks that use the UV-K1 AM recipe) with 0x9890 for FM and 0x9990 for AM. [S0466 p.25] [S0075 src/driver/bk4819.c#L506-L514]
 
 ## Fields
 

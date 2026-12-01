@@ -1057,7 +1057,7 @@ typedef struct bk4829_fsk_cfg {
  */
 uint16_t bk4829_fsk_baud_word(uint16_t baud);
 /**
- * Pure: REG_5D word for a length in bytes (1..2048, else 0).
+ * Pure: REG_5D word for a length in bytes (1..2048; 0xFFFF when out of range, 1 byte gives 0x0000).
  *
  * KB: docs/bk4829/features/fsk.md; docs/bk4829/sequences/fsk.md (derivations)
  * Confidence: DS (fields), MULTI (known-good words)

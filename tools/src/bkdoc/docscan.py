@@ -11,6 +11,8 @@ TAGS = ("DS", "MULTI", "SINGLE", "INFER", "CONFLICT", "NOVEL")
 _FENCE_RE = re.compile(r"^\s*(`{3,}|~{3,})(.*)$")
 _CELL_TAG_RE = re.compile(rf"^(?:{'|'.join(TAGS)})$")
 _END_TAG_RE = re.compile(rf"\b({'|'.join(TAGS)})\b[\s.*_)]*$")
+# trailing conflict links like "CONFLICT ([C010](../conflicts.md#c010))"
+_CLINK_RE = re.compile(r"\s*\((?:\[C\d{3}\]\([^)]*\)[,;\s]*)+\)")
 
 
 def md_files(paths: list[Path]) -> list[Path]:
@@ -43,11 +45,11 @@ def count_tags(text: str) -> dict[str, int]:
         s = line.strip()
         if s.startswith("|"):
             for cell in s.strip("|").split("|"):
-                c = cell.strip().strip("*_ ")
+                c = _CLINK_RE.sub("", cell).strip().strip("*_ ")
                 if _CELL_TAG_RE.match(c):
                     counts[c] += 1
         else:
-            m = _END_TAG_RE.search(s)
+            m = _END_TAG_RE.search(_CLINK_RE.sub("", s))
             if m:
                 counts[m.group(1)] += 1
     return counts
