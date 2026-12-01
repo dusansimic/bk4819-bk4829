@@ -1,0 +1,3805 @@
+{
+  "chip": "bk4829",
+  "vectors": [
+    {
+      "name": "af_gain_rx_rt950",
+      "op": "set_rx_audio_level",
+      "args": {
+        "variant": "rt950"
+      },
+      "writes": [
+        [
+          72,
+          45759
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L162",
+        "S0083 manual/32-sound.md#L32"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 185
+    },
+    {
+      "name": "af_route_mute",
+      "op": "set_af_route",
+      "args": {
+        "route": "mute"
+      },
+      "writes": [
+        [
+          71,
+          24642
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L412-L424",
+        "S0005 App/driver/bk4829.c#L840-L846"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 185
+    },
+    {
+      "name": "af_route_normal",
+      "op": "set_af_route",
+      "args": {
+        "route": "normal"
+      },
+      "writes": [
+        [
+          71,
+          24898
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L412-L424",
+        "S0046 openocd/fw_annotated.c#L18869"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 185
+    },
+    {
+      "name": "af_route_tone_rx",
+      "op": "set_af_route",
+      "args": {
+        "route": "tone"
+      },
+      "writes": [
+        [
+          71,
+          25154
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L412-L424"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 185
+    },
+    {
+      "name": "ctcss_rx_88_5_ferrite",
+      "op": "ctcss_rx",
+      "args": {
+        "variant": "ferrite",
+        "dhz": 885
+      },
+      "writes": [
+        [
+          81,
+          4170
+        ],
+        [
+          7,
+          1827
+        ],
+        [
+          82,
+          658
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L507-L513"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 15
+    },
+    {
+      "name": "ctcss_rx_88_5_k1",
+      "op": "ctcss_rx",
+      "args": {
+        "variant": "k1",
+        "dhz": 885
+      },
+      "writes": [
+        [
+          81,
+          36928
+        ],
+        [
+          7,
+          1827
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L534-L588",
+        "S0095 v7/board/bk4829.c#L586-L592"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 15
+    },
+    {
+      "name": "ctcss_tx_88_5_ferrite",
+      "op": "ctcss_tx",
+      "args": {
+        "variant": "ferrite",
+        "dhz": 885
+      },
+      "writes": [
+        [
+          81,
+          4170
+        ],
+        [
+          7,
+          1827
+        ],
+        [
+          82,
+          658
+        ],
+        [
+          81,
+          36938
+        ]
+      ],
+      "reads": [
+        [
+          81,
+          4170
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L120-L125"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 15
+    },
+    {
+      "name": "ctcss_tx_config_88_5_rt950",
+      "op": "ctcss_tx_config",
+      "args": {
+        "variant": "rt950",
+        "dhz": 885,
+        "level": 64
+      },
+      "writes": [
+        [
+          81,
+          36928
+        ],
+        [
+          7,
+          1827
+        ],
+        [
+          7,
+          8653
+        ],
+        [
+          82,
+          658
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0214 source/custom/voice_tx_registers.hpp#L17-L25"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 15
+    },
+    {
+      "name": "dcs_023i_ferrite",
+      "op": "dcs_set",
+      "args": {
+        "variant": "ferrite",
+        "code_octal": "023",
+        "inverted": true
+      },
+      "writes": [
+        [
+          81,
+          32819
+        ],
+        [
+          7,
+          2775
+        ],
+        [
+          8,
+          2067
+        ],
+        [
+          8,
+          34659
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L127-L138",
+        "S0214 source/custom/voice_tx_registers.hpp#L39-L44"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 147
+    },
+    {
+      "name": "dcs_023i_k1",
+      "op": "dcs_set",
+      "args": {
+        "variant": "k1",
+        "code_octal": "023",
+        "inverted": true
+      },
+      "writes": [
+        [
+          81,
+          41011
+        ],
+        [
+          7,
+          2775
+        ],
+        [
+          8,
+          2028
+        ],
+        [
+          8,
+          32924
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L449-L504",
+        "S0005 App/dcs.c#L78-L84"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 147
+    },
+    {
+      "name": "dcs_023n_ferrite",
+      "op": "dcs_set",
+      "args": {
+        "variant": "ferrite",
+        "code_octal": "023",
+        "inverted": false
+      },
+      "writes": [
+        [
+          81,
+          41011
+        ],
+        [
+          7,
+          2775
+        ],
+        [
+          8,
+          2067
+        ],
+        [
+          8,
+          34659
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L216-L217",
+        "S0084 drivers/bk4829/src/lib.rs#L519-L530",
+        "S0214 source/custom/voice_tx_registers.hpp#L39-L44",
+        "S0005 App/driver/bk4829.c#L449-L504"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 147
+    },
+    {
+      "name": "dcs_023n_k10pro",
+      "op": "dcs_set",
+      "args": {
+        "variant": "k10pro",
+        "code_octal": "023",
+        "inverted": false
+      },
+      "writes": [
+        [
+          81,
+          32800
+        ],
+        [
+          7,
+          2775
+        ],
+        [
+          8,
+          2028
+        ],
+        [
+          8,
+          32924
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/tx_board.c#L80-L104"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 147
+    },
+    {
+      "name": "demod_am_k1_stock",
+      "op": "set_demodulator",
+      "args": {
+        "mode": "am",
+        "variant": "k1_stock"
+      },
+      "writes": [
+        [
+          49,
+          1
+        ],
+        [
+          66,
+          28508
+        ],
+        [
+          42,
+          29748
+        ],
+        [
+          43,
+          1024
+        ],
+        [
+          47,
+          39312
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0046 openocd/fw_annotated.c#L19028-L19036",
+        "S0046 openocd/fw_annotated.c#L1885-L1890"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 113
+    },
+    {
+      "name": "demod_am_rt950",
+      "op": "set_demodulator",
+      "args": {
+        "mode": "am",
+        "variant": "rt950"
+      },
+      "writes": [
+        [
+          49,
+          1
+        ],
+        [
+          66,
+          28508
+        ],
+        [
+          42,
+          29748
+        ],
+        [
+          43,
+          1280
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L631-L639",
+        "S0046 openocd/fw_annotated.c#L19028-L19036"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 113
+    },
+    {
+      "name": "demod_fm_k1_stock",
+      "op": "set_demodulator",
+      "args": {
+        "mode": "fm",
+        "variant": "k1_stock"
+      },
+      "writes": [
+        [
+          49,
+          0
+        ],
+        [
+          66,
+          27482
+        ],
+        [
+          42,
+          29696
+        ],
+        [
+          43,
+          0
+        ],
+        [
+          47,
+          39056
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          1
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0046 openocd/fw_annotated.c#L19118-L19126",
+        "S0046 openocd/fw_annotated.c#L1885-L1890"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 113
+    },
+    {
+      "name": "demod_fm_rt950",
+      "op": "set_demodulator",
+      "args": {
+        "mode": "fm",
+        "variant": "rt950"
+      },
+      "writes": [
+        [
+          49,
+          0
+        ],
+        [
+          66,
+          27482
+        ],
+        [
+          42,
+          29696
+        ],
+        [
+          43,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L631-L639",
+        "S0046 openocd/fw_annotated.c#L19118-L19126"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 113
+    },
+    {
+      "name": "freq_scan_read",
+      "op": "freq_scan_result",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          9029
+        ]
+      ],
+      "result": 745650,
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.8",
+        "S0084 drivers/bk4829/src/lib.rs#L650-L657"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 333
+    },
+    {
+      "name": "freq_scan_start_k1",
+      "op": "freq_scan",
+      "args": {
+        "on": true,
+        "variant": "k1"
+      },
+      "writes": [
+        [
+          50,
+          581
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1580-L1600",
+        "S0001 driver/bk4819.c#L783-L788"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 333
+    },
+    {
+      "name": "freq_scan_start_rt950",
+      "op": "freq_scan",
+      "args": {
+        "on": true,
+        "variant": "rt950"
+      },
+      "writes": [
+        [
+          50,
+          33349
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L165-L166",
+        "S0084 drivers/bk4829/src/lib.rs#L644-L646"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 333
+    },
+    {
+      "name": "fsk_fifo_word_to_bytes",
+      "op": "fsk_read_word",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          95,
+          53884
+        ]
+      ],
+      "result": [
+        124,
+        210
+      ],
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/apps/pocsagrx/pocsagrx_app.c#L27-L30",
+        "S0083 manual/27-decoders.md#L47",
+        "S0438"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 52
+    },
+    {
+      "name": "fsk_rx_clear_ferrite",
+      "op": "fsk_rx_clear",
+      "args": {
+        "variant": "ferrite",
+        "baud": 1200
+      },
+      "writes": [
+        [
+          89,
+          20728
+        ],
+        [
+          89,
+          4344
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L612-L618"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 52
+    },
+    {
+      "name": "fsk_rx_pocsag_1200_ferrite",
+      "op": "fsk_rx_arm",
+      "args": {
+        "variant": "ferrite",
+        "baud": 1200,
+        "frame_bytes": 2036,
+        "sync": 2094142936,
+        "preamble": 16
+      },
+      "writes": [
+        [
+          88,
+          193
+        ],
+        [
+          112,
+          172
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          90,
+          31954
+        ],
+        [
+          91,
+          5592
+        ],
+        [
+          92,
+          22053
+        ],
+        [
+          93,
+          62432
+        ],
+        [
+          89,
+          248
+        ],
+        [
+          89,
+          16632
+        ],
+        [
+          89,
+          4344
+        ],
+        [
+          63,
+          12290
+        ]
+      ],
+      "reads": [
+        [
+          63,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 crates/ferrite-radio/src/chip.rs#L349-L366",
+        "S0084 drivers/bk4829/src/lib.rs#L588-L618"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 52
+    },
+    {
+      "name": "fsk_rx_pocsag_1200_k1",
+      "op": "fsk_rx_arm",
+      "args": {
+        "variant": "k1_pocsagrx",
+        "baud": 1200,
+        "frame_bytes": 2040,
+        "sync": 2094142936
+      },
+      "writes": [
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          0
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          112,
+          195
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          90,
+          31954
+        ],
+        [
+          91,
+          5592
+        ],
+        [
+          92,
+          22053
+        ],
+        [
+          93,
+          63456
+        ],
+        [
+          94,
+          12804
+        ],
+        [
+          88,
+          193
+        ],
+        [
+          89,
+          16632
+        ],
+        [
+          89,
+          4344
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          12290
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0005 App/apps/pocsagrx/pocsagrx_app.c#L105-L108",
+        "S0005 App/apps/pocsagrx/pocsagrx_app.c#L406-L421",
+        "S0005 App/apps/pocsagrx/README.md#L28-L38"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 16
+    },
+    {
+      "name": "fsk_rx_pocsag_2400_ferrite",
+      "op": "fsk_rx_arm",
+      "args": {
+        "variant": "ferrite",
+        "baud": 2400,
+        "frame_bytes": 2036,
+        "sync": 2094142936,
+        "preamble": 16
+      },
+      "writes": [
+        [
+          88,
+          201
+        ],
+        [
+          112,
+          172
+        ],
+        [
+          114,
+          24778
+        ],
+        [
+          90,
+          31954
+        ],
+        [
+          91,
+          5592
+        ],
+        [
+          92,
+          22053
+        ],
+        [
+          93,
+          62432
+        ],
+        [
+          89,
+          248
+        ],
+        [
+          89,
+          16632
+        ],
+        [
+          89,
+          4344
+        ],
+        [
+          63,
+          12290
+        ]
+      ],
+      "reads": [
+        [
+          63,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 crates/ferrite-radio/src/chip.rs#L349-L366",
+        "S0084 drivers/bk4829/src/lib.rs#L588-L618"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 52
+    },
+    {
+      "name": "fsk_send_aircopy_no_scramble",
+      "op": "fsk_send",
+      "args": {
+        "variant": "k1_aircopy",
+        "scramble": false,
+        "words": [
+          61858,
+          29766
+        ],
+        "delay_ms": [
+          30,
+          20
+        ]
+      },
+      "writes": [
+        [
+          63,
+          32768
+        ],
+        [
+          89,
+          32872
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          95,
+          61858
+        ],
+        [
+          95,
+          29766
+        ],
+        [
+          89,
+          2152
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          12,
+          1
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0436",
+        "S0005 App/driver/bk4829.c#L1687-L1726"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 130
+    },
+    {
+      "name": "fsk_send_aircopy_scrambled_k1",
+      "op": "fsk_send",
+      "args": {
+        "variant": "k1_aircopy",
+        "scramble": true,
+        "words": [
+          61858,
+          29766
+        ],
+        "delay_ms": [
+          30,
+          20
+        ]
+      },
+      "writes": [
+        [
+          63,
+          32768
+        ],
+        [
+          89,
+          32872
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          95,
+          61858
+        ],
+        [
+          95,
+          29766
+        ],
+        [
+          89,
+          10344
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          12,
+          1
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1687-L1726",
+        "S0001 driver/bk4819.c#L840-L856"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 130
+    },
+    {
+      "name": "fsk_send_ferrite",
+      "op": "fsk_send",
+      "args": {
+        "variant": "ferrite",
+        "words": [
+          4660
+        ],
+        "preamble": 16,
+        "sync4": true,
+        "scramble": false
+      },
+      "writes": [
+        [
+          63,
+          32768
+        ],
+        [
+          89,
+          33016
+        ],
+        [
+          89,
+          248
+        ],
+        [
+          95,
+          4660
+        ],
+        [
+          89,
+          2296
+        ]
+      ],
+      "reads": [
+        [
+          63,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L194-L204"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 130
+    },
+    {
+      "name": "fsk_setup_aircopy_1200_k1",
+      "op": "fsk_setup",
+      "args": {
+        "variant": "k1_aircopy"
+      },
+      "writes": [
+        [
+          112,
+          195
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          88,
+          193
+        ],
+        [
+          92,
+          22117
+        ],
+        [
+          93,
+          18176
+        ],
+        [
+          94,
+          12804
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1108-L1116",
+        "S0001 driver/bk4819.c#L497-L502"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 130
+    },
+    {
+      "name": "fsk_tx_digital_roger_k10pro",
+      "op": "fsk_tx_digital_roger",
+      "args": {
+        "variant": "k10pro",
+        "delay_ms": [
+          20,
+          180
+        ]
+      },
+      "writes": [
+        [
+          71,
+          24642
+        ],
+        [
+          88,
+          14275
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          112,
+          195
+        ],
+        [
+          93,
+          3328
+        ],
+        [
+          89,
+          32872
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          90,
+          21845
+        ],
+        [
+          91,
+          21930
+        ],
+        [
+          92,
+          43568
+        ],
+        [
+          95,
+          61858
+        ],
+        [
+          95,
+          29766
+        ],
+        [
+          95,
+          24996
+        ],
+        [
+          95,
+          25924
+        ],
+        [
+          95,
+          20106
+        ],
+        [
+          95,
+          57412
+        ],
+        [
+          95,
+          60036
+        ],
+        [
+          89,
+          2152
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          88,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/tx_signals.c#L18-L25"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 224
+    },
+    {
+      "name": "fsk_tx_end_ferrite",
+      "op": "fsk_tx_end",
+      "args": {
+        "variant": "ferrite",
+        "preamble": 16,
+        "sync4": true,
+        "scramble": false
+      },
+      "writes": [
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          248
+        ]
+      ],
+      "reads": [
+        [
+          63,
+          32768
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L206-L212"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/fsk.md",
+      "line": 130
+    },
+    {
+      "name": "idle",
+      "op": "idle",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L372-L374",
+        "S0129 src/drivers/bk48x9/common.c#L52"
+      ],
+      "delays_ms": [],
+      "notes": "REG_37 stays at its on value",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "init_stock_k1",
+      "op": "init",
+      "args": {
+        "variant": "k1_stock"
+      },
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          40223
+        ],
+        [
+          54,
+          34
+        ],
+        [
+          16,
+          792
+        ],
+        [
+          17,
+          826
+        ],
+        [
+          18,
+          987
+        ],
+        [
+          19,
+          991
+        ],
+        [
+          20,
+          528
+        ],
+        [
+          73,
+          10930
+        ],
+        [
+          123,
+          29660
+        ],
+        [
+          125,
+          59680
+        ],
+        [
+          72,
+          13224
+        ],
+        [
+          64,
+          13590
+        ],
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ],
+        [
+          28,
+          1984
+        ],
+        [
+          29,
+          58709
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          31,
+          50778
+        ],
+        [
+          62,
+          38086
+        ],
+        [
+          115,
+          18065
+        ],
+        [
+          119,
+          35055
+        ],
+        [
+          25,
+          4161
+        ],
+        [
+          40,
+          2880
+        ],
+        [
+          41,
+          43520
+        ],
+        [
+          42,
+          26112
+        ],
+        [
+          44,
+          6178
+        ],
+        [
+          47,
+          39056
+        ],
+        [
+          83,
+          8232
+        ],
+        [
+          126,
+          12350
+        ],
+        [
+          70,
+          24586
+        ],
+        [
+          74,
+          21552
+        ],
+        [
+          7,
+          25038
+        ],
+        [
+          51,
+          36864
+        ],
+        [
+          63,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0046 openocd/fw_annotated.c#L19385-L19439",
+        "S0005 App/driver/bk4829.c#L100-L202",
+        "S0095 v7/board/bk4829.c#L194-L211"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/init.md",
+      "line": 50
+    },
+    {
+      "name": "init_stock_rt950",
+      "op": "init",
+      "args": {
+        "variant": "rt950_stock"
+      },
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          40223
+        ],
+        [
+          19,
+          991
+        ],
+        [
+          18,
+          987
+        ],
+        [
+          17,
+          826
+        ],
+        [
+          16,
+          792
+        ],
+        [
+          20,
+          528
+        ],
+        [
+          73,
+          10930
+        ],
+        [
+          123,
+          29660
+        ],
+        [
+          28,
+          1984
+        ],
+        [
+          29,
+          58709
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          31,
+          34394
+        ],
+        [
+          62,
+          38086
+        ],
+        [
+          63,
+          2046
+        ],
+        [
+          37,
+          49594
+        ],
+        [
+          58,
+          39548
+        ],
+        [
+          25,
+          4161
+        ],
+        [
+          40,
+          2880
+        ],
+        [
+          41,
+          43520
+        ],
+        [
+          42,
+          26112
+        ],
+        [
+          44,
+          34
+        ],
+        [
+          47,
+          39056
+        ],
+        [
+          83,
+          8232
+        ],
+        [
+          126,
+          12350
+        ],
+        [
+          70,
+          24656
+        ],
+        [
+          74,
+          21552
+        ],
+        [
+          72,
+          46015
+        ],
+        [
+          73,
+          10930
+        ],
+        [
+          74,
+          21552
+        ],
+        [
+          77,
+          40964
+        ],
+        [
+          78,
+          14357
+        ],
+        [
+          79,
+          16187
+        ],
+        [
+          119,
+          52463
+        ],
+        [
+          126,
+          12350
+        ],
+        [
+          64,
+          13522
+        ],
+        [
+          125,
+          59666
+        ],
+        [
+          72,
+          46079
+        ],
+        [
+          116,
+          57122
+        ],
+        [
+          68,
+          37313
+        ],
+        [
+          69,
+          12352
+        ],
+        [
+          117,
+          58908
+        ],
+        [
+          84,
+          37313
+        ],
+        [
+          85,
+          12352
+        ],
+        [
+          71,
+          24642
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13520
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0214 source/custom/voice_rx.hpp#L15-L28",
+        "S0084 drivers/bk4829/src/lib.rs#L122-L136",
+        "S0147 Source/radio.c#L16-L33"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/init.md",
+      "line": 133
+    },
+    {
+      "name": "pa_word_k1_uhf",
+      "op": "pa_word",
+      "args": {
+        "variant": "k1",
+        "bias": 128,
+        "freq_10hz": 43300000
+      },
+      "writes": [
+        [
+          54,
+          32930
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L729-L750"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 176
+    },
+    {
+      "name": "pa_word_k1_vhf",
+      "op": "pa_word",
+      "args": {
+        "variant": "k1",
+        "bias": 128,
+        "freq_10hz": 14500000
+      },
+      "writes": [
+        [
+          54,
+          32904
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L729-L750"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 176
+    },
+    {
+      "name": "probe_id",
+      "op": "probe_id",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          0,
+          18473
+        ]
+      ],
+      "result": true,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/wire.rs#L34-L35",
+        "S0095 v7/board/bk4829.c#L180",
+        "S0147 Source/radio.c#L172-L181"
+      ],
+      "delays_ms": [],
+      "notes": "REG_00 reads 0x4829 on BK4829 hardware; the register table prints 48x9 (S0486 p.38)",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "read_chip_id",
+      "op": "read_chip_id",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          0,
+          18473
+        ]
+      ],
+      "result": 18473,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L325-L329",
+        "S0129 src/drivers/bk48x9/bk4829.c#L17"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/init.md",
+      "line": 14
+    },
+    {
+      "name": "read_interrupt_flags",
+      "op": "read_interrupts",
+      "args": {},
+      "writes": [
+        [
+          2,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "result": 8,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L491-L498"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 300
+    },
+    {
+      "name": "read_rssi_dbm",
+      "op": "read_rssi_dbm",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          103,
+          80
+        ]
+      ],
+      "result": -120,
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.34",
+        "S0084 drivers/bk4829/src/lib.rs#L457-L460"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 300
+    },
+    {
+      "name": "reset",
+      "op": "reset",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0486 p.3",
+        "S0005 App/driver/bk4829.c#L106-L107",
+        "S0046 openocd/fw_annotated.c#L19389-L19390",
+        "S0084 drivers/bk4829/src/lib.rs#L122",
+        "S0095 v7/board/bk4829.c#L195",
+        "S0096 src/drivers/bk4829.c#L190-L191"
+      ],
+      "delays_ms": [],
+      "notes": "soft reset then release; the first write of every stock init table",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "rx_off",
+      "op": "rx_off",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L404-L406",
+        "S0005 App/driver/bk4829.c#L1130-L1134"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 25
+    },
+    {
+      "name": "rx_on_k1",
+      "op": "rx_on",
+      "args": {
+        "variant": "k1"
+      },
+      "writes": [
+        [
+          55,
+          40735
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0046 openocd/fw_annotated.c#L19520-L19527",
+        "S0005 App/driver/bk4829.c#L855-L878"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 25
+    },
+    {
+      "name": "rx_on_k1_style",
+      "op": "rx_on",
+      "args": {},
+      "writes": [
+        [
+          55,
+          40735
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L855-L880",
+        "S0046 openocd/fw_annotated.c#L19522-L19524",
+        "S0095 v7/board/bk4829.c#L267-L270"
+      ],
+      "delays_ms": [],
+      "notes": "REG_37 0x9F1F = all enables on, RF LDO select 2.7 V; REG_30 0 then 0xBFF1 retriggers VCO calibration",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "rx_on_rt950",
+      "op": "rx_on",
+      "args": {
+        "variant": "rt950",
+        "delay_us_between": 50
+      },
+      "writes": [
+        [
+          48,
+          512
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L363-L372",
+        "S0096 src/drivers/bk4829.c#L255-L262",
+        "S0083 manual/33-power-battery.md#L53"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 25
+    },
+    {
+      "name": "rx_on_rt950_style",
+      "op": "rx_on",
+      "args": {},
+      "writes": [
+        [
+          48,
+          512
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L356-L369",
+        "S0084 drivers/bk4829/tests/driver.rs#L56-L68",
+        "S0096 src/drivers/bk4829.c#L301-L309"
+      ],
+      "delays_ms": [],
+      "notes": "about 50 us between the two writes (stock delay, S0084 lib.rs#L45-L47; S0096 pll_settle_delay); 0x0200 = AF DAC enable only; REG_37 is left at 0x9D1F",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "set_bandwidth_narrow_k1",
+      "op": "set_bandwidth",
+      "args": {
+        "width": "narrow",
+        "variant": "k1"
+      },
+      "writes": [
+        [
+          67,
+          16456
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L695-L702",
+        "S0095 v7/board/tx_board.c#L122"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 65
+    },
+    {
+      "name": "set_bandwidth_narrow_rt950",
+      "op": "set_bandwidth",
+      "args": {
+        "width": "narrow",
+        "variant": "rt950"
+      },
+      "writes": [
+        [
+          67,
+          16392
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L408-L409",
+        "S0214 source/custom/voice_tx_registers.hpp#L11"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 65
+    },
+    {
+      "name": "set_bandwidth_wide",
+      "op": "set_bandwidth",
+      "args": {
+        "width": "wide"
+      },
+      "writes": [
+        [
+          67,
+          12328
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L408-L409",
+        "S0005 App/driver/bk4829.c#L686-L694",
+        "S0214 source/custom/voice_tx_registers.hpp#L11"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 65
+    },
+    {
+      "name": "set_frequency_1160MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 1160000000
+      },
+      "writes": [
+        [
+          56,
+          1280
+        ],
+        [
+          57,
+          1770
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.21",
+        "S0275 p.4, p.13"
+      ],
+      "delays_ms": [],
+      "notes": "word 116000000 = 0x06EA0500; upper edge of the BK4829 high band",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_145_5MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0486 p.21",
+        "S0084 drivers/bk4829/tests/driver.rs#L56-L68",
+        "S0084 drivers/bk4829/src/lib.rs#L343-L347",
+        "S0046 openocd/fw_annotated.c#L19601-L19602"
+      ],
+      "delays_ms": [],
+      "notes": "word 14550000 = 0x00DE03F0; Ferrite test asserts this exact write pair",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_18MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 18000000
+      },
+      "writes": [
+        [
+          56,
+          30528
+        ],
+        [
+          57,
+          27
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.21",
+        "S0275 p.4"
+      ],
+      "delays_ms": [],
+      "notes": "word 1800000 = 0x001B7740; lower edge of the BK4829 low band",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_409_75MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 409750000
+      },
+      "writes": [
+        [
+          56,
+          15000
+        ],
+        [
+          57,
+          625
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.21",
+        "S0463 p.28"
+      ],
+      "delays_ms": [],
+      "notes": "register reset value (409.75 MHz); BK4829 table repeats the BK4819 formula and reset values",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_433_5MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 433500000
+      },
+      "writes": [
+        [
+          56,
+          30704
+        ],
+        [
+          57,
+          661
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0486 p.21",
+        "S0084 drivers/bk4829/src/lib.rs#L343-L347",
+        "S0095 v7/board/bk4829.c#L254-L265"
+      ],
+      "delays_ms": [],
+      "notes": "word 43350000 = 0x029577F0",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_446_00625MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 446006250
+      },
+      "writes": [
+        [
+          56,
+          36145
+        ],
+        [
+          57,
+          680
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0486 p.21",
+        "S0084 drivers/bk4829/tests/driver.rs#L235",
+        "S0084 drivers/bk4829/src/lib.rs#L343-L347"
+      ],
+      "delays_ms": [],
+      "notes": "word 44600625 = 0x02A88D31; PMR446 channel 1 used by the Ferrite test",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_580MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 580000000
+      },
+      "writes": [
+        [
+          56,
+          640
+        ],
+        [
+          57,
+          885
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.21",
+        "S0275 p.4, p.13"
+      ],
+      "delays_ms": [],
+      "notes": "word 58000000 = 0x03750280; upper edge of the BK4829 low band",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_frequency_760MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 760000000
+      },
+      "writes": [
+        [
+          56,
+          43776
+        ],
+        [
+          57,
+          1159
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.21",
+        "S0275 p.4, p.13"
+      ],
+      "delays_ms": [],
+      "notes": "word 76000000 = 0x0487AB00; lower edge of the BK4829 high band",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 20
+    },
+    {
+      "name": "set_mic_gain_max",
+      "op": "set_mic_gain",
+      "args": {
+        "gain": 63
+      },
+      "writes": [
+        [
+          125,
+          59711
+        ]
+      ],
+      "reads": [
+        [
+          125,
+          59666
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L108-L112",
+        "S0147 Source/radio.c#L51"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 176
+    },
+    {
+      "name": "set_tx_deviation_stock",
+      "op": "set_tx_deviation",
+      "args": {},
+      "writes": [
+        [
+          64,
+          13578
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13590
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L94-L97",
+        "S0214 source/custom/voice_tx_registers.hpp#L73"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 176
+    },
+    {
+      "name": "sleep",
+      "op": "sleep",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ],
+        [
+          55,
+          7424
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/tests/driver.rs#L204-L212",
+        "S0005 App/driver/bk4829.c#L1075-L1078",
+        "S0046 openocd/fw_annotated.c#L19677-L19678",
+        "S0095 v7/board/bk4829.c#L706-L710",
+        "S0083 manual/33-power-battery.md#L43"
+      ],
+      "delays_ms": [],
+      "notes": "about 30 uA (datasheet power-down); registers kept; Ferrite optionally waits 1 ms between the two writes (S0083 manual/33-power-battery.md#L49-L52)",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "squelch_open_delay_0",
+      "op": "set_squelch_open_delay",
+      "args": {
+        "delay": 0
+      },
+      "writes": [
+        [
+          78,
+          2069
+        ]
+      ],
+      "reads": [
+        [
+          78,
+          14357
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L448-L453",
+        "S0083 manual/12-squelch.md#L69"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 235
+    },
+    {
+      "name": "squelch_open_delay_3",
+      "op": "set_squelch_open_delay",
+      "args": {
+        "delay": 3
+      },
+      "writes": [
+        [
+          78,
+          14357
+        ]
+      ],
+      "reads": [
+        [
+          78,
+          2069
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L448-L453",
+        "S0214 source/custom/voice_rx.hpp#L22"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 235
+    },
+    {
+      "name": "squelch_program_k1_order",
+      "op": "program_squelch",
+      "args": {
+        "variant": "k1",
+        "rssi_open": 72,
+        "rssi_close": 70,
+        "noise_open": 46,
+        "noise_close": 47,
+        "glitch_open": 8,
+        "glitch_close": 32
+      },
+      "writes": [
+        [
+          112,
+          0
+        ],
+        [
+          77,
+          40992
+        ],
+        [
+          78,
+          28424
+        ],
+        [
+          79,
+          12078
+        ],
+        [
+          120,
+          18502
+        ],
+        [
+          71,
+          24642
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L760-L840",
+        "S0046 openocd/fw_annotated.c#L19499-L19506"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 235
+    },
+    {
+      "name": "squelch_program_rt950_order",
+      "op": "program_squelch",
+      "args": {
+        "variant": "rt950",
+        "rssi_open": 72,
+        "rssi_close": 70,
+        "noise_open": 46,
+        "noise_close": 47,
+        "glitch_open": 8,
+        "glitch_close": 32
+      },
+      "writes": [
+        [
+          120,
+          18502
+        ],
+        [
+          79,
+          12078
+        ],
+        [
+          77,
+          40992
+        ],
+        [
+          78,
+          14344
+        ]
+      ],
+      "reads": [
+        [
+          77,
+          40964
+        ],
+        [
+          78,
+          14357
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L437-L442"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/rx.md",
+      "line": 235
+    },
+    {
+      "name": "subtone_scan_decode_ctcss_ferrite_scale",
+      "op": "subtone_scan_read",
+      "args": {
+        "scale": "ferrite_20_38"
+      },
+      "writes": [],
+      "reads": [
+        [
+          104,
+          1803
+        ],
+        [
+          105,
+          32768
+        ]
+      ],
+      "result": {
+        "ctcss_dhz": 885,
+        "dcs_word": null
+      },
+      "order_matters": true,
+      "confidence": "CONFLICT",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L662-L674",
+        "S0083 manual/22-tone-search-counter.md#L31"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 215
+    },
+    {
+      "name": "subtone_scan_decode_ctcss_vendor_scale",
+      "op": "subtone_scan_read",
+      "args": {
+        "scale": "vendor_20_64888"
+      },
+      "writes": [],
+      "reads": [
+        [
+          104,
+          1827
+        ],
+        [
+          105,
+          32768
+        ]
+      ],
+      "result": {
+        "ctcss_dhz": 885,
+        "dcs_word": null
+      },
+      "order_matters": true,
+      "confidence": "CONFLICT",
+      "sources": [
+        "S0486 p.34",
+        "S0005 App/driver/bk4829.c#L1573"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 215
+    },
+    {
+      "name": "subtone_scan_decode_dcs",
+      "op": "subtone_scan_read",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          104,
+          32768
+        ],
+        [
+          105,
+          1891
+        ],
+        [
+          106,
+          2067
+        ]
+      ],
+      "result": {
+        "ctcss_dhz": null,
+        "dcs_word": 7747603
+      },
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0486 p.34",
+        "S0084 drivers/bk4829/src/lib.rs#L546-L560"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 215
+    },
+    {
+      "name": "subtone_scan_start",
+      "op": "subtone_scan_on",
+      "args": {
+        "variant": "ferrite"
+      },
+      "writes": [
+        [
+          81,
+          51
+        ],
+        [
+          7,
+          2775
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L540-L545"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 215
+    },
+    {
+      "name": "tail_detect_55hz_ferrite",
+      "op": "tail_detect",
+      "args": {
+        "variant": "ferrite"
+      },
+      "writes": [
+        [
+          7,
+          8653
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L532-L534",
+        "S0214 source/custom/voice_tx_registers.hpp#L24"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 72
+    },
+    {
+      "name": "tail_detect_55hz_k1",
+      "op": "tail_detect",
+      "args": {
+        "variant": "k1_stock"
+      },
+      "writes": [
+        [
+          7,
+          8654
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L590-L610",
+        "S0046 openocd/fw_annotated.c#L1932",
+        "S0095 v7/board/bk4829.c#L592"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 72
+    },
+    {
+      "name": "tail_tx_55hz_tone",
+      "op": "tail_tx",
+      "args": {
+        "variant": "rt950",
+        "kind": "tone55",
+        "dev": 64
+      },
+      "writes": [
+        [
+          81,
+          36928
+        ],
+        [
+          7,
+          1137
+        ],
+        [
+          82,
+          658
+        ]
+      ],
+      "reads": [
+        [
+          82,
+          658
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L140-L146",
+        "S0214 source/custom/voice_tx_registers.hpp#L81-L87"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 72
+    },
+    {
+      "name": "tail_tx_ctcss_55hz_k1",
+      "op": "tail_tx",
+      "args": {
+        "variant": "k1",
+        "kind": "tone55"
+      },
+      "writes": [
+        [
+          7,
+          1135
+        ],
+        [
+          81,
+          36928
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1455",
+        "S0005 App/driver/bk4829.c#L1464-L1509"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 72
+    },
+    {
+      "name": "tail_tx_ctcss_phase_180",
+      "op": "tail_tx",
+      "args": {
+        "variant": "ferrite",
+        "kind": "shift",
+        "phase": 2
+      },
+      "writes": [
+        [
+          82,
+          49810
+        ]
+      ],
+      "reads": [
+        [
+          82,
+          658
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L147-L148"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 72
+    },
+    {
+      "name": "tail_tx_dcs_134_4hz_k1",
+      "op": "tail_tx",
+      "args": {
+        "variant": "k1",
+        "kind": "dcs_134"
+      },
+      "writes": [
+        [
+          82,
+          33423
+        ],
+        [
+          81,
+          32832
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1406-L1462",
+        "S0001 driver/bk4819.c#L708-L713"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/ctcss.md",
+      "line": 72
+    },
+    {
+      "name": "tone_burst_1750_k10pro",
+      "op": "tone_burst_prepare",
+      "args": {
+        "variant": "k10pro",
+        "word": 18067
+      },
+      "writes": [
+        [
+          33,
+          1789
+        ],
+        [
+          36,
+          35886
+        ],
+        [
+          80,
+          47896
+        ],
+        [
+          112,
+          49920
+        ],
+        [
+          113,
+          18067
+        ],
+        [
+          71,
+          25410
+        ],
+        [
+          48,
+          50170
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/tx_signals.c#L322-L335"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 249
+    },
+    {
+      "name": "tone_pair_dtmf_5",
+      "op": "tones",
+      "args": {
+        "f1": 770,
+        "g1": 69,
+        "f2": 1336,
+        "g2": 69
+      },
+      "writes": [
+        [
+          113,
+          7950
+        ],
+        [
+          114,
+          13793
+        ],
+        [
+          112,
+          50629
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L158-L164",
+        "S0001 driver/bk4819.c#L612-L616"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 249
+    },
+    {
+      "name": "tone_single_1750",
+      "op": "tone_tx",
+      "args": {
+        "hz": 1750
+      },
+      "writes": [
+        [
+          113,
+          18068
+        ],
+        [
+          114,
+          0
+        ],
+        [
+          112,
+          38656
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L158-L172"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 249
+    },
+    {
+      "name": "tune_rx_fast_sweep_145_5MHz",
+      "op": "tune_rx_fast",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/bk4829.c#L251-L282",
+        "S0129 src/drivers/bk48x9/common.c#L147-L162"
+      ],
+      "delays_ms": [],
+      "notes": "same band, receiver already on: REG_37 not rewritten; also the uvk6-reborn 'precise' path with the BK4829 restart value 0",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "tune_rx_k1_style_145_5MHz",
+      "op": "tune_rx",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ],
+        [
+          55,
+          40735
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/bk4829.c#L251-L282"
+      ],
+      "delays_ms": [],
+      "notes": "full tune of the K10 Pro (before its read-back of REG_38/39); same order the K1 stock flow produces (S0046 openocd/fw_annotated.c#L19594-L19603 then L19522-L19524)",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "tune_rx_rt950_style_145_5MHz",
+      "op": "tune_rx",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ],
+        [
+          48,
+          512
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/tests/driver.rs#L56-L68",
+        "S0096 src/drivers/bk4829.c#L301-L309"
+      ],
+      "delays_ms": [],
+      "notes": "Ferrite test asserts writes[0..5] = 38, 39, 30=0x0200, delay 50 us, 30=0xBFF1",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "tx_audio_mute",
+      "op": "tx_audio_mute",
+      "args": {
+        "mute": true
+      },
+      "writes": [
+        [
+          80,
+          47896
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1065-L1068",
+        "S0095 v7/board/tx_signals.c#L36-L37"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 176
+    },
+    {
+      "name": "tx_audio_unmute",
+      "op": "tx_audio_mute",
+      "args": {
+        "mute": false
+      },
+      "writes": [
+        [
+          80,
+          15128
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1070-L1073",
+        "S0214 source/custom/voice_tx_registers.hpp#L12"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 176
+    },
+    {
+      "name": "tx_key_up_voice_rt950_narrow",
+      "op": "tx_key_up_voice",
+      "args": {
+        "variant": "rt950",
+        "hz": 446000000,
+        "narrow": true,
+        "reg7d": 59711,
+        "tone": "none",
+        "delay_us_after_first_reg30": 50
+      },
+      "writes": [
+        [
+          55,
+          40223
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          71,
+          24898
+        ],
+        [
+          56,
+          35520
+        ],
+        [
+          57,
+          680
+        ],
+        [
+          67,
+          16392
+        ],
+        [
+          80,
+          15128
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          82,
+          658
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          125,
+          59711
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          64,
+          13578
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [
+        [
+          82,
+          658
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          64,
+          13522
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0214 source/custom/voice_tx_registers.hpp#L56-L77",
+        "S0083 manual/15-transmitting.md#L145-L159",
+        "S0147 Source/radio.c#L41-L53"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 34
+    },
+    {
+      "name": "tx_key_up_voice_rt950_wide",
+      "op": "tx_key_up_voice",
+      "args": {
+        "variant": "rt950",
+        "hz": 446000000,
+        "narrow": false,
+        "reg7d": 59711,
+        "tone": "none",
+        "delay_us_after_first_reg30": 50
+      },
+      "writes": [
+        [
+          55,
+          40223
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          71,
+          24898
+        ],
+        [
+          56,
+          35520
+        ],
+        [
+          57,
+          680
+        ],
+        [
+          67,
+          12328
+        ],
+        [
+          80,
+          15128
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          82,
+          658
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          125,
+          59711
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          64,
+          13578
+        ],
+        [
+          48,
+          512
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [
+        [
+          82,
+          658
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          64,
+          13522
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0214 source/custom/voice_tx_registers.hpp#L56-L77",
+        "S0083 manual/15-transmitting.md#L145-L159"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 34
+    },
+    {
+      "name": "tx_off_k10pro",
+      "op": "tx_off",
+      "args": {
+        "variant": "k10pro"
+      },
+      "writes": [
+        [
+          54,
+          0
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          80,
+          47896
+        ],
+        [
+          54,
+          34
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/tx_board.c#L103-L113"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 134
+    },
+    {
+      "name": "tx_off_rt950",
+      "op": "tx_off",
+      "args": {
+        "variant": "rt950"
+      },
+      "writes": [
+        [
+          54,
+          127
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          54,
+          255
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0084 drivers/bk4829/src/tx.rs#L76-L86"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 134
+    },
+    {
+      "name": "tx_on",
+      "op": "tx_on",
+      "args": {},
+      "writes": [
+        [
+          55,
+          40223
+        ],
+        [
+          82,
+          655
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0005 App/driver/bk4829.c#L1200-L1208",
+        "S0046 openocd/fw_annotated.c#L19969-L19971"
+      ],
+      "delays_ms": [],
+      "notes": "armel K1 TxOn_Beep also writes REG_36 = 0 first; stock K1 writes REG_37 0x9D1F, REG_30 0, REG_30 0xC1FE (REG_52 not shown in that excerpt)",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    },
+    {
+      "name": "tx_prepare_chip_k10pro",
+      "op": "tx_prepare_chip",
+      "args": {
+        "variant": "k10pro",
+        "hz": 446000000,
+        "narrow": true,
+        "mic_gain": 31,
+        "cw": false
+      },
+      "writes": [
+        [
+          67,
+          16456
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          125,
+          59743
+        ],
+        [
+          56,
+          35520
+        ],
+        [
+          57,
+          680
+        ],
+        [
+          71,
+          24642
+        ],
+        [
+          126,
+          12350
+        ],
+        [
+          80,
+          15128
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          82,
+          655
+        ],
+        [
+          55,
+          40223
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [
+        [
+          56,
+          35520
+        ],
+        [
+          57,
+          680
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0095 v7/board/tx_board.c#L115-L151"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 99
+    },
+    {
+      "name": "tx_switch_back_to_voice_wide",
+      "op": "tx_modulation_switch",
+      "args": {
+        "variant": "rt950",
+        "wide": true
+      },
+      "writes": [
+        [
+          48,
+          512
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          64,
+          13578
+        ],
+        [
+          71,
+          24898
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13372
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0214 source/custom/voice_tx_registers.hpp#L118-L128"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 249
+    },
+    {
+      "name": "tx_switch_to_dtmf_1_wide",
+      "op": "tx_modulation_switch",
+      "args": {
+        "variant": "rt950",
+        "wide": true,
+        "f1": 697,
+        "f2": 1209
+      },
+      "writes": [
+        [
+          48,
+          512
+        ],
+        [
+          113,
+          7196
+        ],
+        [
+          114,
+          12482
+        ],
+        [
+          112,
+          50629
+        ],
+        [
+          64,
+          13372
+        ],
+        [
+          71,
+          24642
+        ],
+        [
+          48,
+          50170
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13578
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0214 source/custom/voice_tx_registers.hpp#L118-L128",
+        "S0084 drivers/bk4829/src/tx.rs#L28-L41"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4829/sequences/tx.md",
+      "line": 249
+    },
+    {
+      "name": "wake",
+      "op": "wake",
+      "args": {},
+      "writes": [
+        [
+          55,
+          40223
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0084 drivers/bk4829/src/lib.rs#L393-L395",
+        "S0083 manual/33-power-battery.md#L43",
+        "S0095 v7/board/bk4829.c#L711-L715"
+      ],
+      "delays_ms": [],
+      "notes": "then the receive sequence; Ferrite defaults to a 2 ms wake settle (S0083 manual/33-power-battery.md#L52), stock none",
+      "file": "docs/bk4829/sequences/set-frequency.md",
+      "line": 131
+    }
+  ]
+}

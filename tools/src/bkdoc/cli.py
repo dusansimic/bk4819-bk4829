@@ -5,10 +5,22 @@ import json
 import sys
 from pathlib import Path
 
-from bkdoc import apply, catalog, dedup, fetch, wayback
+from bkdoc import (
+    apply,
+    catalog,
+    cite_check,
+    dedup,
+    fetch,
+    golden,
+    reg_index,
+    sources_md,
+    status_table,
+    wayback,
+)
 
 DEFAULT_CATALOG = Path("sources/catalog.yaml")
 DEFAULT_TODO = Path("sources/reports/wayback-todo.txt")
+DOCS = Path("docs")
 
 
 def _cmd_check(args: argparse.Namespace) -> int:
@@ -71,6 +83,48 @@ def _cmd_dedup(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_sources_md(args: argparse.Namespace) -> int:
+    n = sources_md.write(catalog.load(args.catalog), args.output)
+    print(f"wrote {n} entries to {args.output}")
+    return 0
+
+
+def _cmd_cite_check(args: argparse.Namespace) -> int:
+    rep = cite_check.run(args.paths or [DOCS], catalog.load(args.catalog), args.index, Path.cwd())
+    print(cite_check.format_report(rep))
+    return 1 if rep.errors or (args.strict and rep.warnings) else 0
+
+
+def _cmd_golden(args: argparse.Namespace) -> int:
+    code, lines = golden.run(args.docs, args.output)
+    for line in lines:
+        print(line, file=sys.stderr if code else sys.stdout)
+    return code
+
+
+def _cmd_reg_index(args: argparse.Namespace) -> int:
+    msgs, warnings = reg_index.run(args.docs)
+    for m in msgs:
+        print(m)
+    for w in warnings:
+        print(f"warning: {w}", file=sys.stderr)
+    return 0
+
+
+def _cmd_status_table(args: argparse.Namespace) -> int:
+    table = status_table.render(catalog.load(args.catalog), args.docs)
+    if not args.write:
+        print(table, end="")
+        return 0
+    new = status_table.replace_block(args.write.read_text(encoding="utf-8"), table)
+    if new is None:
+        print(f"warning: status markers not found in {args.write}", file=sys.stderr)
+        return 0
+    args.write.write_text(new, encoding="utf-8")
+    print(f"updated {args.write}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="bkdoc")
     p.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
@@ -99,6 +153,25 @@ def build_parser() -> argparse.ArgumentParser:
     d = sub.add_parser("dedup", help="write dedup evidence reports to .cache/dedup/")
     d.add_argument("--jobs", type=int, default=None, help="parallelism (capped at cpu_count-2)")
     d.set_defaults(func=_cmd_dedup)
+    sm = sub.add_parser("sources-md", help="render docs/sources.md from the catalog")
+    sm.add_argument("--output", type=Path, default=DOCS / "sources.md")
+    sm.set_defaults(func=_cmd_sources_md)
+    cc = sub.add_parser("cite-check", help="check citations in docs/")
+    cc.add_argument("--strict", action="store_true", help="warnings fail too")
+    cc.add_argument("--index", type=Path, default=Path(".cache/index.tsv"))
+    cc.add_argument("paths", nargs="*", type=Path)
+    cc.set_defaults(func=_cmd_cite_check)
+    g = sub.add_parser("golden", help="collect golden vectors into reference/tests/golden/")
+    g.add_argument("--docs", type=Path, default=DOCS)
+    g.add_argument("--output", type=Path, default=Path("reference/tests/golden"))
+    g.set_defaults(func=_cmd_golden)
+    ri = sub.add_parser("reg-index", help="write register index pages")
+    ri.add_argument("--docs", type=Path, default=DOCS)
+    ri.set_defaults(func=_cmd_reg_index)
+    st = sub.add_parser("status-table", help="print (or write) the README status table")
+    st.add_argument("--docs", type=Path, default=DOCS)
+    st.add_argument("--write", type=Path, help="replace the block between status markers")
+    st.set_defaults(func=_cmd_status_table)
     return p
 
 

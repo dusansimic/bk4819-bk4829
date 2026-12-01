@@ -1,0 +1,6080 @@
+{
+  "chip": "bk4819",
+  "vectors": [
+    {
+      "name": "aprs_rx_setup_s0154",
+      "op": "aprs_rx_setup",
+      "args": {},
+      "writes": [
+        [
+          63,
+          0
+        ],
+        [
+          88,
+          13251
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          90,
+          65278
+        ],
+        [
+          91,
+          65278
+        ],
+        [
+          92,
+          43568
+        ],
+        [
+          93,
+          65280
+        ],
+        [
+          89,
+          16488
+        ],
+        [
+          89,
+          4200
+        ],
+        [
+          63,
+          12290
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0154 src/aprs.c#L33-L52"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 216
+    },
+    {
+      "name": "ctcss_1050hz_detect_setup",
+      "op": "ctcss_rx_setup",
+      "args": {
+        "dhz": 2625,
+        "level": 74,
+        "mode_1050": true
+      },
+      "writes": [
+        [
+          81,
+          37962
+        ],
+        [
+          7,
+          5420
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L241-L266",
+        "S0001 radio.c#L583-L591",
+        "S0463 p.13"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 80
+    },
+    {
+      "name": "ctcss_rx_interrupt_mask",
+      "op": "set_interrupt_mask_ctcss_rx",
+      "args": {
+        "vox": false,
+        "dtmf": false
+      },
+      "writes": [
+        [
+          63,
+          1228
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 radio.c#L556-L565",
+        "S0001 radio.c#L612"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 65
+    },
+    {
+      "name": "ctcss_rx_setup_88_5Hz",
+      "op": "ctcss_rx_setup",
+      "args": {
+        "dhz": 885,
+        "level": 74
+      },
+      "writes": [
+        [
+          81,
+          36938
+        ],
+        [
+          7,
+          1827
+        ],
+        [
+          7,
+          8654
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 radio.c#L553-L558",
+        "S0001 driver/bk4819.c#L241-L272"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 30
+    },
+    {
+      "name": "ctcss_rx_setup_no_tone_tail_only",
+      "op": "ctcss_rx_setup_no_tone",
+      "args": {
+        "level": 74
+      },
+      "writes": [
+        [
+          81,
+          36938
+        ],
+        [
+          7,
+          1383
+        ],
+        [
+          7,
+          8654
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 radio.c#L566-L574",
+        "S0002 radio.c#L866-L873"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 48
+    },
+    {
+      "name": "ctcss_scan_not_found",
+      "op": "ctcss_scan_result",
+      "args": {
+        "snap_to_standard": true
+      },
+      "writes": [],
+      "reads": [
+        [
+          104,
+          32768
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0466 p.22"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 197
+    },
+    {
+      "name": "ctcss_scan_read_88_5Hz",
+      "op": "ctcss_scan_result",
+      "args": {
+        "snap_to_standard": true
+      },
+      "writes": [],
+      "reads": [
+        [
+          104,
+          1827
+        ]
+      ],
+      "result": {
+        "dhz": 885
+      },
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0235 nicfw/bk4819/subtone.h#L25-L30",
+        "S0001 driver/bk4819.c#L761-L779",
+        "S0466 p.22"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 197
+    },
+    {
+      "name": "ctcss_tail_tx_55Hz",
+      "op": "ctcss_tail_tx",
+      "args": {
+        "kind": "tone55",
+        "level": 74
+      },
+      "writes": [
+        [
+          7,
+          1135
+        ],
+        [
+          81,
+          36938
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L708-L739",
+        "S0086 src/bk_driver.c#L252-L261",
+        "S0225 driver/bk4819.c#L542-L558"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 98
+    },
+    {
+      "name": "ctcss_tail_tx_phase_120",
+      "op": "ctcss_tail_tx",
+      "args": {
+        "kind": "phase_shift",
+        "degrees": 120
+      },
+      "writes": [
+        [
+          82,
+          41615
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L708-L727",
+        "S0086 src/bk_driver.c#L252-L282"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 127
+    },
+    {
+      "name": "ctcss_tail_tx_phase_180",
+      "op": "ctcss_tail_tx",
+      "args": {
+        "kind": "phase_shift",
+        "degrees": 180
+      },
+      "writes": [
+        [
+          82,
+          49807
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L708-L727",
+        "S0086 src/bk_driver.c#L252-L282"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 114
+    },
+    {
+      "name": "ctcss_tail_tx_phase_240",
+      "op": "ctcss_tail_tx",
+      "args": {
+        "kind": "phase_shift",
+        "degrees": 240
+      },
+      "writes": [
+        [
+          82,
+          57999
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L708-L727",
+        "S0086 src/bk_driver.c#L252-L282"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 127
+    },
+    {
+      "name": "ctcss_tx_setup_88_5Hz",
+      "op": "ctcss_tx_setup",
+      "args": {
+        "dhz": 885,
+        "level": 74
+      },
+      "writes": [
+        [
+          81,
+          36938
+        ],
+        [
+          7,
+          1827
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L241-L266",
+        "S0086 src/bk_driver.c#L137-L141",
+        "S0235 nicfw/bk4819/subtone.c#L40-L57"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 11
+    },
+    {
+      "name": "dcs_codeword_023_inverted",
+      "op": "dcs_codeword",
+      "args": {
+        "code_octal": "023",
+        "inverted": true
+      },
+      "writes": [],
+      "reads": [],
+      "result": 641004,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 dcs.c#L81-L91",
+        "S0235 nicfw/bk4819/subtone.c#L1-L18"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 10
+    },
+    {
+      "name": "dcs_codeword_023_normal",
+      "op": "dcs_codeword",
+      "args": {
+        "code_octal": "023",
+        "inverted": false
+      },
+      "writes": [],
+      "reads": [],
+      "result": 7747603,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 dcs.c#L66-L91",
+        "S0086 src/bk_driver.c#L149-L157",
+        "S0235 nicfw/bk4819/subtone.c#L1-L18",
+        "S0084 drivers/bk4829/src/lib.rs#L284-L300"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 10
+    },
+    {
+      "name": "dcs_rx_interrupt_mask",
+      "op": "set_interrupt_mask_dcs_rx",
+      "args": {
+        "vox": false,
+        "dtmf": false
+      },
+      "writes": [
+        [
+          63,
+          1804
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 radio.c#L545-L554",
+        "S0001 radio.c#L612"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 70
+    },
+    {
+      "name": "dcs_rx_polarity_positive",
+      "op": "dcs_rx_polarity",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          12,
+          16384
+        ]
+      ],
+      "result": "positive",
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0466 p.6",
+        "S0001 driver/bk4819.c#L823-L826"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 106
+    },
+    {
+      "name": "dcs_scan_not_found",
+      "op": "dcs_scan_result",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          105,
+          32768
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0466 p.22"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 106
+    },
+    {
+      "name": "dcs_scan_read_023N",
+      "op": "dcs_scan_result",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          105,
+          1891
+        ],
+        [
+          106,
+          2067
+        ]
+      ],
+      "result": {
+        "word": 7747603,
+        "bits24": false,
+        "code_octal": "023"
+      },
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L761-L779",
+        "S0001 dcs.c#L93-L119",
+        "S0086 src/bk4819_ll.c#L180-L210",
+        "S0466 p.22"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 106
+    },
+    {
+      "name": "dcs_setup_023I",
+      "op": "dcs_setup",
+      "args": {
+        "code_octal": "023",
+        "inverted": true,
+        "level": 51
+      },
+      "writes": [
+        [
+          81,
+          32819
+        ],
+        [
+          7,
+          2775
+        ],
+        [
+          8,
+          2028
+        ],
+        [
+          8,
+          32924
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L211-L239",
+        "S0001 dcs.c#L81-L91"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 38
+    },
+    {
+      "name": "dcs_setup_023N",
+      "op": "dcs_setup",
+      "args": {
+        "code_octal": "023",
+        "inverted": false,
+        "level": 51
+      },
+      "writes": [
+        [
+          81,
+          32819
+        ],
+        [
+          7,
+          2775
+        ],
+        [
+          8,
+          2067
+        ],
+        [
+          8,
+          34659
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L211-L239",
+        "S0086 src/bk_driver.c#L149-L157",
+        "S0002 driver/bk4819.c#L1463-L1505"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 38
+    },
+    {
+      "name": "dcs_tail_tx_134_4Hz",
+      "op": "dcs_tail_tx",
+      "args": {
+        "level": 74
+      },
+      "writes": [
+        [
+          82,
+          33423
+        ],
+        [
+          81,
+          32842
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L708-L733",
+        "S0086 src/bk_driver.c#L252-L267"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/cdcss.md",
+      "line": 87
+    },
+    {
+      "name": "dtmf_play_digit_5_k5",
+      "op": "dtmf_play_digit",
+      "args": {
+        "symbol": "5",
+        "loopback": false,
+        "gain": 83
+      },
+      "writes": [
+        [
+          33,
+          1752
+        ],
+        [
+          36,
+          35966
+        ],
+        [
+          80,
+          47904
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          112,
+          54227
+        ],
+        [
+          48,
+          50170
+        ],
+        [
+          113,
+          7950
+        ],
+        [
+          114,
+          13793
+        ],
+        [
+          80,
+          15136
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L952-L964",
+        "S0001 driver/bk4819.c#L421-L432",
+        "S0001 driver/bk4819.c#L584-L598"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 53
+    },
+    {
+      "name": "dtmf_rx_coefficients_init",
+      "op": "dtmf_load_coefficients",
+      "args": {},
+      "writes": [
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0086 src/bk_dtmf.c#L11-L26",
+        "S0001 driver/bk4819.c#L47-L62",
+        "S0070 docs/bk4819-regwrites.md#L32-L49",
+        "S0084 drivers/bk4829/src/lib.rs#L138-L141"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 98
+    },
+    {
+      "name": "dtmf_rx_decode_5",
+      "op": "dtmf_rx_symbol",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          11,
+          1280
+        ]
+      ],
+      "result": "5",
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L818-L821",
+        "S0001 app/dtmf.c#L112-L134",
+        "S0086 src/bk_dtmf.c#L172"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 155
+    },
+    {
+      "name": "dtmf_rx_decode_star",
+      "op": "dtmf_rx_symbol",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          11,
+          3584
+        ]
+      ],
+      "result": "*",
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 app/dtmf.c#L112-L134",
+        "S0086 inc/bk_include.h#L124"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 155
+    },
+    {
+      "name": "dtmf_rx_disable",
+      "op": "dtmf_rx_disable",
+      "args": {},
+      "writes": [
+        [
+          36,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0086 src/bk_dtmf.c#L32-L35",
+        "S0001 driver/bk4819.c#L416-L419"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 128
+    },
+    {
+      "name": "dtmf_rx_enable",
+      "op": "dtmf_rx_enable",
+      "args": {
+        "threshold": 24,
+        "max_symbols": 14
+      },
+      "writes": [
+        [
+          33,
+          1752
+        ],
+        [
+          36,
+          35966
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0086 src/bk_dtmf.c#L28-L29",
+        "S0001 driver/bk4819.c#L421-L432"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 128
+    },
+    {
+      "name": "dtmf_tone_words_5",
+      "op": "dtmf_set_symbol",
+      "args": {
+        "symbol": "5"
+      },
+      "writes": [
+        [
+          113,
+          7950
+        ],
+        [
+          114,
+          13793
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L600-L668",
+        "S0086 src/bk_dtmf.c#L74-L77",
+        "S0086 inc/bk_include.h#L115-L122"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 10
+    },
+    {
+      "name": "dtmf_tone_words_hash",
+      "op": "dtmf_set_symbol",
+      "args": {
+        "symbol": "#"
+      },
+      "writes": [
+        [
+          113,
+          9715
+        ],
+        [
+          114,
+          15249
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L600-L668",
+        "S0086 src/bk_dtmf.c#L124-L127"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 10
+    },
+    {
+      "name": "dtmf_tone_words_star",
+      "op": "dtmf_set_symbol",
+      "args": {
+        "symbol": "*"
+      },
+      "writes": [
+        [
+          113,
+          9715
+        ],
+        [
+          114,
+          12482
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L600-L668",
+        "S0086 src/bk_dtmf.c#L119-L122"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 10
+    },
+    {
+      "name": "dtmf_tx_end_k5",
+      "op": "dtmf_tx_end",
+      "args": {},
+      "writes": [
+        [
+          80,
+          47904
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          48,
+          49662
+        ],
+        [
+          80,
+          15136
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L572-L582",
+        "S0086 src/bk_dtmf.c#L134-L138"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/dtmf.md",
+      "line": 76
+    },
+    {
+      "name": "five_tone_rx_enable_vendor",
+      "op": "five_tone_rx_enable",
+      "args": {
+        "threshold": 24
+      },
+      "writes": [
+        [
+          9,
+          116
+        ],
+        [
+          9,
+          4206
+        ],
+        [
+          9,
+          8294
+        ],
+        [
+          9,
+          12380
+        ],
+        [
+          9,
+          16467
+        ],
+        [
+          9,
+          20553
+        ],
+        [
+          9,
+          24638
+        ],
+        [
+          9,
+          28720
+        ],
+        [
+          9,
+          32804
+        ],
+        [
+          9,
+          36888
+        ],
+        [
+          9,
+          41211
+        ],
+        [
+          9,
+          45282
+        ],
+        [
+          9,
+          49163
+        ],
+        [
+          9,
+          53487
+        ],
+        [
+          9,
+          57463
+        ],
+        [
+          33,
+          1789
+        ],
+        [
+          36,
+          35886
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0086 src/bk_5tone.c#L6-L29"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 189
+    },
+    {
+      "name": "five_tone_symbol_word_0",
+      "op": "five_tone_word",
+      "args": {
+        "symbol": 0
+      },
+      "writes": [],
+      "reads": [],
+      "result": 6195,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0086 src/bk_5tone.c#L38-L55"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 133
+    },
+    {
+      "name": "five_tone_symbol_word_E",
+      "op": "five_tone_word",
+      "args": {
+        "symbol": 14
+      },
+      "writes": [],
+      "reads": [],
+      "result": 5111,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0086 src/bk_5tone.c#L38-L55"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 133
+    },
+    {
+      "name": "five_tone_tx_symbols_0_1_vendor",
+      "op": "five_tone_tx",
+      "args": {
+        "symbols": [
+          0,
+          1
+        ],
+        "tone_ms": 50
+      },
+      "writes": [
+        [
+          71,
+          25408
+        ],
+        [
+          112,
+          57344
+        ],
+        [
+          80,
+          47904
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          82,
+          655
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          50170
+        ],
+        [
+          113,
+          6195
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          113,
+          7650
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          80,
+          47904
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          71,
+          24896
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          112,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0086 src/bk_5tone.c#L36-L76",
+        "S0086 src/bk_driver.c#L164-L186",
+        "S0086 src/bk_driver.c#L375-L382",
+        "S0086 inc/bk_include.h#L82-L90"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 158
+    },
+    {
+      "name": "fsk_configure_1200_72bytes",
+      "op": "fsk_configure",
+      "args": {
+        "baud": 1200,
+        "bytes": 72,
+        "crc": true
+      },
+      "writes": [
+        [
+          112,
+          224
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          88,
+          193
+        ],
+        [
+          92,
+          22117
+        ],
+        [
+          93,
+          18176
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L495-L503",
+        "S0086 src/bk_fsk.c#L15-L28",
+        "S0235 nicfw/bk4819/fsk.h#L7-L14"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 11
+    },
+    {
+      "name": "fsk_reset_idle",
+      "op": "fsk_reset",
+      "args": {
+        "delay_ms": 30
+      },
+      "writes": [
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L505-L511",
+        "S0086 src/bk_fsk.c#L36-L42"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 30
+    },
+    {
+      "name": "fsk_roger_mdc_burst_k5",
+      "op": "fsk_roger_burst",
+      "args": {
+        "wait_ms": 180
+      },
+      "writes": [
+        [
+          71,
+          24640
+        ],
+        [
+          88,
+          14275
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          112,
+          224
+        ],
+        [
+          93,
+          3328
+        ],
+        [
+          89,
+          32872
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          90,
+          21845
+        ],
+        [
+          91,
+          21930
+        ],
+        [
+          92,
+          43568
+        ],
+        [
+          95,
+          61858
+        ],
+        [
+          95,
+          29766
+        ],
+        [
+          95,
+          24996
+        ],
+        [
+          95,
+          25924
+        ],
+        [
+          95,
+          20106
+        ],
+        [
+          95,
+          57412
+        ],
+        [
+          95,
+          60036
+        ],
+        [
+          89,
+          2152
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          88,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L24-L27",
+        "S0001 driver/bk4819.c#L909-L934",
+        "S0004 driver/bk4819.c#L1721-L1768",
+        "S0539 driver/bk4819.c#L1673-L1708"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 150
+    },
+    {
+      "name": "fsk_rx_service_almost_full",
+      "op": "fsk_rx_service",
+      "args": {
+        "words_per_interrupt": 4
+      },
+      "writes": [
+        [
+          2,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          4096
+        ],
+        [
+          95,
+          4369
+        ],
+        [
+          95,
+          8738
+        ],
+        [
+          95,
+          13107
+        ],
+        [
+          95,
+          17476
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "result": {
+        "words": [
+          4369,
+          8738,
+          13107,
+          17476
+        ]
+      },
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 app/app.c#L503-L580",
+        "S0235 nicfw/bk4819/fsk.c#L2-L24",
+        "S0086 src/bk_fsk.c#L105-L130"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 125
+    },
+    {
+      "name": "fsk_rx_start_scrambled",
+      "op": "fsk_rx_start",
+      "args": {
+        "scramble": true
+      },
+      "writes": [
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ],
+        [
+          63,
+          12288
+        ],
+        [
+          89,
+          16488
+        ],
+        [
+          89,
+          12392
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L868-L888",
+        "S0001 driver/bk4819.c#L346-L375",
+        "S0086 src/bk_fsk.c#L93-L99",
+        "S0235 nicfw/bk4819/fsk.h#L16-L31"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 99
+    },
+    {
+      "name": "fsk_tx_packet_1_word_unscrambled",
+      "op": "fsk_tx_packet",
+      "args": {
+        "words": [
+          21845
+        ],
+        "scramble": false
+      },
+      "writes": [
+        [
+          63,
+          32768
+        ],
+        [
+          89,
+          32872
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          95,
+          21845
+        ],
+        [
+          89,
+          2152
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          12,
+          1
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0436",
+        "S0051 app/aprs_minimal.c#L215",
+        "S0001 driver/bk4819.c#L834-L866"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 51
+    },
+    {
+      "name": "fsk_tx_packet_2_words_scrambled",
+      "op": "fsk_tx_packet",
+      "args": {
+        "words": [
+          43981,
+          4660
+        ],
+        "scramble": true
+      },
+      "writes": [
+        [
+          63,
+          32768
+        ],
+        [
+          89,
+          32872
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          95,
+          43981
+        ],
+        [
+          95,
+          4660
+        ],
+        [
+          89,
+          10344
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          89,
+          104
+        ],
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          12,
+          1
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L834-L866",
+        "S0086 src/bk_fsk.c#L47-L90",
+        "S0235 nicfw/bk4819/fsk.c#L74-L87"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 51
+    },
+    {
+      "name": "idle",
+      "op": "idle",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L452",
+        "S0086 src/bk_driver.c#L420-L423",
+        "S0463 p.23"
+      ],
+      "delays_ms": [],
+      "notes": "REG_37 stays on; about 3 mA",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "init_a36plus",
+      "op": "init",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          83,
+          59000
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          72,
+          46079
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          31,
+          42582
+        ],
+        [
+          62,
+          41015
+        ],
+        [
+          63,
+          2046
+        ],
+        [
+          42,
+          32767
+        ],
+        [
+          40,
+          27392
+        ],
+        [
+          125,
+          59730
+        ],
+        [
+          44,
+          22277
+        ],
+        [
+          75,
+          28930
+        ],
+        [
+          119,
+          35055
+        ],
+        [
+          38,
+          5024
+        ],
+        [
+          78,
+          28437
+        ],
+        [
+          79,
+          16190
+        ],
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          40,
+          27448
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ],
+        [
+          116,
+          64002
+        ],
+        [
+          68,
+          36744
+        ],
+        [
+          69,
+          12801
+        ],
+        [
+          41,
+          46283
+        ],
+        [
+          64,
+          13522
+        ],
+        [
+          49,
+          0
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13520
+        ],
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0108 Drivers/BK4819/bk4819.c#L123-L178"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "init_beken_reference_rf_initial",
+      "op": "init",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          77,
+          40964
+        ],
+        [
+          78,
+          28438
+        ],
+        [
+          79,
+          12078
+        ],
+        [
+          120,
+          18246
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          125,
+          59728
+        ],
+        [
+          72,
+          46015
+        ],
+        [
+          31,
+          21588
+        ],
+        [
+          62,
+          43690
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0086 src/bk_driver.c#L26-L65",
+        "S0086 src/bk_driver.c#L67-L80",
+        "S0086 inc/bk_include.h#L58-L94"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "init_dualtachyon_stock",
+      "op": "init",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          54,
+          34
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          25,
+          4161
+        ],
+        [
+          125,
+          59712
+        ],
+        [
+          72,
+          45992
+        ],
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ],
+        [
+          31,
+          21588
+        ],
+        [
+          62,
+          41015
+        ],
+        [
+          51,
+          36864
+        ],
+        [
+          63,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L33-L68",
+        "S0001 driver/bk4819.c#L171-L180",
+        "S0086 src/bk4819_ll.c#L79-L119"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "init_nicfw_rt890",
+      "op": "init",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          125,
+          59724
+        ],
+        [
+          126,
+          12334
+        ],
+        [
+          46,
+          516
+        ],
+        [
+          64,
+          13553
+        ],
+        [
+          42,
+          20248
+        ],
+        [
+          40,
+          22072
+        ],
+        [
+          41,
+          43812
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          31,
+          42582
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          62,
+          41015
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          53,
+          0
+        ],
+        [
+          77,
+          41001
+        ],
+        [
+          78,
+          28450
+        ],
+        [
+          83,
+          58990
+        ],
+        [
+          119,
+          35055
+        ],
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0235 nicfw/bk4819/bk4819.h#L10-L60",
+        "S0235 nicfw/bk4819/bk4819.c#L92-L113"
+      ],
+      "delays_ms": [
+        [
+          2,
+          50
+        ]
+      ],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "init_rt890_oefw_before_af_response",
+      "op": "init_prefix",
+      "args": {
+        "band_selection_threshold": 36458
+      },
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          51,
+          7936
+        ],
+        [
+          53,
+          0
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          31,
+          42582
+        ],
+        [
+          62,
+          36458
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          42,
+          20248
+        ],
+        [
+          83,
+          59000
+        ],
+        [
+          44,
+          22277
+        ],
+        [
+          75,
+          28930
+        ],
+        [
+          119,
+          35055
+        ],
+        [
+          38,
+          5024
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0225 driver/bk4819.c#L144-L153",
+        "S0225 driver/bk4819.c#L211-L228",
+        "S0268 driver/bk4819.c#L207"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "init_stock_rt470x",
+      "op": "init",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          125,
+          59730
+        ],
+        [
+          72,
+          46079
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          31,
+          42582
+        ],
+        [
+          62,
+          41015
+        ],
+        [
+          63,
+          2046
+        ],
+        [
+          42,
+          32767
+        ],
+        [
+          40,
+          27392
+        ],
+        [
+          83,
+          59000
+        ],
+        [
+          44,
+          22277
+        ],
+        [
+          75,
+          28930
+        ],
+        [
+          64,
+          13522
+        ],
+        [
+          119,
+          35055
+        ],
+        [
+          38,
+          5024
+        ],
+        [
+          78,
+          28437
+        ],
+        [
+          79,
+          16190
+        ],
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ],
+        [
+          116,
+          64002
+        ],
+        [
+          68,
+          36744
+        ],
+        [
+          69,
+          12801
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          40,
+          27448
+        ],
+        [
+          41,
+          46283
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13520
+        ],
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0070 docs/bk4819.md#L53-L93",
+        "S0070 docs/bk4819-regwrites.md",
+        "S0195 docs/stock-firmware.md#L66-L69"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "init_talkpod_a36_stock_style",
+      "op": "init",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ],
+        [
+          125,
+          59730
+        ],
+        [
+          72,
+          46079
+        ],
+        [
+          30,
+          19544
+        ],
+        [
+          31,
+          42582
+        ],
+        [
+          62,
+          41015
+        ],
+        [
+          63,
+          2046
+        ],
+        [
+          42,
+          32767
+        ],
+        [
+          40,
+          27392
+        ],
+        [
+          83,
+          59000
+        ],
+        [
+          44,
+          22277
+        ],
+        [
+          75,
+          28930
+        ],
+        [
+          64,
+          13522
+        ],
+        [
+          119,
+          35055
+        ],
+        [
+          38,
+          5024
+        ],
+        [
+          78,
+          28437
+        ],
+        [
+          79,
+          16190
+        ],
+        [
+          9,
+          111
+        ],
+        [
+          9,
+          4203
+        ],
+        [
+          9,
+          8295
+        ],
+        [
+          9,
+          12386
+        ],
+        [
+          9,
+          16464
+        ],
+        [
+          9,
+          20551
+        ],
+        [
+          9,
+          24634
+        ],
+        [
+          9,
+          28716
+        ],
+        [
+          9,
+          32833
+        ],
+        [
+          9,
+          36919
+        ],
+        [
+          9,
+          40997
+        ],
+        [
+          9,
+          45079
+        ],
+        [
+          9,
+          49380
+        ],
+        [
+          9,
+          53451
+        ],
+        [
+          9,
+          57525
+        ],
+        [
+          9,
+          61599
+        ],
+        [
+          116,
+          64002
+        ],
+        [
+          68,
+          36744
+        ],
+        [
+          69,
+          12801
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13520
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0195 drivers/bk4819.c#L72-L106",
+        "S0195 docs/stock-firmware.md#L66-L69"
+      ],
+      "delays_ms": [
+        [
+          1,
+          2
+        ]
+      ],
+      "notes": "",
+      "file": "docs/bk4819/sequences/init.md",
+      "line": 167
+    },
+    {
+      "name": "mdc1200_rx_setup_s0128",
+      "op": "mdc1200_rx_setup",
+      "args": {},
+      "writes": [
+        [
+          112,
+          224
+        ],
+        [
+          114,
+          12389
+        ],
+        [
+          88,
+          16131
+        ],
+        [
+          90,
+          29248
+        ],
+        [
+          91,
+          39335
+        ],
+        [
+          92,
+          22053
+        ],
+        [
+          94,
+          513
+        ],
+        [
+          93,
+          13824
+        ],
+        [
+          89,
+          49160
+        ],
+        [
+          89,
+          4104
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0128 driver/bk4819.c#L2276-L2287",
+        "S0002 driver/bk4819.c#L2014-L2221"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/fsk.md",
+      "line": 188
+    },
+    {
+      "name": "probe_id",
+      "op": "probe_id",
+      "args": {},
+      "writes": [],
+      "reads": [
+        [
+          0,
+          18457
+        ]
+      ],
+      "result": true,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0466 p.25",
+        "S0079 src/main.c#L1783-L1790"
+      ],
+      "delays_ms": [],
+      "notes": "REG_00 default 0x4819 in the register table; one firmware uses it as a presence check",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "reset",
+      "op": "reset",
+      "args": {},
+      "writes": [
+        [
+          0,
+          32768
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0466 p.4",
+        "S0001 driver/bk4819.c#L39-L40",
+        "S0086 src/bk_driver.c#L29-L30",
+        "S0040 bk4819/src/lib.rs#L247-L248",
+        "S0225 driver/bk4819.c#L213-L214",
+        "S0070 docs/bk4819-regwrites.md#L12-L14"
+      ],
+      "delays_ms": [],
+      "notes": "soft reset then release; nicFW890 waits 50 ms after this pair (S0235 nicfw/bk4819/bk4819.h#L12-L15)",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "retune_vco_toggle_145_5MHz",
+      "op": "retune_vco_toggle",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [
+        [
+          48,
+          49137
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0116 cross/rquansheng/src/spectrum.rs#L100-L118",
+        "S0003 app/spectrum.c#L257-L265"
+      ],
+      "delays_ms": [],
+      "notes": "fast retune while receiving: read REG_30, set the pair, write 0, write the saved value back; Kezii waits 200 us afterwards, egzumer polls REG_63 (S0003 app/spectrum.c#L315-L322)",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "rfa_agc_default_tables_am_egzumer",
+      "op": "init_agc_am",
+      "args": {},
+      "writes": [
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          73,
+          6432
+        ],
+        [
+          123,
+          33824
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 driver/bk4819.c#L270-L325"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_default_tables_k5",
+      "op": "init_agc_default",
+      "args": {},
+      "writes": [
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          891
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L171-L179",
+        "S0225 driver/bk4819.c#L144-L152",
+        "S0546 platform/drivers/baseband/BK4819.c#L59-L66"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_fixed_index_0",
+      "op": "set_agc_fixed_index",
+      "args": {
+        "index": 0
+      },
+      "writes": [
+        [
+          126,
+          32814
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0545 driver/bk4819.c#L270-L289"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_fixed_index_minus1",
+      "op": "set_agc_fixed_index",
+      "args": {
+        "index": -1
+      },
+      "writes": [
+        [
+          126,
+          61486
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0545 driver/bk4819.c#L270-L289"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_fixed_index_minus4",
+      "op": "set_agc_fixed_index",
+      "args": {
+        "index": -4
+      },
+      "writes": [
+        [
+          126,
+          49198
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0545 driver/bk4819.c#L270-L289"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_fixed_index_plus3",
+      "op": "set_agc_fixed_index",
+      "args": {
+        "index": 3
+      },
+      "writes": [
+        [
+          126,
+          45102
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0545 driver/bk4819.c#L270-L289"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_manual_gain_hawk5_auto",
+      "op": "set_agc_manual_gain",
+      "args": {
+        "gain_index": 0
+      },
+      "writes": [
+        [
+          126,
+          12334
+        ],
+        [
+          19,
+          958
+        ],
+        [
+          18,
+          892
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L276-L345"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_manual_gain_hawk5_index5",
+      "op": "set_agc_manual_gain",
+      "args": {
+        "gain_index": 5
+      },
+      "writes": [
+        [
+          126,
+          45102
+        ],
+        [
+          19,
+          998
+        ],
+        [
+          18,
+          892
+        ],
+        [
+          17,
+          635
+        ],
+        [
+          16,
+          122
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          73,
+          10808
+        ],
+        [
+          123,
+          33824
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L37-L72",
+        "S0075 src/driver/bk4819.c#L276-L345"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_set_auto_egzumer",
+      "op": "set_agc",
+      "args": {
+        "enable": true
+      },
+      "writes": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          45102
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 driver/bk4819.c#L243-L255"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_agc_set_fixed_egzumer",
+      "op": "set_agc",
+      "args": {
+        "enable": false
+      },
+      "writes": [
+        [
+          126,
+          45102
+        ]
+      ],
+      "reads": [
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 driver/bk4819.c#L243-L255"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_am_fix_tick_strong_from_index20",
+      "op": "am_fix_tick",
+      "args": {
+        "table_index": 20,
+        "prev_rssi": 0,
+        "rssi_raw": 170,
+        "hold_counter": 0
+      },
+      "writes": [
+        [
+          19,
+          29
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 am_fix.c#L100-L146",
+        "S0003 am_fix.c#L261-L376"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_am_fix_tick_strong_from_stock",
+      "op": "am_fix_tick",
+      "args": {
+        "table_index": 0,
+        "prev_rssi": 0,
+        "rssi_raw": 200,
+        "hold_counter": 0
+      },
+      "writes": [
+        [
+          19,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 am_fix.c#L261-L376"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/agc.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_bandwidth_egzumer_narrow_weak_differs",
+      "op": "set_filter_bandwidth_egz",
+      "args": {
+        "bandwidth": "narrow",
+        "weak_no_different": false
+      },
+      "writes": [
+        [
+          67,
+          17416
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 driver/bk4819.c#L561-L663"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_egzumer_wide_weak_same",
+      "op": "set_filter_bandwidth_egz",
+      "args": {
+        "bandwidth": "wide",
+        "weak_no_different": true
+      },
+      "writes": [
+        [
+          67,
+          18856
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 driver/bk4819.c#L561-L663"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_k5_narrow",
+      "op": "set_filter_bandwidth",
+      "args": {
+        "bandwidth": "narrow"
+      },
+      "writes": [
+        [
+          67,
+          16456
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L296-L298",
+        "S0225 driver/bk4819.c#L343-L350",
+        "S0235 nicfw/bk4819/bk4819.c#L173-L176",
+        "S0005 App/driver/bk4829.c#L687-L726"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_k5_wide",
+      "op": "set_filter_bandwidth",
+      "args": {
+        "bandwidth": "wide"
+      },
+      "writes": [
+        [
+          67,
+          12328
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L294-L296",
+        "S0225 driver/bk4819.c#L343-L350",
+        "S0235 nicfw/bk4819/bk4819.c#L173-L176",
+        "S0005 App/driver/bk4829.c#L687-L726"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_ladder_hawk5_12k",
+      "op": "set_filter_bandwidth_ladder",
+      "args": {
+        "chip": "hawk5",
+        "step_khz": 12
+      },
+      "writes": [
+        [
+          67,
+          4648
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L378-L400"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_ladder_hawk5_26k",
+      "op": "set_filter_bandwidth_ladder",
+      "args": {
+        "chip": "hawk5",
+        "step_khz": 26
+      },
+      "writes": [
+        [
+          67,
+          32552
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L378-L400"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_ladder_hawk5_6k",
+      "op": "set_filter_bandwidth_ladder",
+      "args": {
+        "chip": "hawk5",
+        "step_khz": 6
+      },
+      "writes": [
+        [
+          67,
+          88
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L378-L400"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_ladder_s0v4_7k",
+      "op": "set_filter_bandwidth_ladder",
+      "args": {
+        "chip": "s0v4",
+        "step_khz": 7
+      },
+      "writes": [
+        [
+          67,
+          4248
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0248 src/driver/bk4819.c#L312-L384"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_nicfw_am",
+      "op": "set_filter_bandwidth_nicfw",
+      "args": {
+        "modulation": "am",
+        "narrow": false
+      },
+      "writes": [
+        [
+          67,
+          40
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0235 nicfw/bk4819/bk4819.c#L173-L176"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_oneofeleven_narrow",
+      "op": "set_filter_bandwidth_1o11",
+      "args": {
+        "bandwidth": "narrow"
+      },
+      "writes": [
+        [
+          67,
+          17800
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0002 driver/bk4819.c#L457-L553"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_oneofeleven_narrower",
+      "op": "set_filter_bandwidth_1o11",
+      "args": {
+        "bandwidth": "narrower"
+      },
+      "writes": [
+        [
+          67,
+          13400
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0002 driver/bk4819.c#L457-L553"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_oneofeleven_wide",
+      "op": "set_filter_bandwidth_1o11",
+      "args": {
+        "bandwidth": "wide"
+      },
+      "writes": [
+        [
+          67,
+          17704
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0002 driver/bk4819.c#L457-L553"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_bandwidth_spectrum_step_12k5",
+      "op": "set_filter_bandwidth_spectrum",
+      "args": {
+        "step_10hz": 1250
+      },
+      "writes": [
+        [
+          67,
+          32520
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 app/spectrum.h#L52-L85"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_enter_bypass_trm",
+      "op": "enter_bypass",
+      "args": {
+        "reg47_shadow": 24896,
+        "reg7e_shadow": 12334
+      },
+      "writes": [
+        [
+          71,
+          26947
+        ],
+        [
+          126,
+          12294
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0463 p.41"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_exit_bypass_k5",
+      "op": "exit_bypass",
+      "args": {},
+      "writes": [
+        [
+          71,
+          24640
+        ],
+        [
+          126,
+          12334
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L519-L523",
+        "S0075 src/driver/bk4819.c#L897-L900",
+        "S0463 p.41"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_flat_audio_profile_c62",
+      "op": "set_flat_audio",
+      "args": {
+        "enable": true
+      },
+      "writes": [
+        [
+          43,
+          50951
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          71,
+          24897
+        ],
+        [
+          75,
+          28960
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          126,
+          12288
+        ]
+      ],
+      "reads": [
+        [
+          43,
+          49152
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          71,
+          24896
+        ],
+        [
+          75,
+          28928
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          126,
+          12334
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0546 platform/drivers/baseband/BK4819.c#L334-L352"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/filters.md",
+      "line": 36
+    },
+    {
+      "name": "rfa_idle",
+      "op": "idle",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L514-L517",
+        "S0086 src/bk4819_ll.c#L162-L168"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_prepare_transmit_k5",
+      "op": "prepare_transmit",
+      "args": {},
+      "writes": [
+        [
+          71,
+          24640
+        ],
+        [
+          126,
+          12334
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          55,
+          7439
+        ],
+        [
+          82,
+          655
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L519-L538",
+        "S0075 src/driver/bk4819.c#L858-L869",
+        "S0086 src/bk4819_ll.c#L983-L992",
+        "S0086 src/bk4819_ll.c#L1132-L1141"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_resume_rx_after_tx_or_tone",
+      "op": "turn_off_tones_turn_on_rx",
+      "args": {},
+      "writes": [
+        [
+          112,
+          0
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L478-L493",
+        "S0003 driver/bk4819.c#L1043-L1059"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_retune_with_vco_retrigger_145_5MHz",
+      "op": "set_frequency_retrigger",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ],
+        [
+          48,
+          16369
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [
+        [
+          48,
+          49137
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0002 driver/bk4819.c#L580-L592",
+        "S0003 app/spectrum.c#L257-L265"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_rx_turn_on_af_dac_first",
+      "op": "rx_turn_on_af_dac_first",
+      "args": {},
+      "writes": [
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          512
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0225 driver/bk4819.c#L281-L285",
+        "S0546 platform/drivers/baseband/BK4819.c#L158-L164",
+        "S0083 manual/21-scope.md#L41"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_rx_turn_on_k5",
+      "op": "rx_turn_on",
+      "args": {},
+      "writes": [
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L346-L376",
+        "S0003 driver/bk4819.c#L792-L811"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_set_af_gain_k5_stock_defaults",
+      "op": "set_af_gain",
+      "args": {
+        "gain1": 0,
+        "gain2": 58,
+        "dac": 8
+      },
+      "writes": [
+        [
+          72,
+          45992
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 app/app.c#L351-L358",
+        "S0001 board.c#L749-L750",
+        "S0002 driver/bk4819.c#L93-L96",
+        "S0075 src/driver/bk4819.c#L1228-L1235"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_set_af_route_am",
+      "op": "set_af",
+      "args": {
+        "route": 7
+      },
+      "writes": [
+        [
+          71,
+          26432
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0003 driver/bk4819.h#L34",
+        "S0225 driver/bk4819.h#L29",
+        "S0235 nicfw/bk4819/bk4819.c#L245",
+        "S0546 platform/drivers/baseband/BK4819.h#L160"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_af_route_bypass",
+      "op": "set_af",
+      "args": {
+        "route": 9
+      },
+      "writes": [
+        [
+          71,
+          26944
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.41",
+        "S0081 driver/bk4819.c#L350",
+        "S0546 platform/drivers/baseband/BK4819.h#L161"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_af_route_fm",
+      "op": "set_af",
+      "args": {
+        "route": 1
+      },
+      "writes": [
+        [
+          71,
+          24896
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L339-L344",
+        "S0225 driver/bk4819.c#L289-L292",
+        "S0235 nicfw/bk4819/bk4819.c#L235-L250"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_af_route_mute",
+      "op": "set_af",
+      "args": {
+        "route": 0
+      },
+      "writes": [
+        [
+          71,
+          24640
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L339-L344",
+        "S0225 driver/bk4819.c#L289-L292",
+        "S0235 nicfw/bk4819/bk4819.c#L235-L250"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_af_route_raw",
+      "op": "set_af",
+      "args": {
+        "route": 4
+      },
+      "writes": [
+        [
+          71,
+          25664
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0003 driver/bk4819.h#L31",
+        "S0081 driver/bk4819.c#L350"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_af_route_usb",
+      "op": "set_af",
+      "args": {
+        "route": 5
+      },
+      "writes": [
+        [
+          71,
+          25920
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0003 driver/bk4819.h#L32",
+        "S0081 driver/bk4819.c#L350",
+        "S0235 nicfw/bk4819/bk4819.c#L235-L250"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_mic_gain_31",
+      "op": "set_mic_gain",
+      "args": {
+        "level": 31
+      },
+      "writes": [
+        [
+          125,
+          59743
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0002 driver/bk4819.c#L1109-L1116",
+        "S0001 radio.c#L509"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_modulation_am_fagci",
+      "op": "set_modulation",
+      "args": {
+        "mode": "AM"
+      },
+      "writes": [
+        [
+          71,
+          26432
+        ],
+        [
+          72,
+          45999
+        ],
+        [
+          61,
+          10923
+        ],
+        [
+          115,
+          18066
+        ]
+      ],
+      "reads": [
+        [
+          72,
+          45992
+        ],
+        [
+          115,
+          18050
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0081 driver/bk4819.c#L349-L355",
+        "S0235 nicfw/bk4819/bk4819.c#L339-L347"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_modulation_fm_fagci",
+      "op": "set_modulation",
+      "args": {
+        "mode": "FM"
+      },
+      "writes": [
+        [
+          71,
+          24896
+        ],
+        [
+          72,
+          45999
+        ],
+        [
+          61,
+          10923
+        ],
+        [
+          115,
+          18050
+        ]
+      ],
+      "reads": [
+        [
+          72,
+          45992
+        ],
+        [
+          115,
+          18050
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0081 driver/bk4819.c#L349-L355",
+        "S0003 radio.c#L819-L851"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_modulation_usb_fagci",
+      "op": "set_modulation",
+      "args": {
+        "mode": "USB"
+      },
+      "writes": [
+        [
+          71,
+          25920
+        ],
+        [
+          72,
+          45999
+        ],
+        [
+          61,
+          0
+        ],
+        [
+          115,
+          18066
+        ]
+      ],
+      "reads": [
+        [
+          72,
+          45992
+        ],
+        [
+          115,
+          18050
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0081 driver/bk4819.c#L349-L355",
+        "S0235 nicfw/bk4819/bk4819.c#L344"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/modulation.md",
+      "line": 33
+    },
+    {
+      "name": "rfa_set_pa_k5_rx_idle",
+      "op": "set_power_amplifier",
+      "args": {
+        "bias": 0,
+        "freq_10hz": 0
+      },
+      "writes": [
+        [
+          54,
+          136
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L301-L319",
+        "S0001 radio.c#L497",
+        "S0132 crates/radio-bk4819/src/transmit.rs#L347"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_pa_k5_uhf_bias_0x80",
+      "op": "set_power_amplifier",
+      "args": {
+        "bias": 128,
+        "freq_10hz": 43300000
+      },
+      "writes": [
+        [
+          54,
+          32930
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L301-L319",
+        "S0003 driver/bk4819.c#L666-L688",
+        "S0075 src/driver/bk4819.c#L883-L886"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_pa_k5_vhf_bias_0x80",
+      "op": "set_power_amplifier",
+      "args": {
+        "bias": 128,
+        "freq_10hz": 14550000
+      },
+      "writes": [
+        [
+          54,
+          32904
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L301-L319",
+        "S0003 driver/bk4819.c#L666-L688",
+        "S0075 src/driver/bk4819.c#L883-L886"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_tx_deviation_hawk5",
+      "op": "set_tx_deviation_rmw",
+      "args": {
+        "deviation": 50
+      },
+      "writes": [
+        [
+          64,
+          12788
+        ]
+      ],
+      "reads": [
+        [
+          64,
+          13520
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L1274-L1276"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_tx_deviation_nicfw_narrow",
+      "op": "set_tx_deviation_nicfw",
+      "args": {
+        "deviation": 40,
+        "narrow": true
+      },
+      "writes": [
+        [
+          64,
+          13047
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0235 nicfw/bk4819/bk4819.c#L178-L184"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_tx_deviation_nicfw_wide",
+      "op": "set_tx_deviation_nicfw",
+      "args": {
+        "deviation": 40,
+        "narrow": false
+      },
+      "writes": [
+        [
+          64,
+          13048
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0235 nicfw/bk4819/bk4819.c#L178-L184"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_set_tx_deviation_scaled_x91",
+      "op": "set_tx_deviation_scaled",
+      "args": {
+        "deviation": 8
+      },
+      "writes": [
+        [
+          64,
+          4824
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0544 driver/bk4819.c#L698-L702",
+        "S0544 radio.c#L894-L900"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_sleep",
+      "op": "sleep",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ],
+        [
+          55,
+          7424
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L472-L476",
+        "S0086 src/bk4819_ll.c#L437-L444"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/rx.md",
+      "line": 83
+    },
+    {
+      "name": "rfa_squelch_mode_rssi_glitch",
+      "op": "set_squelch_mode",
+      "args": {
+        "mode": "rssi_glitch"
+      },
+      "writes": [
+        [
+          119,
+          43775
+        ]
+      ],
+      "reads": [
+        [
+          119,
+          43263
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L537-L539",
+        "S0075 src/driver/bk4819.c#L32",
+        "S0466 p.23"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/squelch.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_squelch_setup_hawk5_level5",
+      "op": "setup_squelch_hawk5",
+      "args": {
+        "level": 5,
+        "delay_open": 1,
+        "delay_close": 1
+      },
+      "writes": [
+        [
+          77,
+          41015
+        ],
+        [
+          78,
+          18995
+        ],
+        [
+          79,
+          11047
+        ],
+        [
+          120,
+          30836
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0075 src/driver/bk4819.c#L522-L531",
+        "S0075 src/helper/measurements.c#L8-L13",
+        "S0075 src/helper/measurements.c#L119-L134"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/squelch.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_squelch_setup_off",
+      "op": "setup_squelch",
+      "args": {
+        "open_rssi": 0,
+        "close_rssi": 0,
+        "open_noise": 127,
+        "close_noise": 127,
+        "close_glitch": 255,
+        "open_glitch": 255
+      },
+      "writes": [
+        [
+          112,
+          0
+        ],
+        [
+          77,
+          41215
+        ],
+        [
+          78,
+          28671
+        ],
+        [
+          79,
+          32639
+        ],
+        [
+          120,
+          0
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 radio.c#L381-L387",
+        "S0001 driver/bk4819.c#L327-L337",
+        "S0075 src/helper/measurements.c#L119-L123"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/squelch.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_squelch_setup_vendor_defaults",
+      "op": "setup_squelch",
+      "args": {
+        "open_rssi": 72,
+        "close_rssi": 70,
+        "open_noise": 46,
+        "close_noise": 47,
+        "close_glitch": 32,
+        "open_glitch": 8
+      },
+      "writes": [
+        [
+          112,
+          0
+        ],
+        [
+          77,
+          40992
+        ],
+        [
+          78,
+          28424
+        ],
+        [
+          79,
+          12078
+        ],
+        [
+          120,
+          18502
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L327-L337",
+        "S0081 driver/bk4819.c#L316-L331",
+        "S0086 src/bk4819_ll.c#L369-L381",
+        "S0466 p.25"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/squelch.md",
+      "line": 38
+    },
+    {
+      "name": "rfa_tx_enable_rt890_mic",
+      "op": "tx_enable_mic",
+      "args": {},
+      "writes": [
+        [
+          55,
+          7439
+        ],
+        [
+          82,
+          655
+        ],
+        [
+          48,
+          512
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0225 driver/bk4819.c#L590-L601"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_tx_link_tone_k5",
+      "op": "enable_tx_link",
+      "args": {},
+      "writes": [
+        [
+          48,
+          50170
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L584-L598",
+        "S0225 driver/bk4819.c#L507-L535",
+        "S0235 nicfw/bk4819/bk4819.c#L276"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_tx_mute_off",
+      "op": "exit_tx_mute",
+      "args": {},
+      "writes": [
+        [
+          80,
+          15136
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L467-L470",
+        "S0003 driver/bk4819.c#L1032-L1035",
+        "S0546 platform/drivers/baseband/BK4819.c#L363"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "rfa_tx_mute_on",
+      "op": "enter_tx_mute",
+      "args": {},
+      "writes": [
+        [
+          80,
+          47904
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L462-L465",
+        "S0003 driver/bk4819.c#L1027-L1030",
+        "S0546 platform/drivers/baseband/BK4819.c#L379"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tx.md",
+      "line": 74
+    },
+    {
+      "name": "roger_beep_k5",
+      "op": "roger_beep",
+      "args": {
+        "tone1_hz": 500,
+        "tone2_hz": 700,
+        "ms_each": 80
+      },
+      "writes": [
+        [
+          80,
+          47904
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          112,
+          57344
+        ],
+        [
+          48,
+          50170
+        ],
+        [
+          113,
+          5162
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          80,
+          47904
+        ],
+        [
+          113,
+          7227
+        ],
+        [
+          80,
+          15136
+        ],
+        [
+          80,
+          47904
+        ],
+        [
+          112,
+          0
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L890-L907"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 105
+    },
+    {
+      "name": "rx_on",
+      "op": "rx_on",
+      "args": {},
+      "writes": [
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L346-L375",
+        "S0086 src/bk_driver.c#L392-L406",
+        "S0070 docs/bk4819.md#L120"
+      ],
+      "delays_ms": [],
+      "notes": "REG_37 0x1F0F = supplies on, RF LDO 2.7 V; REG_30 0 then 0xBFF1 retriggers VCO calibration. RT-470X stock inserts REG_30 = 0x0200 before 0xBFF1 on wide channels",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "scrambler_disable",
+      "op": "scrambler_disable",
+      "args": {},
+      "writes": [
+        [
+          49,
+          8
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          10
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L391-L397",
+        "S0086 src/bk_driver.c#L198-L203"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/scrambler.md",
+      "line": 38
+    },
+    {
+      "name": "scrambler_enable_3300Hz_vendor",
+      "op": "scrambler_enable_hz",
+      "args": {
+        "hz": 3300
+      },
+      "writes": [
+        [
+          49,
+          10
+        ],
+        [
+          113,
+          34071
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          8
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "DS",
+      "sources": [
+        "S0086 src/bk_driver.c#L188-L196",
+        "S0463 p.8"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/scrambler.md",
+      "line": 38
+    },
+    {
+      "name": "scrambler_enable_step0_2600Hz",
+      "op": "scrambler_enable",
+      "args": {
+        "step": 0
+      },
+      "writes": [
+        [
+          49,
+          2
+        ],
+        [
+          113,
+          26844
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L399-L406",
+        "S0005 App/driver/bk4829.c#L917-L923",
+        "S0246 README.md#L15-L16"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/scrambler.md",
+      "line": 7
+    },
+    {
+      "name": "scrambler_enable_step9_3500Hz",
+      "op": "scrambler_enable",
+      "args": {
+        "step": 9
+      },
+      "writes": [
+        [
+          49,
+          2
+        ],
+        [
+          113,
+          36132
+        ]
+      ],
+      "reads": [
+        [
+          49,
+          0
+        ]
+      ],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L399-L406",
+        "S0246 README.md#L15-L16"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/scrambler.md",
+      "line": 7
+    },
+    {
+      "name": "scrambler_word_3300Hz",
+      "op": "scrambler_word",
+      "args": {
+        "hz": 3300
+      },
+      "writes": [],
+      "reads": [],
+      "result": 34071,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0463 p.8",
+        "S0466 p.25-26"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/scrambler.md",
+      "line": 38
+    },
+    {
+      "name": "set_crystal_trim_minus10",
+      "op": "set_crystal_trim",
+      "args": {
+        "trim_steps": -10
+      },
+      "writes": [
+        [
+          59,
+          22646
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 board.c#L752",
+        "S0003 settings.c#L332"
+      ],
+      "delays_ms": [],
+      "notes": "22656 - 10 = 22646 = 0x5876",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 160
+    },
+    {
+      "name": "set_crystal_trim_minus1000_limit",
+      "op": "set_crystal_trim",
+      "args": {
+        "trim_steps": -1000
+      },
+      "writes": [
+        [
+          59,
+          21656
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 board.c#L744-L752",
+        "S0003 settings.c#L326-L332"
+      ],
+      "delays_ms": [],
+      "notes": "22656 - 1000 = 21656 = 0x5498",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 160
+    },
+    {
+      "name": "set_crystal_trim_plus10",
+      "op": "set_crystal_trim",
+      "args": {
+        "trim_steps": 10
+      },
+      "writes": [
+        [
+          59,
+          22666
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 board.c#L752",
+        "S0003 settings.c#L332"
+      ],
+      "delays_ms": [],
+      "notes": "22656 + 10 = 22666 = 0x588A",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 160
+    },
+    {
+      "name": "set_crystal_trim_plus1000_limit",
+      "op": "set_crystal_trim",
+      "args": {
+        "trim_steps": 1000
+      },
+      "writes": [
+        [
+          59,
+          23656
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 board.c#L744-L752",
+        "S0003 settings.c#L326-L332"
+      ],
+      "delays_ms": [],
+      "notes": "22656 + 1000 = 23656 = 0x5C68; firmware accepts at most +1000 (about +5 kHz at 26 MHz)",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 160
+    },
+    {
+      "name": "set_crystal_trim_zero",
+      "op": "set_crystal_trim",
+      "args": {
+        "trim_steps": 0
+      },
+      "writes": [
+        [
+          59,
+          22656
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0466 p.14",
+        "S0001 board.c#L752"
+      ],
+      "delays_ms": [],
+      "notes": "reset value of REG_3B; 5 Hz per LSB; REG_3C not written",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 160
+    },
+    {
+      "name": "set_frequency_1000MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 1000000000
+      },
+      "writes": [
+        [
+          56,
+          57600
+        ],
+        [
+          57,
+          1525
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0070 docs/bk4819.md#L159"
+      ],
+      "delays_ms": [],
+      "notes": "word 100000000 = 0x05F5E100",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_1300MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 1300000000
+      },
+      "writes": [
+        [
+          56,
+          42112
+        ],
+        [
+          57,
+          1983
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0463 p.28",
+        "S0455 p.1"
+      ],
+      "delays_ms": [],
+      "notes": "word 130000000 = 0x07BFA480; upper edge of the high band in the 2018 datasheet; largest word any document needs",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_136MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 136000000
+      },
+      "writes": [
+        [
+          56,
+          34048
+        ],
+        [
+          57,
+          207
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325",
+        "S0086 src/bk_driver.c#L130-L135"
+      ],
+      "delays_ms": [],
+      "notes": "word 13600000 = 0x00CF8500",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_145_5MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325",
+        "S0084 drivers/bk4829/tests/driver.rs#L56-L68"
+      ],
+      "delays_ms": [],
+      "notes": "word 14550000 = 0x00DE03F0; the S0084 test asserts the same pair on a BK4829 mock",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_18MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 18000000
+      },
+      "writes": [
+        [
+          56,
+          30528
+        ],
+        [
+          57,
+          27
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325",
+        "S0086 src/bk_driver.c#L130-L135"
+      ],
+      "delays_ms": [],
+      "notes": "word 1800000 = 0x001B7740; lower coverage edge in all documents",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_409_75MHz_datasheet_example",
+      "op": "set_frequency",
+      "args": {
+        "hz": 409750000
+      },
+      "writes": [
+        [
+          56,
+          15000
+        ],
+        [
+          57,
+          625
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0463 p.28",
+        "S0027 p.22",
+        "S0466 p.14"
+      ],
+      "delays_ms": [],
+      "notes": "word 40975000 = 0x02713A98; equals the register reset value; datasheet example",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_433_5MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 433500000
+      },
+      "writes": [
+        [
+          56,
+          30704
+        ],
+        [
+          57,
+          661
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325",
+        "S0070 docs/bk4819.md#L145-L152"
+      ],
+      "delays_ms": [],
+      "notes": "word 43350000 = 0x029577F0",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_446_00625MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 446006250
+      },
+      "writes": [
+        [
+          56,
+          36145
+        ],
+        [
+          57,
+          680
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325",
+        "S0084 drivers/bk4829/tests/driver.rs#L235"
+      ],
+      "delays_ms": [],
+      "notes": "word 44600625 = 0x02A88D31; PMR446 channel 1; multiple of 10 Hz (6.25 kHz grid)",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_630MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 630000000
+      },
+      "writes": [
+        [
+          56,
+          19904
+        ],
+        [
+          57,
+          961
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325"
+      ],
+      "delays_ms": [],
+      "notes": "word 63000000 = 0x03C14DC0; K5 firmware upper edge of the low band (S0003 frequencies.c#L27)",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "set_frequency_840MHz",
+      "op": "set_frequency",
+      "args": {
+        "hz": 840000000
+      },
+      "writes": [
+        [
+          56,
+          48384
+        ],
+        [
+          57,
+          1281
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0463 p.28",
+        "S0001 driver/bk4819.c#L321-L325"
+      ],
+      "delays_ms": [],
+      "notes": "word 84000000 = 0x0501BD00; lower edge of the high band in all BK4819 documents",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 21
+    },
+    {
+      "name": "sleep",
+      "op": "sleep",
+      "args": {},
+      "writes": [
+        [
+          48,
+          0
+        ],
+        [
+          55,
+          7424
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L472-L476",
+        "S0086 src/bk_driver.c#L425-L429",
+        "S0070 docs/bk4819.md#L142",
+        "S0463 p.23"
+      ],
+      "delays_ms": [],
+      "notes": "about 200-300 uA; registers keep their values (K5 wakes without re-init)",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "subtone_disable",
+      "op": "subtone_disable",
+      "args": {},
+      "writes": [
+        [
+          81,
+          0
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L540-L543",
+        "S0086 src/bk_driver.c#L159-L162"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 153
+    },
+    {
+      "name": "subtone_scan_arm",
+      "op": "subtone_scan_arm",
+      "args": {},
+      "writes": [
+        [
+          81,
+          768
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L791-L805",
+        "S0225 driver/bk4819.c#L614-L618",
+        "S0070 docs/bk4819-regwrites.md#L203"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 181
+    },
+    {
+      "name": "tail_state_clear_at_tx_start",
+      "op": "tail_clear",
+      "args": {},
+      "writes": [
+        [
+          82,
+          655
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L532-L538",
+        "S0086 src/bk_driver.c#L384-L390",
+        "S0225 driver/bk4819.c#L590-L599"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/ctcss.md",
+      "line": 153
+    },
+    {
+      "name": "tone_word_1000Hz",
+      "op": "tone_word",
+      "args": {
+        "hz": 1000
+      },
+      "writes": [],
+      "reads": [],
+      "result": 10324,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0463 p.16",
+        "S0466 p.25-26"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 10
+    },
+    {
+      "name": "tone_word_1200Hz",
+      "op": "tone_word",
+      "args": {
+        "hz": 1200
+      },
+      "writes": [],
+      "reads": [],
+      "result": 12389,
+      "order_matters": false,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L495-L503",
+        "S0086 inc/bk_include.h#L96",
+        "S0539 app/messenger.c#L595-L598"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 10
+    },
+    {
+      "name": "tone_word_2400Hz",
+      "op": "tone_word",
+      "args": {
+        "hz": 2400
+      },
+      "writes": [],
+      "reads": [],
+      "result": 24779,
+      "order_matters": false,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0438"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 10
+    },
+    {
+      "name": "tone_word_3300Hz",
+      "op": "tone_word",
+      "args": {
+        "hz": 3300
+      },
+      "writes": [],
+      "reads": [],
+      "result": 34071,
+      "order_matters": false,
+      "confidence": "DS",
+      "sources": [
+        "S0463 p.8",
+        "S0466 p.25-26"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 10
+    },
+    {
+      "name": "tune_rx_145_5MHz",
+      "op": "tune_rx",
+      "args": {
+        "hz": 145500000
+      },
+      "writes": [
+        [
+          56,
+          1008
+        ],
+        [
+          57,
+          222
+        ],
+        [
+          55,
+          7951
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49137
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0086 src/bk_driver.c#L130-L135",
+        "S0086 src/bk_driver.c#L392-L406",
+        "S0001 driver/bk4819.c#L321-L325",
+        "S0001 driver/bk4819.c#L346-L375"
+      ],
+      "delays_ms": [],
+      "notes": "frequency pair followed by the RX-on sequence; stock K5 interleaves squelch setup writes between the pair and REG_37",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "tx_audio_mute",
+      "op": "tx_audio_mute",
+      "args": {
+        "mute": true
+      },
+      "writes": [
+        [
+          80,
+          47904
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L462-L470",
+        "S0086 inc/bk_include.h#L89",
+        "S0086 src/bk_driver.c#L177-L185"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 54
+    },
+    {
+      "name": "tx_audio_unmute",
+      "op": "tx_audio_mute",
+      "args": {
+        "mute": false
+      },
+      "writes": [
+        [
+          80,
+          15136
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0001 driver/bk4819.c#L462-L470",
+        "S0086 inc/bk_include.h#L89",
+        "S0086 src/bk_driver.c#L177-L185"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 54
+    },
+    {
+      "name": "tx_on",
+      "op": "tx_on",
+      "args": {},
+      "writes": [
+        [
+          55,
+          7439
+        ],
+        [
+          82,
+          655
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          48,
+          49662
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0086 src/bk_driver.c#L384-L390",
+        "S0001 driver/bk4819.c#L534-L538"
+      ],
+      "delays_ms": [],
+      "notes": "REG_37 0x1D0F = RF LDO 2.4 V for TX; REG_52 0x028F clears the CTCSS/CDCSS tail flag and holds the CTCSS thresholds; PA bias (REG_36) is set elsewhere. RT-470X stock writes REG_30 = 0x0200 before 0xC1FE",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    },
+    {
+      "name": "tx_single_tone_1000Hz_k5",
+      "op": "tx_single_tone",
+      "args": {
+        "hz": 1000,
+        "gain": 96,
+        "loopback": false
+      },
+      "writes": [
+        [
+          80,
+          47904
+        ],
+        [
+          112,
+          57344
+        ],
+        [
+          113,
+          10324
+        ],
+        [
+          71,
+          24640
+        ],
+        [
+          48,
+          50170
+        ],
+        [
+          80,
+          15136
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "SINGLE",
+      "sources": [
+        "S0001 driver/bk4819.c#L691-L706",
+        "S0001 driver/bk4819.c#L584-L598"
+      ],
+      "delays_ms": [],
+      "notes": "",
+      "file": "docs/bk4819/sequences/tones.md",
+      "line": 83
+    },
+    {
+      "name": "wake",
+      "op": "wake",
+      "args": {},
+      "writes": [
+        [
+          55,
+          7439
+        ]
+      ],
+      "reads": [],
+      "result": null,
+      "order_matters": true,
+      "confidence": "MULTI",
+      "sources": [
+        "S0086 src/bk_driver.c#L431-L434",
+        "S0070 docs/bk4819.md#L142"
+      ],
+      "delays_ms": [],
+      "notes": "followed by rx_on (REG_37 = 0x1F0F) or tx_on; no settle wait in stock",
+      "file": "docs/bk4819/sequences/set-frequency.md",
+      "line": 226
+    }
+  ]
+}
