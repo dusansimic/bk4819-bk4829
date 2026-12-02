@@ -10,31 +10,31 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 
 | id | title | chips | status | link |
 |---|---|---|---|---|
-| S0001 | DualTachyon uv-k5-firmware (original open-source UV-K5 firmware) | bk4819 | read | <https://github.com/DualTachyon/uv-k5-firmware/tree/6f8afac8864e0349ecf8b10f91ce8f69273013db> |
-| S0002 | OneOfEleven uv-k5-firmware-custom | bk4819 | read | <https://github.com/OneOfEleven/uv-k5-firmware-custom/tree/5bdbf3fd4b61647a66542c38fe57abd667627921> |
-| S0003 | egzumer uv-k5-firmware-custom | bk4819 | read | <https://github.com/egzumer/uv-k5-firmware-custom/tree/7607f0a4bd6203d1f06b70556fc1ce0d7399d6b3> |
-| S0004 | armel (F4HWN) uv-k5-firmware-custom | bk4819 | read | <https://github.com/armel/uv-k5-firmware-custom/tree/fbcf26d8e9811b135b7e2d97bdefebaa4b3ed9e0> |
-| S0005 | armel (F4HWN) uv-k1-k5v3-firmware-custom | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/tree/83bb4dc1c441c14070b93833dd036eac1937313e> |
-| S0009 | TinyRT BK4819 Arduino library (Gitee) | bk4819 | read | <https://gitee.com/TinyRT/BK4819> |
-| S0032 | Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9 (schematic/PCB repo) | bk4819 | read | <https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9/tree/9fc1953d8cbeb7915793207fcf0184e83acfccd0> |
-| S0038 | 4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main — repo | bk4819, bk4829 | dup of S0142 | <https://github.com/4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main> |
-| S0040 | agrif/uvk5-rust — Rust on the Quansheng UV-K5 Radio | bk4819 | read | <https://github.com/agrif/uvk5-rust/tree/cd030a3954d95ef584905328489aefd4ea74cd37> |
-| S0042 | Alexuresp/PUNKTRACKER_2.5 — PUNKTRACKER 2.5 firmware for Quansheng UV-K5 with AFC Doppler tracking | bk4819 | read | <https://github.com/Alexuresp/PUNKTRACKER_2.5/tree/27efba69ca50c1119214ba3846410155ac2796b7> |
-| S0044 | angelllive/uv-k5-v2-fagci-port — repo | bk4819 | read | <https://github.com/angelllive/uv-k5-v2-fagci-port/tree/1254d84c858a3ce5c2c12dcecef6ec6d49853995> |
-| S0046 | armel/k1-teardown — Quansheng K1 teardown and analysis | bk4829 | read | <https://github.com/armel/k1-teardown/tree/434f46d600c30569a70e7a787a518f35c024536c> |
-| S0048 | arodland/radtel950-sotto — repo | bk4829 | read | <https://github.com/arodland/radtel950-sotto/tree/84d5d34994e400a43a647fd98af8ccf8b3dd65a5> |
-| S0049 | atsunatsu/linear-k6-ft4 — FT4-first linear satellite control bridge and serial capture tooling f | bk4819 | read | <https://github.com/atsunatsu/linear-k6-ft4/tree/e49b8ea36b61ef538176fac162db9c0ba0fe21c4> |
-| S0050 | BB-KING777/uv-k5-ja — uv-k5 quansheng si4732 firmware japanese | bk4819, bk4829 | dup of S0005 | <https://github.com/BB-KING777/uv-k5-ja> |
-| S0051 | bcanata/uv-k5-firmware-ta1js — TA1JS APRS edition of the Quansheng UV-K5/K6/5R firmware — self-contai | bk4819 | read | <https://github.com/bcanata/uv-k5-firmware-ta1js/tree/845a910e1d0825de64b37b44c39c395721ee0c52> |
-| S0052 | bg7nzl/uv-k5-v1-firmware — repo | bk4819 | read | <https://github.com/bg7nzl/uv-k5-v1-firmware/tree/efe3b94d0a3560b6953e586dd08ee8d407ed21c5> |
-| S0054 | byt3n33dl3/BrutalHookExec — Playing with WPA frequency sessions framworks, check-lists of customs | bk4819 | dup of S0128 | <https://github.com/byt3n33dl3/BrutalHookExec> |
-| S0056 | cdomotor-g/quansheng_alert — Firmware repo for quansheng hand-held radio | bk4819 | dup of S0003 | <https://github.com/cdomotor-g/quansheng_alert> |
-| S0059 | Dennisman219/cfw — repo | bk4819 | dup of S0005 | <https://github.com/Dennisman219/cfw> |
-| S0062 | dkxce/Quansheng-UV-K5 — Quansheng UV-K5 | bk4819 | dup of S0539 | <https://github.com/dkxce/Quansheng-UV-K5> |
-| S0064 | donttellmeimcute/DM32-nxdn-p25 — Open25-DM32 multimode firmware (FM, DMR, P25, NXDN, ysf) for the Baofe | bk4819 | dup of S0173 | <https://github.com/donttellmeimcute/DM32-nxdn-p25> |
-| S0065 | donttellmeimcute/Radtel-rt-1000-pro — repo | bk4819 | read | <https://github.com/donttellmeimcute/Radtel-rt-1000-pro/tree/d5682025e352dff7bfba86b36af8b09729008170> |
-| S0066 | dosei/uvk1-japanese — Receive-only, Japanese-localized firmware for Quansheng UV-K1 / UV-K5 | bk4819, bk4829 | dup of S0005 | <https://github.com/dosei/uvk1-japanese> |
-| S0067 | downwithbgp/scan-01 — Scan 01: An easy way to scan radio | bk4819 | dup of S0004 | <https://github.com/downwithbgp/scan-01> |
+| S0001 | DualTachyon uv-k5-firmware (original open-source UV-K5 firmware) | bk4819 | read | <https://github.com/DualTachyon/uv-k5-firmware/tree/6f8afac8864e0349ecf8b10f91ce8f69273013db> ([archived](<https://web.archive.org/web/20261202122313/https://github.com/DualTachyon/uv-k5-firmware/tree/6f8afac8864e0349ecf8b10f91ce8f69273013db>)) |
+| S0002 | OneOfEleven uv-k5-firmware-custom | bk4819 | read | <https://github.com/OneOfEleven/uv-k5-firmware-custom/tree/5bdbf3fd4b61647a66542c38fe57abd667627921> ([archived](<https://web.archive.org/web/20261202125025/https://github.com/OneOfEleven/uv-k5-firmware-custom/tree/5bdbf3fd4b61647a66542c38fe57abd667627921>)) |
+| S0003 | egzumer uv-k5-firmware-custom | bk4819 | read | <https://github.com/egzumer/uv-k5-firmware-custom/tree/7607f0a4bd6203d1f06b70556fc1ce0d7399d6b3> ([archived](<https://web.archive.org/web/20261202125058/https://github.com/egzumer/uv-k5-firmware-custom/tree/7607f0a4bd6203d1f06b70556fc1ce0d7399d6b3>)) |
+| S0004 | armel (F4HWN) uv-k5-firmware-custom | bk4819 | read | <https://github.com/armel/uv-k5-firmware-custom/tree/fbcf26d8e9811b135b7e2d97bdefebaa4b3ed9e0> ([archived](<https://web.archive.org/web/20261202125131/https://github.com/armel/uv-k5-firmware-custom/tree/fbcf26d8e9811b135b7e2d97bdefebaa4b3ed9e0>)) |
+| S0005 | armel (F4HWN) uv-k1-k5v3-firmware-custom | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/tree/83bb4dc1c441c14070b93833dd036eac1937313e> ([archived](<https://web.archive.org/web/20261202125238/https://github.com/armel/uv-k1-k5v3-firmware-custom/tree/83bb4dc1c441c14070b93833dd036eac1937313e>)) |
+| S0009 | TinyRT BK4819 Arduino library (Gitee) | bk4819 | read | <https://gitee.com/TinyRT/BK4819> ([archived](<https://web.archive.org/web/20261202125317/https://gitee.com/TinyRT/BK4819>)) |
+| S0032 | Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9 (schematic/PCB repo) | bk4819 | read | <https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9/tree/9fc1953d8cbeb7915793207fcf0184e83acfccd0> ([archived](<https://web.archive.org/web/20261202125605/https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9/tree/9fc1953d8cbeb7915793207fcf0184e83acfccd0>)) |
+| S0038 | 4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main — repo | bk4819, bk4829 | dup of S0142 | <https://github.com/4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main> ([archived](<https://web.archive.org/web/20261202125630/https://github.com/4F2N7SIX/UV-K1Series_ApeX-Edition_v7.6.0-main>)) |
+| S0040 | agrif/uvk5-rust — Rust on the Quansheng UV-K5 Radio | bk4819 | read | <https://github.com/agrif/uvk5-rust/tree/cd030a3954d95ef584905328489aefd4ea74cd37> ([archived](<https://web.archive.org/web/20261202125721/https://github.com/agrif/uvk5-rust/tree/cd030a3954d95ef584905328489aefd4ea74cd37>)) |
+| S0042 | Alexuresp/PUNKTRACKER_2.5 — PUNKTRACKER 2.5 firmware for Quansheng UV-K5 with AFC Doppler tracking | bk4819 | read | <https://github.com/Alexuresp/PUNKTRACKER_2.5/tree/27efba69ca50c1119214ba3846410155ac2796b7> ([archived](<https://web.archive.org/web/20261202125811/https://github.com/Alexuresp/PUNKTRACKER_2.5/tree/27efba69ca50c1119214ba3846410155ac2796b7>)) |
+| S0044 | angelllive/uv-k5-v2-fagci-port — repo | bk4819 | read | <https://github.com/angelllive/uv-k5-v2-fagci-port/tree/1254d84c858a3ce5c2c12dcecef6ec6d49853995> ([archived](<https://web.archive.org/web/20261202125903/https://github.com/angelllive/uv-k5-v2-fagci-port/tree/1254d84c858a3ce5c2c12dcecef6ec6d49853995>)) |
+| S0046 | armel/k1-teardown — Quansheng K1 teardown and analysis | bk4829 | read | <https://github.com/armel/k1-teardown/tree/434f46d600c30569a70e7a787a518f35c024536c> ([archived](<https://web.archive.org/web/20261202130003/https://github.com/armel/k1-teardown/tree/434f46d600c30569a70e7a787a518f35c024536c>)) |
+| S0048 | arodland/radtel950-sotto — repo | bk4829 | read | <https://github.com/arodland/radtel950-sotto/tree/84d5d34994e400a43a647fd98af8ccf8b3dd65a5> ([archived](<https://web.archive.org/web/20261202130146/https://github.com/arodland/radtel950-sotto/tree/84d5d34994e400a43a647fd98af8ccf8b3dd65a5>)) |
+| S0049 | atsunatsu/linear-k6-ft4 — FT4-first linear satellite control bridge and serial capture tooling f | bk4819 | read | <https://github.com/atsunatsu/linear-k6-ft4/tree/e49b8ea36b61ef538176fac162db9c0ba0fe21c4> ([archived](<https://web.archive.org/web/20261202130241/https://github.com/atsunatsu/linear-k6-ft4/tree/e49b8ea36b61ef538176fac162db9c0ba0fe21c4>)) |
+| S0050 | BB-KING777/uv-k5-ja — uv-k5 quansheng si4732 firmware japanese | bk4819, bk4829 | dup of S0005 | <https://github.com/BB-KING777/uv-k5-ja> ([archived](<https://web.archive.org/web/20261202130307/https://github.com/BB-KING777/uv-k5-ja>)) |
+| S0051 | bcanata/uv-k5-firmware-ta1js — TA1JS APRS edition of the Quansheng UV-K5/K6/5R firmware — self-contai | bk4819 | read | <https://github.com/bcanata/uv-k5-firmware-ta1js/tree/845a910e1d0825de64b37b44c39c395721ee0c52> ([archived](<https://web.archive.org/web/20261202130359/https://github.com/bcanata/uv-k5-firmware-ta1js/tree/845a910e1d0825de64b37b44c39c395721ee0c52>)) |
+| S0052 | bg7nzl/uv-k5-v1-firmware — repo | bk4819 | read | <https://github.com/bg7nzl/uv-k5-v1-firmware/tree/efe3b94d0a3560b6953e586dd08ee8d407ed21c5> ([archived](<https://web.archive.org/web/20261202130450/https://github.com/bg7nzl/uv-k5-v1-firmware/tree/efe3b94d0a3560b6953e586dd08ee8d407ed21c5>)) |
+| S0054 | byt3n33dl3/BrutalHookExec — Playing with WPA frequency sessions framworks, check-lists of customs | bk4819 | dup of S0128 | <https://github.com/byt3n33dl3/BrutalHookExec> ([archived](<https://web.archive.org/web/20261202130521/https://github.com/byt3n33dl3/BrutalHookExec>)) |
+| S0056 | cdomotor-g/quansheng_alert — Firmware repo for quansheng hand-held radio | bk4819 | dup of S0003 | <https://github.com/cdomotor-g/quansheng_alert> ([archived](<https://web.archive.org/web/20261202130546/https://github.com/cdomotor-g/quansheng_alert>)) |
+| S0059 | Dennisman219/cfw — repo | bk4819 | dup of S0005 | <https://github.com/Dennisman219/cfw> ([archived](<https://web.archive.org/web/20261202130613/https://github.com/Dennisman219/cfw>)) |
+| S0062 | dkxce/Quansheng-UV-K5 — Quansheng UV-K5 | bk4819 | dup of S0539 | <https://github.com/dkxce/Quansheng-UV-K5> ([archived](<https://web.archive.org/web/20260306051103/https://github.com/dkxce/Quansheng-UV-K5>)) |
+| S0064 | donttellmeimcute/DM32-nxdn-p25 — Open25-DM32 multimode firmware (FM, DMR, P25, NXDN, ysf) for the Baofe | bk4819 | dup of S0173 | <https://github.com/donttellmeimcute/DM32-nxdn-p25> ([archived](<https://web.archive.org/web/20261202130643/https://github.com/donttellmeimcute/DM32-nxdn-p25>)) |
+| S0065 | donttellmeimcute/Radtel-rt-1000-pro — repo | bk4819 | read | <https://github.com/donttellmeimcute/Radtel-rt-1000-pro/tree/d5682025e352dff7bfba86b36af8b09729008170> ([archived](<https://web.archive.org/web/20261202130734/https://github.com/donttellmeimcute/Radtel-rt-1000-pro/tree/d5682025e352dff7bfba86b36af8b09729008170>)) |
+| S0066 | dosei/uvk1-japanese — Receive-only, Japanese-localized firmware for Quansheng UV-K1 / UV-K5 | bk4819, bk4829 | dup of S0005 | <https://github.com/dosei/uvk1-japanese> ([archived](<https://web.archive.org/web/20261202130846/https://github.com/dosei/uvk1-japanese>)) |
+| S0067 | downwithbgp/scan-01 — Scan 01: An easy way to scan radio | bk4819 | dup of S0004 | <https://github.com/downwithbgp/scan-01> ([archived](<https://web.archive.org/web/20261202130953/https://github.com/downwithbgp/scan-01>)) |
 | S0068 | dusansimic/k5core — Universal firmware base for Quansheng UV-K5/K1 family. | bk4819, bk4829 | read | <https://github.com/dusansimic/k5core/tree/0e0d1f945faf8bb99252b89c2ca4dc507ed931e9> |
 | S0069 | dusansimic/rt470x-custom-firmware — Custom firmware for Radtel RT-470X handheld transciever. | bk4819 | read | <https://github.com/dusansimic/rt470x-custom-firmware/tree/536cfd9e3e4a6ed870ab134490443f25ae0e1988> |
 | S0070 | dusansimic/rt470x-firmware — original Radtel RT-470X firmware decompiled and analyzed for future cu | bk4819 | read | <https://github.com/dusansimic/rt470x-firmware/tree/7a7729ecc111f7983eb1f87f202416225a5e1ad7> |
@@ -45,24 +45,24 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0075 | fagci/hawk5 — R3s0v4 | bk4819 | read | <https://github.com/fagci/hawk5/tree/3e909e8b8bfd8988b873f8888b40a8c4aab5329a> |
 | S0076 | fagci/k1-fw — Firmware for K1 and K5/v3 | bk4819, bk4829 | read | <https://github.com/fagci/k1-fw/tree/b415012e5f1b12a0891fe6553e00221883829bd0> |
 | S0077 | fagci/k1-scaner — repo | bk4819, bk4829 | read | <https://github.com/fagci/k1-scaner/tree/1837427b15a1c93b6d52de0ad0800ad30e58c2b3> |
-| S0078 | fagci/quansheng-uv-k5-fazotron-fw — repo | bk4819 | read | <https://github.com/fagci/quansheng-uv-k5-fazotron-fw/tree/e1d6c0107e7313a543ebb65ee2ab8bb2bced3b69> |
+| S0078 | fagci/quansheng-uv-k5-fazotron-fw — repo | bk4819 | read | <https://github.com/fagci/quansheng-uv-k5-fazotron-fw/tree/e1d6c0107e7313a543ebb65ee2ab8bb2bced3b69> ([archived](<https://web.archive.org/web/20250115011151/https://github.com/fagci/quansheng-uv-k5-fazotron-fw>)) |
 | S0079 | fagci/rt860-fw — repo | bk4819 | read | <https://github.com/fagci/rt860-fw/tree/e7643aec0abc7a6b7def3af845f9b2fd00ee98f9> |
 | S0080 | fagci/rt880-fw — repo | bk4819, bk4829 | read | <https://github.com/fagci/rt880-fw/tree/1ad12daf838c6e57f9a829d47be1c066324e9fec> |
-| S0081 | fagci/uv-k5-firmware-fagci-mod — OSFW based on https://github.com/DualTachyon/uv-k5-firmware | bk4819 | read | <https://github.com/fagci/uv-k5-firmware-fagci-mod/tree/34abc0f93d4a9247b1ed415f576fe61bde98a9b9> |
+| S0081 | fagci/uv-k5-firmware-fagci-mod — OSFW based on https://github.com/DualTachyon/uv-k5-firmware | bk4819 | read | <https://github.com/fagci/uv-k5-firmware-fagci-mod/tree/34abc0f93d4a9247b1ed415f576fe61bde98a9b9> ([archived](<https://web.archive.org/web/20231225120134/https://github.com/fagci/uv-k5-firmware-fagci-mod/tree/34abc0f93d4a9247b1ed415f576fe61bde98a9b9>)) |
 | S0082 | fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN — Fused CEC with F4HWN for the UV-K5 V3 and the UV-K1 | bk4819, bk4829 | dup of S0005 | <https://github.com/fastenaught-byte/UVK5-K1V3-FIRMWARE-CUSTOM-CEC-F4HWN> |
 | S0083 | FerriteFW/docs — Ferrite's manual: the specification, rule by rule | bk4829 | read | <https://github.com/FerriteFW/docs/tree/9d0ff1335c86912ea7d552cd6b38711e692cb06d> |
-| S0084 | FerriteFW/ferrite — Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyF | bk4829 | read | <https://github.com/FerriteFW/ferrite/tree/18e79592732940962ac1b118b9ce31d226522955> |
-| S0086 | gabizro/opensheng — repo | bk4819 | read | <https://github.com/gabizro/opensheng/tree/5672512988e26ba260c5eb29d13c2d58e6344785> |
+| S0084 | FerriteFW/ferrite — Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyF | bk4829 | read | <https://github.com/FerriteFW/ferrite/tree/18e79592732940962ac1b118b9ce31d226522955> ([archived](<https://web.archive.org/web/20261120213401/https://github.com/FerriteFW/ferrite>)) |
+| S0086 | gabizro/opensheng — repo | bk4819 | read | <https://github.com/gabizro/opensheng/tree/5672512988e26ba260c5eb29d13c2d58e6344785> ([archived](<https://web.archive.org/web/20231020104537/https://github.com/gabizro/opensheng>)) |
 | S0087 | gabizro/uv-k5-firmware-custom — A customized version of https://github.com/DualTachyon/uv-k5-firmware | bk4819 | dup of S0001 | <https://github.com/gabizro/uv-k5-firmware-custom> |
 | S0088 | galenoferreira/cyndaquil — Cyndaquil: unofficial fork of Ferrite, firmware for the Radtel RT-950 | bk4829 | read | <https://github.com/galenoferreira/cyndaquil/tree/7d143b4f8bca13f94b02b502d38e14510379c03b> |
-| S0089 | gaozichen2012/tp69-lvgl — ec100y open with lvgl | bk4819 | dup of S0086 | <https://github.com/gaozichen2012/tp69-lvgl> |
-| S0090 | gartnl/myuv5r — personal variant on v0.20.1 by egzumer | bk4819 | dup of S0003 | <https://github.com/gartnl/myuv5r> |
+| S0089 | gaozichen2012/tp69-lvgl — ec100y open with lvgl | bk4819 | dup of S0086 | <https://github.com/gaozichen2012/tp69-lvgl> ([archived](<https://web.archive.org/web/20230511122739/https://github.com/gaozichen2012/tp69-lvgl>)) |
+| S0090 | gartnl/myuv5r — personal variant on v0.20.1 by egzumer | bk4819 | dup of S0003 | <https://github.com/gartnl/myuv5r> ([archived](<https://web.archive.org/web/20260206143420/https://github.com/gartnl/myuv5r>)) |
 | S0091 | geograms/geogram-k5 — Connecting the Quangsheng UV-K5 to the geogram platform | bk4819 | dup of S0003 | <https://github.com/geograms/geogram-k5> |
 | S0092 | geovannyAvelar/landell — An emulator for the Quansheng UV-K5 handheld radio, written in C. | bk4819 | read | <https://github.com/geovannyAvelar/landell/tree/c2b9baf465e1e3766db724b9019e8de2ee4f6d1a> |
 | S0093 | gjdothard/DM32Plus — DM32Plus firmware and codeplug editor, an offshoot of RadioFoundry. | bk4819, bk4829 | dup of S0173 | <https://github.com/gjdothard/DM32Plus> |
 | S0094 | Gogu-Qs/UV-K5-Gogufw-Lite — UV-K5 port of GOGUFW Messenger for UV-K1. Focused on reliable messagin | bk4819 | dup of S0003 | <https://github.com/Gogu-Qs/UV-K5-Gogufw-Lite> |
 | S0095 | guanzi008/uv-k10pro-firmware — Independent experimental Quansheng UV-K10 Pro firmware: PY32F071 bring | bk4829 | read | <https://github.com/guanzi008/uv-k10pro-firmware/tree/0ab1d083bbca2935658a2b4cb2e93dbf697e6094> |
-| S0096 | Hertzz58/Radtel-RT950-Pro-Firmware — Bare metal firmware for the Radtel RT950 Pro | bk4829 | read | <https://github.com/Hertzz58/Radtel-RT950-Pro-Firmware/tree/6c4d419b71eba8e227d9c0de322a51bbb1b755fc> |
+| S0096 | Hertzz58/Radtel-RT950-Pro-Firmware — Bare metal firmware for the Radtel RT950 Pro | bk4829 | read | <https://github.com/Hertzz58/Radtel-RT950-Pro-Firmware/tree/6c4d419b71eba8e227d9c0de322a51bbb1b755fc> ([archived](<https://web.archive.org/web/20260729140545/https://github.com/Hertzz58/Radtel-RT950-Pro-Firmware>)) |
 | S0097 | HX-Wrdzgzs/uv-k5-losehu132-wrdzgzs — LOSEHU132 UV-K5/UV-K6 自定义固件，集成中文功能、可复核构建产物与全国中继数据协作规划。 | bk4819 | dup of S0128 | <https://github.com/HX-Wrdzgzs/uv-k5-losehu132-wrdzgzs> |
 | S0098 | hyggx/bahuang-firmware — 八荒固件，泉盛 UV-K6 V3 / UV-K1 / UV-K1(8) (PY32F071) 定制固件。Custom firmware fo | bk4819, bk4829 | dup of S0005 | <https://github.com/hyggx/bahuang-firmware> |
 | S0099 | igimalek/FW-KA52M-K1-K5V3 — Firmware for the UV-K1 with incredible usability. List scanning, bandp | bk4819, bk4829 | dup of S0005 | <https://github.com/igimalek/FW-KA52M-K1-K5V3> |
@@ -70,24 +70,24 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0101 | INDIAJULIETVICTOR/BK4819 — Code Library for Arduino system based development tool | bk4819 | dup of S0009 | <https://github.com/INDIAJULIETVICTOR/BK4819> |
 | S0102 | IvanMaestroGTR/TrueMDC-9M2RTX-UVK5-Firmware — Based on Losehu Firmware, with extended support on MDC1200 and Fleetsy | bk4819 | dup of S0128 | <https://github.com/IvanMaestroGTR/TrueMDC-9M2RTX-UVK5-Firmware> |
 | S0103 | iz4wna/quansheng-radio-fw — Firmware Quansheng UV K5 Radio | bk4819 | dup of S0081 | <https://github.com/iz4wna/quansheng-radio-fw> |
-| S0104 | ja2izu/25Ja — UV-K1の日本語化のツール公開です。CPSは別のNeonPlugJAを使います | bk4819, bk4829 | dup of S0005 | <https://github.com/ja2izu/25Ja> |
+| S0104 | ja2izu/25Ja — UV-K1の日本語化のツール公開です。CPSは別のNeonPlugJAを使います | bk4819, bk4829 | dup of S0005 | <https://github.com/ja2izu/25Ja> ([archived](<https://web.archive.org/web/20261011121053/https://github.com/ja2izu/25Ja>)) |
 | S0105 | jakegarrett13-afk/UV-5R_MINI_RADIO_MOD — Replace firmware for Baofeng UV-5R MINI to include new apps like texti | bk4829, related | read | <https://github.com/jakegarrett13-afk/UV-5R_MINI_RADIO_MOD/tree/743e0c10e98eb677c8e93c51d9e440e45d152890> |
 | S0106 | jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod — Replace firmware for Baofeng UV-5RM PLUS to include new apps like text | bk4819 | dup of S0189 | <https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod> |
-| S0107 | jakegarrett13-afk/UV-5RM-Radio-Mod — Replace firmware for Baofeng UV-5RM to include new apps like texting a | bk4819, bk4829 | dup of S0189 | <https://github.com/jakegarrett13-afk/UV-5RM-Radio-Mod> |
+| S0107 | jakegarrett13-afk/UV-5RM-Radio-Mod — Replace firmware for Baofeng UV-5RM to include new apps like texting a | bk4819, bk4829 | dup of S0189 | <https://github.com/jakegarrett13-afk/UV-5RM-Radio-Mod> ([archived](<https://web.archive.org/web/20261107052140/https://github.com/jakegarrett13-afk/UV-5RM-Radio-Mod>)) |
 | S0108 | Jamie793/A36Plus_Radio — repo | bk4819 | read | <https://github.com/Jamie793/A36Plus_Radio/tree/530a6089c0dba2023c6b7aa9e13d10cd8128ba4a> |
 | S0109 | jewelux/quansheng-K5-talking-ardf-rx — K5 Modification foxhunting RX | bk4819, bk4829 | read | <https://github.com/jewelux/quansheng-K5-talking-ardf-rx/tree/d555b2fabac6fb4abcde33a840eff12d036784cf> |
 | S0112 | jsvana/sheng.school — Cheesy school-style site for the Quansheng K1 CW Trainer — learn Morse | bk4819, bk4829 | dup of S0005 | <https://github.com/jsvana/sheng.school> |
 | S0113 | juthomas/Serial-Over-UV-K5 — repo | bk4819 | dup of S0003 | <https://github.com/juthomas/Serial-Over-UV-K5> |
 | S0114 | k5njm/uv-5rm-research — Baofeng UV-5RM / 5RH custom firmware research, protocol implementation | bk4819, bk4829 | dup of S0189 | <https://github.com/k5njm/uv-5rm-research> |
 | S0115 | K5Quan/Robzyl_K1_ — repo | bk4819, bk4829 | dup of S0005 | <https://github.com/K5Quan/Robzyl_K1_> |
-| S0116 | Kezii/rQuansheng —  WIP Quansheng UV-K5 grounds-up reimplementation, made in Rust | bk4819 | read | <https://github.com/Kezii/rQuansheng/tree/2df29a1e40cb80ac4a1e963a8f9e7231ab634ffe> |
+| S0116 | Kezii/rQuansheng —  WIP Quansheng UV-K5 grounds-up reimplementation, made in Rust | bk4819 | read | <https://github.com/Kezii/rQuansheng/tree/2df29a1e40cb80ac4a1e963a8f9e7231ab634ffe> ([archived](<https://web.archive.org/web/20260409144042/https://github.com/Kezii/rQuansheng>)) |
 | S0118 | koocyton/k5-firmware-egzumer-cn — repo | bk4819 | dup of S0003 | <https://github.com/koocyton/k5-firmware-egzumer-cn> |
 | S0121 | Krzysiek4421/test — repo | bk4819 | dup of S0003 | <https://github.com/Krzysiek4421/test> |
 | S0123 | LCiccio/RT-890-firmware-mods-RRL — Firmware modded by IU8RRL forked and modded from https://github.com/OE | bk4819 | dup of S0269 | <https://github.com/LCiccio/RT-890-firmware-mods-RRL> |
 | S0124 | LerwinB/uv-k6v3-aprs — repo | bk4819, bk4829 | read | <https://github.com/LerwinB/uv-k6v3-aprs/tree/2e77b70c306daa7c9cd23c17db1eda5314b5b920> |
 | S0125 | limehawk/td-h3-fw — Open firmware for the TIDRADIO TD-H3: a cheap radio that works like th | bk4819 | read | <https://github.com/limehawk/td-h3-fw/tree/f34089867dc5bcafd0474caf9a4bf5c06b1f74ae> |
 | S0126 | losehu/UVE5 — 用于UVK5的ESP32S3替换MCU的引导以及应用程序 | bk4819 | dup of S0128 | <https://github.com/losehu/UVE5> |
-| S0128 | losehu/uv-k5-firmware-custom — 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware | bk4819 | read | <https://github.com/losehu/uv-k5-firmware-custom/tree/49222a9f431a006dfaaaa665b839e4953b1a1882> |
+| S0128 | losehu/uv-k5-firmware-custom — 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware | bk4819 | read | <https://github.com/losehu/uv-k5-firmware-custom/tree/49222a9f431a006dfaaaa665b839e4953b1a1882> ([archived](<https://web.archive.org/web/20260825074537/https://github.com/losehu/uv-k5-firmware-custom>)) |
 | S0129 | lsongdev/uvk6-reborn — Experimental fork of Hawk5 for the DP32G030-based Quansheng UV-K6, inc | bk4819, bk4829 | read | <https://github.com/lsongdev/uvk6-reborn/tree/4894779f22f84ec0531155ae488c0f2d55ff2c5b> |
 | S0131 | M0LTE/quansheng-packet — Packet-only firmware for the Quansheng UV-K5: flat audio path, tuned d | bk4819 | read | <https://github.com/M0LTE/quansheng-packet/tree/d5b6787d58799cff95995a9df23a328749b16db8> |
 | S0132 | machshev/afik — A modular Rust platform for embedded radio firmware, simulation, and p | bk4819, bk4829 | read | <https://github.com/machshev/afik/tree/dec734e0444f9137d368aae43dc3d7d892036c26> |
@@ -96,7 +96,7 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0136 | MCKero6423/uv-k5-v3-emulator — QEMU machine for the Puya PY32F071, running Quansheng UV-K5 V3 firmwar | bk4819, bk4829 | read | <https://github.com/MCKero6423/uv-k5-v3-emulator/tree/ab84ee1fb8e0957fbf469c85c4b12dcc4e747395> |
 | S0137 | melihkarakelle/bmks-survival-radio — Survival firmware for the Quansheng UV-K5: ready channel groups, fast | bk4819 | dup of S0004 | <https://github.com/melihkarakelle/bmks-survival-radio> |
 | S0138 | miramir/uv-k5-firmware — repo | bk4819 | dup of S0003 | <https://github.com/miramir/uv-k5-firmware> |
-| S0140 | motorello/RT-890-OEFW-more — Radtel RT-890 custom firmware derived from 'OEFW-community' and 'M70CM | bk4819 | dup of S0269 | <https://github.com/motorello/RT-890-OEFW-more> |
+| S0140 | motorello/RT-890-OEFW-more — Radtel RT-890 custom firmware derived from 'OEFW-community' and 'M70CM | bk4819 | dup of S0269 | <https://github.com/motorello/RT-890-OEFW-more> ([archived](<https://web.archive.org/web/20260309021004/https://github.com/motorello/RT-890-OEFW-more>)) |
 | S0141 | N76SIX1/UV-K1Series_ApeX-Edition_v7.6.0 — repo | bk4819, bk4829 | dup of S0142 | <https://github.com/N76SIX1/UV-K1Series_ApeX-Edition_v7.6.0> |
 | S0142 | N7SIX/UV-K1Series_ApeX-Edition_v7.6.0 — repo | bk4819, bk4829 | read | <https://github.com/N7SIX/UV-K1Series_ApeX-Edition_v7.6.0/tree/40a554a5710b952e54500cb7f12ac632c817e943> |
 | S0143 | N7SIX/UV-K5Series_ApeX-Edition_v7.6.0 — repo | bk4819 | dup of S0004 | <https://github.com/N7SIX/UV-K5Series_ApeX-Edition_v7.6.0> |
@@ -105,13 +105,13 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0146 | nicodotgit/uv-k5-firmware-custom — This is a fork of F4HWN https://github.com/armel/uv-k5-firmware-custom | bk4819 | dup of S0004 | <https://github.com/nicodotgit/uv-k5-firmware-custom> |
 | S0147 | nicsure/nicAI950 — AI Generated firmware for the Radtel RT-950-Pro | bk4829 | read | <https://github.com/nicsure/nicAI950/tree/d1f4b45d47d0733d11866742f5ef03b971d5a8e1> |
 | S0148 | nicsure/nicAI950_gcc — AI Generated firmware for the Radtel RT-950 Pro converted to GCC tool- | bk4819, bk4829 | dup of S0147 | <https://github.com/nicsure/nicAI950_gcc> |
-| S0151 | nicsure/QuanshengDock — Allows the Quansheng UV-K5 radio to be controlled by a PC. | bk4819 | read | <https://github.com/nicsure/QuanshengDock/tree/103acd3f83ae0d920abfd38e0cd1ef242a9b8451> |
+| S0151 | nicsure/QuanshengDock — Allows the Quansheng UV-K5 radio to be controlled by a PC. | bk4819 | read | <https://github.com/nicsure/QuanshengDock/tree/103acd3f83ae0d920abfd38e0cd1ef242a9b8451> ([archived](<https://web.archive.org/web/20251001060300/https://github.com/nicsure/QuanshengDock/tree/103acd3f83ae0d920abfd38e0cd1ef242a9b8451>)) |
 | S0154 | nsnw/uv-k5-aprs — K5-APRS: APRS station firmware for the Quansheng UV-K5 — receive, beac | bk4819 | read | <https://github.com/nsnw/uv-k5-aprs/tree/cf03df1fb2ca2f339f145a07b762c23327400ca8> |
 | S0155 | nsnw/uv-k5-minimal — Minimal firmware for the Quansheng UV-K5 | bk4819 | read | <https://github.com/nsnw/uv-k5-minimal/tree/5a5884185c97405a01b97e1dd7fc1d184c67c669> |
 | S0157 | OE3ANC/oe3anc-ht — repo | bk4819 | read | <https://github.com/OE3ANC/oe3anc-ht/tree/5c393ea17c3a1e6c7900db5bd9c167dcc060d73e> |
 | S0161 | ouchmouni/uvk5-1 — repo | bk4819 | dup of S0003 | <https://github.com/ouchmouni/uvk5-1> |
 | S0162 | P-E-lab/Falcon-firmware-UV-K1-K5v3 — Falcon firmware for UV-K1 / UV-K5 (v3), derived from Sonic and compati | bk4819, bk4829 | dup of S0005 | <https://github.com/P-E-lab/Falcon-firmware-UV-K1-K5v3> |
-| S0163 | phdlee/uvk5cec — Adds various experimental features to the uvk5 radio | bk4819 | read | <https://github.com/phdlee/uvk5cec/tree/f17c0a5f71f8caa864fffda9a483e90e602ae38b> |
+| S0163 | phdlee/uvk5cec — Adds various experimental features to the uvk5 radio | bk4819 | read | <https://github.com/phdlee/uvk5cec/tree/f17c0a5f71f8caa864fffda9a483e90e602ae38b> ([archived](<https://web.archive.org/web/20260602153406/https://github.com/phdlee/uvk5cec>)) |
 | S0167 | qbs524/uv-k1-k5v3-firmware-custom-main-chn — Chinese version of the F4HWN UV-K1 firmware | bk4819, bk4829 | dup of S0005 | <https://github.com/qbs524/uv-k1-k5v3-firmware-custom-main-chn> |
 | S0169 | qshosfw/hermes — Hermes Link, an FSK packet radio protocol targeting limited transceive | bk4819 | read | <https://github.com/qshosfw/hermes/tree/15d2a476d16060c32d3c8fd2be2336567fec6d7f> |
 | S0170 | qshosfw/kern — open source firmware platform for Quansheng radios | bk4819, bk4829 | read | <https://github.com/qshosfw/kern/tree/4dbef563aeb2a9ffa59a780470b399e636cea42d> |
@@ -119,27 +119,27 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0173 | RadioFoundry/RadioFoundry — Open-source (MIT) multi-mode firmware for DMR radios: one codebase, ma | bk4819, related | read | <https://github.com/RadioFoundry/RadioFoundry/tree/62db1bae38969bf5ac72764376b31416ba55a71e> |
 | S0174 | radiosification/dm32-m17 — Firmware for Baofeng DM-32UV that supports transmit and receive of M17 | bk4819 | dup of S0173 | <https://github.com/radiosification/dm32-m17> |
 | S0177 | rampa069/RT880-template — Template for RADTEL880 (and RT880G) | bk4819 | dup of S0269 | <https://github.com/rampa069/RT880-template> |
-| S0178 | RE3CON/1o11 — Walki Talkie QuanSheng UV-K5/K6/UV-5R Plus Custom Firmware Merge from: | bk4819 | dup of S0002 | <https://github.com/RE3CON/1o11> |
+| S0178 | RE3CON/1o11 — Walki Talkie QuanSheng UV-K5/K6/UV-5R Plus Custom Firmware Merge from: | bk4819 | dup of S0002 | <https://github.com/RE3CON/1o11> ([archived](<https://web.archive.org/web/20260217070158/https://github.com/RE3CON/1o11>)) |
 | S0180 | reppad/radtel-rt-890-oefw — Just a playground, see below for project. (forked from DualTachyon/rad | bk4819 | dup of S0269 | <https://github.com/reppad/radtel-rt-890-oefw> |
 | S0181 | reppad/yet-another-uv-k5-11o1-fagci-merge — I just wanted to try to do it myself. No more updates for the moment a | bk4819 | dup of S0002 | <https://github.com/reppad/yet-another-uv-k5-11o1-fagci-merge> |
 | S0183 | Robby69400/Sonic — K1 FW | bk4819, bk4829 | dup of S0005 | <https://github.com/Robby69400/Sonic> |
 | S0185 | rzwcl/K6-LBJ-RX — repo | bk4819 | read | <https://github.com/rzwcl/K6-LBJ-RX/tree/ad5b3d0437f36ece471a8ff582ea95a314ad760c> |
 | S0186 | SarahRoseLives/DM32Mayhem — HackRF Mayhem Insipired Firmware for the DM32 | bk4819, bk4829 | dup of S0173 | <https://github.com/SarahRoseLives/DM32Mayhem> |
 | S0187 | SarahRoseLives/P32 — P32 Firmware - Professional Radio, Without The Professional Price. | bk4819, bk4829 | dup of S0173 | <https://github.com/SarahRoseLives/P32> |
-| S0188 | silenty4ng/uv-k5-firmware-chinese-lts — 基于萝卜固件 117 版的长期支持 | bk4819 | dup of S0128 | <https://github.com/silenty4ng/uv-k5-firmware-chinese-lts> |
+| S0188 | silenty4ng/uv-k5-firmware-chinese-lts — 基于萝卜固件 117 版的长期支持 | bk4819 | dup of S0128 | <https://github.com/silenty4ng/uv-k5-firmware-chinese-lts> ([archived](<https://web.archive.org/web/20250126122330/https://github.com/silenty4ng/uv-k5-firmware-chinese-lts>)) |
 | S0189 | sophiel-meow/bf-5rh-firmware-open — Open re-implementation of the Baofeng UV-5RH firmware | related | read | <https://github.com/sophiel-meow/bf-5rh-firmware-open/tree/e52b2360af7b3152df72f1255682503a0555bb98> |
 | S0190 | sophiel-meow/bf-k61-firmware-aura — Open re-implementation of the Baofeng UV-K61 firmware | related | read | <https://github.com/sophiel-meow/bf-k61-firmware-aura/tree/edf3b98c3528f909b0e0f4dda80142a70c194ff0> |
-| S0191 | spm81/MCFW_UV-K5_Open_Source_Firmware — MCFW - Matoz Custom Firmware Based on Fagci OEFW https://github.com/fa | bk4819 | read | <https://github.com/spm81/MCFW_UV-K5_Open_Source_Firmware/tree/f6489bb727ca27ecec5371f3f953c5cedb05323a> |
+| S0191 | spm81/MCFW_UV-K5_Open_Source_Firmware — MCFW - Matoz Custom Firmware Based on Fagci OEFW https://github.com/fa | bk4819 | read | <https://github.com/spm81/MCFW_UV-K5_Open_Source_Firmware/tree/f6489bb727ca27ecec5371f3f953c5cedb05323a> ([archived](<https://web.archive.org/web/20260807092527/https://github.com/spm81/MCFW_UV-K5_Open_Source_Firmware>)) |
 | S0195 | ssjrocks/talkpod-super-firmware — Replacement firmware for the Talkpod A36SE / A36plus 5 W: new UI, wide | bk4819 | read | <https://github.com/ssjrocks/talkpod-super-firmware/tree/b961e9db0e5387dc1ad0cedfaea128510f942e40> |
 | S0198 | suleyman-kaya/asurak — Aksaray Üniversitesi Radyo Amatörleri Kulübü (Radio Amateurs' Club of | bk4819 | read | <https://github.com/suleyman-kaya/asurak/tree/796268c84473d2c99a2c6d0f4f8e624c8bbe0d28> |
 | S0199 | TA1EEI/f4hwn-uvk5-turkce — F4HWN  Quansheng UV-K5, UV-K5(8) ve UV-5R Plus Cihazları için Türkçe D | bk4819 | dup of S0004 | <https://github.com/TA1EEI/f4hwn-uvk5-turkce> |
-| S0201 | Tokeloshe/vuurwerk-firmware — Custom firmware for the Quansheng UV-K5. Voice-seeking spectrum, adapt | bk4819 | read | <https://github.com/Tokeloshe/vuurwerk-firmware/tree/0b488bda5d270d0809c71ff05274f570018e2b87> |
+| S0201 | Tokeloshe/vuurwerk-firmware — Custom firmware for the Quansheng UV-K5. Voice-seeking spectrum, adapt | bk4819 | read | <https://github.com/Tokeloshe/vuurwerk-firmware/tree/0b488bda5d270d0809c71ff05274f570018e2b87> ([archived](<https://web.archive.org/web/20261008122455/https://github.com/Tokeloshe/vuurwerk-firmware>)) |
 | S0203 | Toysoft/phdlee-uvk5cec — https://github.com/phdlee/uvk5cec | bk4819 | dup of S0163 | <https://github.com/Toysoft/phdlee-uvk5cec> |
 | S0204 | Toysoft/Quansheng_UV-K5_Firmware- — https://github.com/amnemonic/Quansheng_UV-K5_Firmware/ | bk4819 | dup of S0198 | <https://github.com/Toysoft/Quansheng_UV-K5_Firmware-> |
 | S0206 | tschloeter/RT-890 — Fork of OEFW Community's Radtel RT-890 Firmware for RX-only radio scan | bk4819 | dup of S0269 | <https://github.com/tschloeter/RT-890> |
 | S0208 | va3bpf/OpenDMR — Open-source replacement firmware for the Baofeng DM-32 / DM-32UV DMR r | bk4819, related | read | <https://github.com/va3bpf/OpenDMR/tree/e5608bc19fa5e255b54b0e482a5b40a1267d9480> |
 | S0209 | V-Blackbird/UVK5_8_v2 — repo | bk4819 | dup of S0004 | <https://github.com/V-Blackbird/UVK5_8_v2> |
-| S0210 | VE3XLT/uv-k5-firmware-custom — This is a fork of f4hwn firmware to enable the scramble feature and wh | bk4819 | dup of S0003 | <https://github.com/VE3XLT/uv-k5-firmware-custom> |
+| S0210 | VE3XLT/uv-k5-firmware-custom — This is a fork of f4hwn firmware to enable the scramble feature and wh | bk4819 | dup of S0003 | <https://github.com/VE3XLT/uv-k5-firmware-custom> ([archived](<https://web.archive.org/web/20250220013837/https://github.com/VE3XLT/uv-k5-firmware-custom>)) |
 | S0211 | visionik/c62-analysis — Analysis of the Retevis C62 stock firmware: reports, notes, reconstruc | bk4819 | read | <https://github.com/visionik/c62-analysis/tree/87b6fe3028ad65da5b32b908250b108e785900ad> |
 | S0213 | wabulutian/uv-k5-firmware-cpeval — A modified Fagci Firmware for evaluating the coprocessor module | bk4819 | dup of S0081 | <https://github.com/wabulutian/uv-k5-firmware-cpeval> |
 | S0214 | wizado7/Radtel950 — repo | bk4819, bk4829 | read | <https://github.com/wizado7/Radtel950/tree/02632a19b9a253543185ac169b0d1e1ff2c1a390> |
@@ -149,55 +149,55 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0219 | YO3GEO/uv-k5-firmware-custom — repo | bk4819 | dup of S0002 | <https://github.com/YO3GEO/uv-k5-firmware-custom> |
 | S0220 | YO3GEO/uvk6 — repo | bk4819 | dup of S0002 | <https://github.com/YO3GEO/uvk6> |
 | S0221 | zawe2020/closecall — repo | bk4819, bk4829 | dup of S0005 | <https://github.com/zawe2020/closecall> |
-| S0222 | zendata/quansheng — repo | bk4819 | dup of S0003 | <https://github.com/zendata/quansheng> |
+| S0222 | zendata/quansheng — repo | bk4819 | dup of S0003 | <https://github.com/zendata/quansheng> ([archived](<https://web.archive.org/web/20240524140819/https://github.com/zendata/quansheng>)) |
 | S0224 | zz2286/STM32_learn — repo | bk4819 | read | <https://github.com/zz2286/STM32_learn/tree/2cb3dd76a7995396cd2de540239bc268a2e85ed7> |
-| S0225 | DualTachyon/radtel-rt-890-oefw — Radtel RT-890 Open Firmware | bk4819 | read | <https://github.com/DualTachyon/radtel-rt-890-oefw/tree/ec8e053e8e3eef0c974c248877d68638582cf382> |
-| S0226 | RE3CON/K5-Wiki — Quansheng Wiki | bk4819 | dup of S0258 | <https://github.com/RE3CON/K5-Wiki> |
-| S0233 | joaquimorg/UV-KX — Open implementation of the Quansheng UV-K5/K6/5R firmware | bk4819 | read | <https://github.com/joaquimorg/UV-KX/tree/1f734cf4c8c19f1a1fa00c7de10275d01b002fc0> |
-| S0234 | mobilinkd/uv-k6-digital-mod — UV-K6 Mods for Digital Modulation | bk4819 | read | <https://github.com/mobilinkd/uv-k6-digital-mod/tree/f2ebb8558861d67b4987c8ac0af8eb174a7b66ad> |
+| S0225 | DualTachyon/radtel-rt-890-oefw — Radtel RT-890 Open Firmware | bk4819 | read | <https://github.com/DualTachyon/radtel-rt-890-oefw/tree/ec8e053e8e3eef0c974c248877d68638582cf382> ([archived](<https://web.archive.org/web/20260301060012/https://github.com/DualTachyon/radtel-rt-890-oefw>)) |
+| S0226 | RE3CON/K5-Wiki — Quansheng Wiki | bk4819 | dup of S0258 | <https://github.com/RE3CON/K5-Wiki> ([archived](<https://web.archive.org/web/20260225093031/https://github.com/RE3CON/K5-Wiki>)) |
+| S0233 | joaquimorg/UV-KX — Open implementation of the Quansheng UV-K5/K6/5R firmware | bk4819 | read | <https://github.com/joaquimorg/UV-KX/tree/1f734cf4c8c19f1a1fa00c7de10275d01b002fc0> ([archived](<https://web.archive.org/web/20260514162627/https://github.com/joaquimorg/UV-KX>)) |
+| S0234 | mobilinkd/uv-k6-digital-mod — UV-K6 Mods for Digital Modulation | bk4819 | read | <https://github.com/mobilinkd/uv-k6-digital-mod/tree/f2ebb8558861d67b4987c8ac0af8eb174a7b66ad> ([archived](<https://web.archive.org/web/20260411091907/https://github.com/mobilinkd/uv-k6-digital-mod>)) |
 | S0235 | nicsure/nicFW890 — Source for the Radtel RT-890 version of nicFW | bk4819 | read | <https://github.com/nicsure/nicFW890/tree/d0a500a026cfd2d3f86a2cd298fd1e1e556558c4> |
 | S0237 | dob963/D10S_K-_2026-11-14 — Advanced standalone Spectrum Analyzer firmware for QuanshengUV-K1 / UV | bk4829 | read | <https://github.com/dob963/D10S_K-_2026-11-14/tree/2febd3762d1a170e470219b68b97234050b85aa0> |
-| S0238 | fagci/uvk5-fagci-reborn — Rewritten uv-k5 firmware, except drivers | bk4819 | read | <https://github.com/fagci/uvk5-fagci-reborn/tree/d377fd1867a60f0ac6ccdd23c5a0be06612a4935> |
-| S0241 | muzkr/k5_fw1 — Firmware for Quansheng UV-K5/-K6, both V1 & V2 | bk4819 | dup of S0001 | <https://github.com/muzkr/k5_fw1> |
+| S0238 | fagci/uvk5-fagci-reborn — Rewritten uv-k5 firmware, except drivers | bk4819 | read | <https://github.com/fagci/uvk5-fagci-reborn/tree/d377fd1867a60f0ac6ccdd23c5a0be06612a4935> ([archived](<https://web.archive.org/web/20260328012735/https://github.com/fagci/uvk5-fagci-reborn>)) |
+| S0241 | muzkr/k5_fw1 — Firmware for Quansheng UV-K5/-K6, both V1 & V2 | bk4819 | dup of S0001 | <https://github.com/muzkr/k5_fw1> ([archived](<https://web.archive.org/web/20260707111127/https://github.com/muzkr/k5_fw1>)) |
 | S0246 | SP9TKN/quansheng-descrambler — Quansheng UV-K5 voice scrambler (inversion) descrambler with automatic | bk4819 | read | <https://github.com/SP9TKN/quansheng-descrambler/tree/1b78ff955601d77a3c775df4a35bcf4dd14b4aa7> |
-| S0248 | fagci/s0v4 — r3r3b0rn =D | bk4819 | read | <https://github.com/fagci/s0v4/tree/f22fdbab201ec5ecc291f4d46e36e08e2bd370bd> |
+| S0248 | fagci/s0v4 — r3r3b0rn =D | bk4819 | read | <https://github.com/fagci/s0v4/tree/f22fdbab201ec5ecc291f4d46e36e08e2bd370bd> ([archived](<https://web.archive.org/web/20251211115742/https://github.com/fagci/s0v4>)) |
 | S0249 | tcarwash/flux_radio — Alternative Firmware For B-Chip Baofeng K6, based on Aura | related | read | <https://github.com/tcarwash/flux_radio/tree/e5551e76b0d26b6a041028519c6fce0f09550b12> |
 | S0250 | assyr1an/Quansheng_UV-K5_Firmware_AKIRA — Custom firmware for the Quansheng UV-K5 — authenticated encrypted radi | bk4819 | dup of S0539 | <https://github.com/assyr1an/Quansheng_UV-K5_Firmware_AKIRA> |
-| S0251 | rebezhir/openquack — Сугубо русскоязычный проект открытого ПО для Quansheng UV-K5, UV-K5(8) | bk4819 | dup of S0081 | <https://github.com/rebezhir/openquack> |
+| S0251 | rebezhir/openquack — Сугубо русскоязычный проект открытого ПО для Quansheng UV-K5, UV-K5(8) | bk4819 | dup of S0081 | <https://github.com/rebezhir/openquack> ([archived](<https://web.archive.org/web/20260710113354/https://github.com/rebezhir/openquack/>)) |
 | S0252 | qshosfw/matoz — CFW based on Matoz, Fagci, DualTachyon | bk4819 | dup of S0191 | <https://github.com/qshosfw/matoz> |
 | S0253 | losehu/uv-k5-firmware-chinese — 全功能泉盛UV-K5/K6固件 Quansheng UV-K5/K6 Firmware | bk4819 | dup of S0128 | <https://github.com/losehu/uv-k5-firmware-chinese> |
-| S0257 | joaquimorg/uv-k5-firmware-custom — This is a fork of Egzumer https://github.com/egzumer/uv-k5-firmware-cu | bk4819 | read | <https://github.com/joaquimorg/uv-k5-firmware-custom/tree/a5aa43a6bc91a19a3402f7fe512ed3ce6fbde271> |
-| S0258 | ludwich66/Quansheng_UV-K5_Wiki — Quansheng UV-K5 Firmware | bk4819 | read | <https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/21d1208b59be5fc568d6d33965f6a7463ecda125> |
-| S0265 | xawen RT-890 custom firmware | bk4819 | dup of S0269 | <https://github.com/xawen/RT-890-custom-firmware> |
-| S0268 | omegatee RT-890 APRS GPS | bk4819 | read | <https://github.com/omegatee/RT-890-APRS-GPS-Feat/tree/939c19f1d64da08d739d6f0946cde61b72f87b91> |
-| S0269 | gmtii RT-890 custom firmware (OEFW community) | bk4819 | read | <https://github.com/OEFW-community/RT-890-custom-firmware/tree/8970a84a50443c11fb9977b264c3538518cc76c6> |
+| S0257 | joaquimorg/uv-k5-firmware-custom — This is a fork of Egzumer https://github.com/egzumer/uv-k5-firmware-cu | bk4819 | read | <https://github.com/joaquimorg/uv-k5-firmware-custom/tree/a5aa43a6bc91a19a3402f7fe512ed3ce6fbde271> ([archived](<https://web.archive.org/web/20250829160625/https://github.com/joaquimorg/uv-k5-firmware-custom>)) |
+| S0258 | ludwich66/Quansheng_UV-K5_Wiki — Quansheng UV-K5 Firmware | bk4819 | read | <https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/21d1208b59be5fc568d6d33965f6a7463ecda125> ([archived](<https://web.archive.org/web/20260806172210/https://github.com/ludwich66/Quansheng_UV-K5_Wiki>)) |
+| S0265 | xawen RT-890 custom firmware | bk4819 | dup of S0269 | <https://github.com/xawen/RT-890-custom-firmware> ([archived](<https://web.archive.org/web/20260209142318/https://github.com/xawen/RT-890-custom-firmware>)) |
+| S0268 | omegatee RT-890 APRS GPS | bk4819 | read | <https://github.com/omegatee/RT-890-APRS-GPS-Feat/tree/939c19f1d64da08d739d6f0946cde61b72f87b91> ([archived](<https://web.archive.org/web/20260205084243/https://github.com/omegatee/RT-890-APRS-GPS-Feat>)) |
+| S0269 | gmtii RT-890 custom firmware (OEFW community) | bk4819 | read | <https://github.com/OEFW-community/RT-890-custom-firmware/tree/8970a84a50443c11fb9977b264c3538518cc76c6> ([archived](<https://web.archive.org/web/20260311040445/https://github.com/OEFW-community/RT-890-custom-firmware>)) |
 | S0274 | Gogu-Qs GOGUFW UV-K1 Messenger | bk4819, bk4829 | read | <https://github.com/Gogu-Qs/GOGUFW-UV-K1-Messenger/tree/2d8e015929ebc4bbc6b0e937e58baba37ae1e66c> |
 | S0277 | pkkshadow UV-5RM-Radio-Mod | bk4819 | dup of S0189 | <https://github.com/pkkshadow/UV-5RM-Radio-Mod> |
 | S0287 | code.popov.link mirror of egzumer uv-k5-firmware-custom: driver/bk4819.c | bk4819 | dup of S0003 | <https://code.popov.link/mirrors/uv-k5-firmware-custom/src/branch/main/driver/bk4819.c> |
 | S0288 | code.popov.link mirror: driver/bk4819.h | bk4819 | dup of S0003 | <https://code.popov.link/mirrors/uv-k5-firmware-custom/src/branch/main/driver/bk4819.h> |
-| S0364 | armel/uv-k1-k5v3-firmware-custom releases | bk4829 | dup of S0005 | <https://github.com/armel/uv-k1-k5v3-firmware-custom/releases> |
-| S0367 | fagci — bk4819-regs.h | bk4819 | dup of S0081 | <https://github.com/fagci/uv-k5-firmware-fagci-mod/blob/main/driver/bk4819-regs.h> |
+| S0364 | armel/uv-k1-k5v3-firmware-custom releases | bk4829 | dup of S0005 | <https://github.com/armel/uv-k1-k5v3-firmware-custom/releases> ([archived](<https://web.archive.org/web/20261018145358/https://github.com/armel/uv-k1-k5v3-firmware-custom/releases>)) |
+| S0367 | fagci — bk4819-regs.h | bk4819 | dup of S0081 | <https://github.com/fagci/uv-k5-firmware-fagci-mod/blob/main/driver/bk4819-regs.h> ([archived](<https://web.archive.org/web/20260215035639/https://github.com/fagci/uv-k5-firmware-fagci-mod/blob/main/driver/bk4819-regs.h>)) |
 | S0368 | gitee TinyRT: examples demo_v3.ino | bk4819 | dup of S0009 | <https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v3/demo_v3.ino> |
 | S0369 | gitee TinyRT: examples demo_v7.ino | bk4819 | dup of S0009 | <https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v7/demo_v7.ino> |
 | S0370 | gitee TinyRT: examples demo_v9.ino | bk4819 | dup of S0009 | <https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v9/demo_v9.ino> |
 | S0371 | gitee TinyRT: examples demo_v10.ino | bk4819 | dup of S0009 | <https://gitee.com/TinyRT/BK4819/blob/main/examples/demo_v10/demo_v10.ino> |
 | S0390 | ludwich66 wiki: hardware/KiCad/bk4819.kicad_sym | bk4819 | dup of S0258 | <https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bk4819.kicad_sym> |
 | S0439 | baitisj/blowfang | related, bk4819 | read | <https://github.com/baitisj/blowfang/tree/a601a11d7716d6b5c590e9b7d464526be922c9b1> |
-| S0444 | mobilinkd UV-K6 digital mod notebook | bk4819 | dup of S0234 | <https://github.com/mobilinkd/uv-k6-digital-mod/blob/master/UV-K6.ipynb> |
+| S0444 | mobilinkd UV-K6 digital mod notebook | bk4819 | dup of S0234 | <https://github.com/mobilinkd/uv-k6-digital-mod/blob/master/UV-K6.ipynb> ([archived](<https://web.archive.org/web/20261201095644/https://github.com/mobilinkd/uv-k6-digital-mod/blob/master/UV-K6.ipynb>)) |
 | S0532 | mentanah/uv-k1-k5v3-firmware-custom (BK4829 register header fork) | bk4829 | read | <https://github.com/mentanah/uv-k1-k5v3-firmware-custom/tree/ac4232c5753e28b5fcd65f6ad188d06a3b44b212> |
 | S0533 | Elwimen/quansheng-k5v3-firmware (Renode PY32+BK4819 model) | bk4819, bk4829 | read | <https://github.com/Elwimen/quansheng-k5v3-firmware/tree/8255df99298d093917697bfb5a586468389df56b> |
 | S0534 | briand/uv-k1-k5v3-firmware-custom (CW modulator, extra filters) | bk4819, bk4829 | read | <https://github.com/briand/uv-k1-k5v3-firmware-custom/tree/13e4ea7f172d16d5718ba534f5fdfb8ec2272966> |
 | S0535 | dikei100/F4HWN-Fusion-Digital-test (digital-mode RX/TX setup) | bk4819, bk4829 | read | <https://github.com/dikei100/F4HWN-Fusion-Digital-test/tree/23ec0f82273daa7ba174eeb92e33832c54e15f47> |
-| S0536 | krisfail/uv-k1-k5v3-firmware-custom-jp (fixed AGC index) | bk4819, bk4829 | read | <https://github.com/krisfail/uv-k1-k5v3-firmware-custom-jp/tree/7161efd0f040621a3900319abfb76c8d0e689b5f> |
+| S0536 | krisfail/uv-k1-k5v3-firmware-custom-jp (fixed AGC index) | bk4819, bk4829 | read | <https://github.com/krisfail/uv-k1-k5v3-firmware-custom-jp/tree/7161efd0f040621a3900319abfb76c8d0e689b5f> ([archived](<https://web.archive.org/web/20260806081017/https://github.com/krisfail/uv-k1-k5v3-firmware-custom-jp>)) |
 | S0537 | superogira/uv-k1-k5v3-firmware-custom (APRS RX mode, 2/3-tone CW) | bk4819, bk4829 | read | <https://github.com/superogira/uv-k1-k5v3-firmware-custom/tree/0661e4c555b3fbbb91a2bb11cd723c42170db1c3> |
 | S0538 | qshosfw/deltafw-k1-k5v3 (Delta firmware) | bk4819, bk4829 | read | <https://github.com/qshosfw/deltafw-k1-k5v3/tree/086b8caa7c69ef4296c7a8d86999bc6dc0a1c365> |
-| S0539 | kamilsss655 uv-k5-firmware-custom | bk4819 | read | <https://github.com/kamilsss655/uv-k5-firmware-custom/tree/5be5b1967fa53cc1ef92f5184a4a2c5a83aeaff1> |
-| S0540 | mobilinkd uv-k5-firmware-custom | bk4819 | read | <https://github.com/mobilinkd/uv-k5-firmware-custom/tree/e1e2fea2290451f35fe67b65742ee48c799d4798> |
+| S0539 | kamilsss655 uv-k5-firmware-custom | bk4819 | read | <https://github.com/kamilsss655/uv-k5-firmware-custom/tree/5be5b1967fa53cc1ef92f5184a4a2c5a83aeaff1> ([archived](<https://web.archive.org/web/20260806132459/https://github.com/kamilsss655/uv-k5-firmware-custom>)) |
+| S0540 | mobilinkd uv-k5-firmware-custom | bk4819 | read | <https://github.com/mobilinkd/uv-k5-firmware-custom/tree/e1e2fea2290451f35fe67b65742ee48c799d4798> ([archived](<https://web.archive.org/web/20250624151008/https://github.com/mobilinkd/uv-k5-firmware-custom>)) |
 | S0541 | tsujamin uv-k5-firmware (FSK modem) | bk4819 | read | <https://github.com/tsujamin/uv-k5-firmware/tree/9adff09c11ce758a348aa4ffb369832a6bdc7ea0> |
 | S0542 | bricky149 uv-k5-firmware | bk4819 | read | <https://github.com/bricky149/uv-k5-firmware/tree/81cf90a7e6ab5376fd01d50f0dc4d3a7dd5557c7> |
 | S0543 | hoanb1 uv-k5-firmware-custom (radiosonde RS41) | bk4819 | read | <https://github.com/hoanb1/uv-k5-firmware-custom/tree/af44c26f68b762e434a35239cbcc6473d9e306b2> |
-| S0544 | sfotis uv-k5-firmware-ssbtx | bk4819 | read | <https://github.com/sfotis/uv-k5-firmware-ssbtx/tree/f6bae3ed9da8ff88a60194efc8795ccb3f344bef> |
-| S0545 | krisfail uv-k5-firmware-custom-jp | bk4819 | read | <https://github.com/krisfail/uv-k5-firmware-custom-jp/tree/5975bd5b97e4887cba096949a71e397c063c37ae> |
+| S0544 | sfotis uv-k5-firmware-ssbtx | bk4819 | read | <https://github.com/sfotis/uv-k5-firmware-ssbtx/tree/f6bae3ed9da8ff88a60194efc8795ccb3f344bef> ([archived](<https://web.archive.org/web/20250624151009/https://github.com/sfotis/uv-k5-firmware-ssbtx>)) |
+| S0545 | krisfail uv-k5-firmware-custom-jp | bk4819 | read | <https://github.com/krisfail/uv-k5-firmware-custom-jp/tree/5975bd5b97e4887cba096949a71e397c063c37ae> ([archived](<https://web.archive.org/web/20260804151716/https://github.com/krisfail/uv-k5-firmware-custom-jp>)) |
 | S0546 | sp5wwp/OpenRTX fork (Retevis C62 BK4819 + TETRA) | bk4819 | read | <https://github.com/sp5wwp/OpenRTX/tree/1218449b52c934e41ac580e0a9f7c3c79401fca6> |
 
 ## forum (23)
@@ -205,19 +205,19 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | id | title | chips | status | link |
 |---|---|---|---|---|
 | S0305 | eevblog — BK4819 application note attachment (in programming guide thread) | bk4819 | dup of S0027 | <https://www.eevblog.com/forum/beginners/bk4819-programming-guide/?action=dlattach&attach=2469533> |
-| S0310 | 4pda UV-K1/K5 main discussion thread (st=0 header) | bk4819, bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1071343> |
-| S0313 | 4pda RT-920 thread: BK4829 radio impressions (SSB, HF) | bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1115018> |
-| S0320 | cqham — Quansheng uv-k5 on 23cm 1297 MHz | bk4819 | dup of S0424 | <https://www.cqham.ru/forum/showthread.php/46386-Quansheng-uv-k5-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%B0%D0%BF%D0%B0%D0%B7%D0%BE%D0%BD-23cm-1297-MHz> |
+| S0310 | 4pda UV-K1/K5 main discussion thread (st=0 header) | bk4819, bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1071343> ([archived](<https://web.archive.org/web/20260925122746/https://4pda.to/forum/index.php?showtopic=1071343>)) |
+| S0313 | 4pda RT-920 thread: BK4829 radio impressions (SSB, HF) | bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1115018> ([archived](<https://web.archive.org/web/20260324143239/https://4pda.to/forum/index.php?showtopic=1115018>)) |
+| S0320 | cqham — Quansheng uv-k5 on 23cm 1297 MHz | bk4819 | dup of S0424 | <https://www.cqham.ru/forum/showthread.php/46386-Quansheng-uv-k5-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%B0%D0%BF%D0%B0%D0%B7%D0%BE%D0%BD-23cm-1297-MHz> ([archived](<https://web.archive.org/web/20260506083437/https://www.cqham.ru/forum/showthread.php/46386-Quansheng-uv-k5-%D0%BD%D0%B0-%D0%B4%D0%B8%D0%B0%D0%BF%D0%B0%D0%B7%D0%BE%D0%BD-23cm-1297-MHz>)) |
 | S0321 | cqham UV-K5 on 27 MHz thread | bk4819 | read | <https://www.cqham.ru/forum/showthread.php/47416-Quansheng-UV-K5-%D0%BD%D0%B0-27MHz> |
-| S0332 | mikrocontroller.net topic 558990: RT-890 firmware/BK4819 init registers | bk4819 | read | <https://www.mikrocontroller.net/topic/558990> |
-| S0338 | groups.io UKMicrowaves: anyone using UV-K5 | bk4819 | canonical | <https://groups.io/g/UKMicrowaves/topic/anyone_using_quansheng_uv_k5/110994187> |
-| S0414 | 4pda TK11 thread (st=740): BK4829 channel A vs BK4819 channel B | bk4819, bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1107723&st=740> |
+| S0332 | mikrocontroller.net topic 558990: RT-890 firmware/BK4819 init registers | bk4819 | read | <https://www.mikrocontroller.net/topic/558990> ([archived](<https://web.archive.org/web/20241017030551/https://www.mikrocontroller.net/topic/558990>)) |
+| S0338 | groups.io UKMicrowaves: anyone using UV-K5 | bk4819 | canonical | <https://groups.io/g/UKMicrowaves/topic/anyone_using_quansheng_uv_k5/110994187> ([archived](<https://web.archive.org/web/20261105070622/https://groups.io/g/UKMicrowaves/topic/anyone_using_quansheng_uv_k5/110994187>)) |
+| S0414 | 4pda TK11 thread (st=740): BK4829 channel A vs BK4819 channel B | bk4819, bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1107723&st=740> ([archived](<https://web.archive.org/web/20260308223000/https://4pda.to/forum/index.php?showtopic=1107723&st=740>)) |
 | S0417 | 4pda RT-920 thread p.2 (st=40): BK4829 sensitivity tables | bk4829 | read | <https://4pda.to/forum/index.php?showtopic=1115018&st=40> |
 | S0418 | 4pda RT-880/UV-98 thread (st=620): BK4819 sensitivity tables vs BK4829 | bk4819 | read | <https://4pda.to/forum/index.php?showtopic=1109963&st=620> |
 | S0421 | 4pda RT-860/UV-88 thread (st=100) | bk4819 | read | <https://4pda.to/forum/index.php?showtopic=1103131&st=100> |
 | S0424 | cqham 23 cm UV-K5 thread (archive, full) | bk4819 | read | <https://www.cqham.ru/forum/archive/index.php/t-46386.html> |
 | S0428 | GH discussion egzumer #643: BK4829 register manual request | bk4819, bk4829 | read | <https://github.com/egzumer/uv-k5-firmware-custom/discussions/643> |
-| S0429 | GH discussion armel #36: BK4829 register list question (0x10-0x14, 0x48) | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/36> |
+| S0429 | GH discussion armel #36: BK4829 register list question (0x10-0x14, 0x48) | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/36> ([archived](<https://web.archive.org/web/20251230043512/https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/36>)) |
 | S0430 | GH discussion armel #805: BK4829 vs BK4819 band limits and sensitivity (UV-K1/K5v3) | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/805> |
 | S0431 | GH discussion armel #532: BK4829 audio low-pass / REG_2B and REG_54/55 RX profile | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/532> |
 | S0432 | GH discussion armel #316: DSB TX feasibility on BK4829 | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/discussions/316> |
@@ -226,7 +226,7 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 | S0436 | GH PR armel #822: POCSAG TX app, BK4829 FSK deviation/scrambler measurements | bk4819, bk4829 | read | <https://github.com/armel/uv-k1-k5v3-firmware-custom/pull/822> |
 | S0437 | GH PR FerriteFW/ferrite #338: per-chip tone/FSK register ownership (BK4829) | bk4829 | read | <https://github.com/FerriteFW/ferrite/pull/338> |
 | S0438 | GH PR blowfang #312: UV-21 BK4829 FSK FIFO byte order and 2-FSK rx config | bk4829 | read | <https://github.com/baitisj/blowfang/pull/312> |
-| S0450 | mikrocontroller.net topic 581121: AM/SSB TX on BK4819/BK4829 | bk4819, bk4829 | read | <https://www.mikrocontroller.net/topic/581121> |
+| S0450 | mikrocontroller.net topic 581121: AM/SSB TX on BK4819/BK4829 | bk4819, bk4829 | read | <https://www.mikrocontroller.net/topic/581121> ([archived](<https://web.archive.org/web/20260123120310/https://www.mikrocontroller.net/topic/581121>)) |
 
 ## image (2)
 
@@ -239,21 +239,21 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 
 | id | title | chips | status | link |
 |---|---|---|---|---|
-| S0023 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [mirror: TinyRT/BK4819] | bk4819 | dup of S0455 | <https://gitee.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819_Datasheet_V1.0.pdf> |
-| S0024 | BK4819 Registers V1.1 (REG-BK4819-E02, 2022-05-05) [mirror: TinyRT/BK4819] | bk4819 | dup of S0466 | <https://gitee.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819%20Registers_V1.1.pdf> |
-| S0025 | BK4819 V3 Registers List 20201218 (Beken) [mirror: TinyRT/BK4819] | bk4819 | dup of S0454 | <https://gitee.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819V3Registers_List_20201218.pdf> |
-| S0027 | BK4819 Application Note v1.0 (Beken, 2021-09-18) | bk4819 | read | <https://www.eevblog.com/forum/beginners/bk4819-programming-guide/?action=dlattach;attach=2469533> |
+| S0023 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [mirror: TinyRT/BK4819] | bk4819 | dup of S0455 | <https://gitee.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819_Datasheet_V1.0.pdf> ([archived](<https://web.archive.org/web/20261202125409/https://raw.giteeusercontent.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819_Datasheet_V1.0.pdf?signature=1YV9HxZWk-DVsUgtHzOHqs13dXCKXwZLAYI_LGZvraaqfOn4ZbtCY3bkMgprrYgBo5Ij97CCVYnnLMWUcONuI7tgQTtsf0iuC8cZqMkH8KYdIi5WLMw3BiI8P1e34pl5s6TGOTzsdL5VST3MYrAXlnJsq7HKggWdfmgOnMd3G6x9Hgs0_RAMODTSJn_4BYYZE9YRgoZtOHZjkGojoBY4aAv8pif3UHDd3Ok7ZEALXJTWl7mU1pmoKYbw_NGiXO4ogisTDTQ4pV_pO1sD2wBuQvwD8pEKLVC6yLIvEdPoLKL-t46mKoWE_it6oxrybN1bxaoePMuYp8PSEfFEts51bVlYMXQJYESQ3slWnrDtOxdgBfg1kQ%3D%3D>)) |
+| S0024 | BK4819 Registers V1.1 (REG-BK4819-E02, 2022-05-05) [mirror: TinyRT/BK4819] | bk4819 | dup of S0466 | <https://gitee.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819%20Registers_V1.1.pdf> ([archived](<https://web.archive.org/web/20261202125441/https://raw.giteeusercontent.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819%20Registers_V1.1.pdf?signature=5i6oU8BUG7Zrmex4V2LvYUPxfJeGggqJVdLublbBe2wOtaTlKPIgcHWg7SQGj4hsVNG4OvpiBIPxcz_KrEwADxJefux6KidKhdMsp0Dx-IHWgAfmHlpBVYBe-t1kQCxU_oyic7ogwJNntCI2hwhYrJw44RSyy1N1cGap0VKpPUMyf34P4N49nwn46jSbJkbtPh2hJG6tbl0sTpcCiF0D52npPvu4Ojfo4azRxMYZ0AXbcUMwvY1crOFaGPlN6izioFF3wCj24RzrX3GqcNNi82XOAiMXEn_6UkH5bqVbY3DZccGSw6Z6LhYol7sY-PBxZel4gg1B5kTHG0BK8JfypoAPVR6SRpLtvGc8LQmQiPQEdbGlQQ%3D%3D>)) |
+| S0025 | BK4819 V3 Registers List 20201218 (Beken) [mirror: TinyRT/BK4819] | bk4819 | dup of S0454 | <https://gitee.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819V3Registers_List_20201218.pdf> ([archived](<https://web.archive.org/web/20261202125504/https://raw.giteeusercontent.com/TinyRT/BK4819/raw/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819V3Registers_List_20201218.pdf?signature=JchU135epJoNC8iw8yzVXEL9AHF7bdUR0Z2pNxALSnt68o0f7zB8I4qXHx0QLByUwm3b7WpyXTXyKbqyVC4kVW6DZesRIQyvBDi6UXEdwi5fdKCNfwdE_DZrVF9G4wKaeGL_k2Xkjqx0msAjRT4dk_ZMv-7iysCVHoaq5DXrFtZNvdXIFCGFK7jL73a5JQBdcViVK9cFQbtwv8OZCKEOo5cupMQ1tdIMaBFmbj0szOCOU3bESk6OH255hW9LJOz1Rv0zNnfoH-PGRrBd9ZkDplCMhye6xSxlFXdpjom__lbQcnbjXnP44Wdr_PGr4JVkZ2lcB94WWGYsYowPIJS8zZAWG11G996wcQNGdDpYN5Pr0aXav3cnwvl6KRBq_6w%3D>)) |
+| S0027 | BK4819 Application Note v1.0 (Beken, 2021-09-18) | bk4819 | read | <https://www.eevblog.com/forum/beginners/bk4819-programming-guide/?action=dlattach;attach=2469533> ([archived](<https://web.archive.org/web/20250105143806/https://www.eevblog.com/forum/beginners/bk4819-programming-guide/?action=dlattach;attach=2469533>)) |
 | S0275 | BK4829 Datasheet DS-BK4829-E01 V1.0 (Beken, 2023-05-26) | bk4829 | read | <https://offer-product.oss-cn-beijing.aliyuncs.com/product/offer/attachment/4244365270/file/subPdf_780851_345626_20240325-175332196.pdf> |
 | S0282 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: www.qsl.net] | bk4819 | dup of S0455 | <https://www.qsl.net/g0ftd/other/Quansheng%20UV5R%20Plus%20and%20variants/Quansheng%20UV5R%20and%20variants%20stuff/Parts%20and%20Misc%20stuff/BK4819.PDF> |
 | S0372 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: TinyRT/BK4819] | bk4819 | dup of S0455 | <https://gitee.com/TinyRT/BK4819/blob/7485c0da926bb145b990eb3fac646efd5b9ddb9e/datasheet/BK4819_Datasheet_V1.0.pdf> |
 | S0373 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: web.archive.org] | bk4819 | dup of S0455 | <http://web.archive.org/web/20230510093649/https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_Datasheet_V1.01.pdf> |
-| S0374 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: prkele.prk.tky.fi] | bk4819 | dup of S0455 | <https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_Datasheet_V1.01.pdf> |
+| S0374 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: prkele.prk.tky.fi] | bk4819 | dup of S0455 | <https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_Datasheet_V1.01.pdf> ([archived](<https://web.archive.org/web/20230510093649/https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_Datasheet_V1.01.pdf>)) |
 | S0375 | BK4819 V3 Registers List 20201218 (Beken) [copy: prkele.prk.tky.fi] | bk4819 | dup of S0454 | <https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819_V3_Registers_List_20201218.pdf> |
 | S0376 | BK4819(V3) Application Note 20210428 - machine-translated English (Google) [copy: prkele.prk.tky.fi] | bk4819 | dup of S0482 | <https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819(V3)%20Application%20Note%2020210428_machine_translated_English.pdf> |
 | S0377 | BK4819(V3) Application Note 20210428 (zh/en mixed, Beken "DODO") [copy: prkele.prk.tky.fi] | bk4819 | dup of S0453 | <https://prkele.prk.tky.fi/~ftg/files/datasheets/BK4819(V3)%20Application%20Note%2020210428_Chinese.pdf> |
-| S0379 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: www.qsl.net] | bk4819 | dup of S0455 | <https://www.qsl.net/g/g0nhf/97534887543-765/Documents/BK4819%20Chip%20Spec.pdf> |
+| S0379 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: www.qsl.net] | bk4819 | dup of S0455 | <https://www.qsl.net/g/g0nhf/97534887543-765/Documents/BK4819%20Chip%20Spec.pdf> ([archived](<https://web.archive.org/web/20240508190403/https://www.qsl.net/g/g0nhf/97534887543-765/Documents/BK4819%20Chip%20Spec.pdf>)) |
 | S0381 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: datasheet4u.com] | bk4819 | dup of S0455 | <https://datasheet4u.com/datasheet-pdf/BEKEN/BK4819/pdf.php?id=1563375> |
-| S0382 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: www.alldatasheet.com] | bk4819 | dup of S0455 | <https://www.alldatasheet.com/datasheet-pdf/pdf/1756567/BEKEN/BK4819.html> |
+| S0382 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: www.alldatasheet.com] | bk4819 | dup of S0455 | <https://www.alldatasheet.com/datasheet-pdf/pdf/1756567/BEKEN/BK4819.html> ([archived](<https://web.archive.org/web/20240515214227/https://www.alldatasheet.com/datasheet-pdf/pdf/1756567/BEKEN/BK4819.html>)) |
 | S0384 | BK4819 Datasheet Rev.1.0 (Beken, 2018) [copy: www.alldatasheet.com] | bk4819 | dup of S0455 | <https://www.alldatasheet.com/datasheet-pdf/download/1756567/BEKEN/BK4819.html> |
 | S0385 | BK4829 Datasheet DS-BK4829-E01 V1.0 (Beken, 2023-05-26) [copy: www.alldatasheet.com] | bk4829 | dup of S0275 | <https://www.alldatasheet.com/datasheet-pdf/pdf/2171272/BEKEN/BK4829.html> |
 | S0386 | BK4829 Datasheet DS-BK4829-E01 V1.0 (Beken, 2023-05-26) [copy: pdfapp.alldatasheet.com] | bk4829 | dup of S0275 | <https://pdfapp.alldatasheet.com/datasheet-pdf/download/2171272/BEKEN/BK4829.html> |
@@ -338,23 +338,23 @@ see [CONVENTIONS.md](CONVENTIONS.md).
 
 | id | title | chips | status | link |
 |---|---|---|---|---|
-| S0029 | JLCPCB part page BK4829 (C9900111561) | bk4829 | read | <https://jlcpcb.com/partdetail/BK-BK4829/C9900111561/C9900111561> |
-| S0036 | hampager.de UV-K5 wiki page | bk4819 | read | <https://hampager.de/dokuwiki/doku.php?id=uvk5> |
-| S0272 | hamradio.my: Radtel RT-950 Pro Ferrite firmware | bk4829 | read | <https://hamradio.my/ferrite-firmware-radtel-rt-950-pro/> |
-| S0273 | hamradio.my: GOGUFW UV-K1 Messenger | bk4829 | read | <https://hamradio.my/gogufw-uv-k1-messenger-quansheng-text-messaging-firmware/> |
-| S0276 | AKL Radio: Know more about BK4829 | bk4829 | read | <https://www.aklradio.com/know-more-about-radio-chipset-bk4829> |
-| S0278 | Retevis C62 TETRA article (RTL-SDR.com) | bk4819 | dup of S0349 | <https://www.rtl-sdr.com/decoding-tetra-voice-on-a-retevis-c62-handheld-with-custom-openrtx-firmware/> |
-| S0283 | Sunrise Digit: BK4829 / BK4829N chip page | bk4829 | read | <http://www.sunrisedigit.com/product/71-cn.html> |
+| S0029 | JLCPCB part page BK4829 (C9900111561) | bk4829 | read | <https://jlcpcb.com/partdetail/BK-BK4829/C9900111561/C9900111561> ([archived](<https://web.archive.org/web/20261202125524/https://jlcpcb.com/partdetail/BK-BK4829/C9900111561/C9900111561>)) |
+| S0036 | hampager.de UV-K5 wiki page | bk4819 | read | <https://hampager.de/dokuwiki/doku.php?id=uvk5> ([archived](<https://web.archive.org/web/20260802193126/https://hampager.de/dokuwiki/doku.php?id=uvk5>)) |
+| S0272 | hamradio.my: Radtel RT-950 Pro Ferrite firmware | bk4829 | read | <https://hamradio.my/ferrite-firmware-radtel-rt-950-pro/> ([archived](<https://web.archive.org/web/20261124183318/https://hamradio.my/ferrite-firmware-radtel-rt-950-pro/>)) |
+| S0273 | hamradio.my: GOGUFW UV-K1 Messenger | bk4829 | read | <https://hamradio.my/gogufw-uv-k1-messenger-quansheng-text-messaging-firmware/> ([archived](<https://web.archive.org/web/20261012061826/https://hamradio.my/gogufw-uv-k1-messenger-quansheng-text-messaging-firmware/>)) |
+| S0276 | AKL Radio: Know more about BK4829 | bk4829 | read | <https://www.aklradio.com/know-more-about-radio-chipset-bk4829> ([archived](<https://web.archive.org/web/20260711182639/https://www.aklradio.com/know-more-about-radio-chipset-bk4829>)) |
+| S0278 | Retevis C62 TETRA article (RTL-SDR.com) | bk4819 | dup of S0349 | <https://www.rtl-sdr.com/decoding-tetra-voice-on-a-retevis-c62-handheld-with-custom-openrtx-firmware/> ([archived](<https://web.archive.org/web/20261111154714/https://www.rtl-sdr.com/decoding-tetra-voice-on-a-retevis-c62-handheld-with-custom-openrtx-firmware/>)) |
+| S0283 | Sunrise Digit: BK4829 / BK4829N chip page | bk4829 | read | <http://www.sunrisedigit.com/product/71-cn.html> ([archived](<https://web.archive.org/web/20260711171832/http://www.sunrisedigit.com/product/71-cn.html>)) |
 | S0289 | CSDN: BK4818 vs BK4819 communication (register writes) | bk4819 | canonical | <https://blog.csdn.net/haha___520/article/details/152864228> |
-| S0341 | trm-radio: hardware filter modifications for UV-K5 band extensions | bk4819 | read | <https://trm-radio.blogspot.com/2023/11/hardware-filter-modifications-for.html> |
-| S0349 | m17project: unmodified Retevis C62 decodes TETRA via BK4819 (25 kHz BW register) | bk4819 | read | <https://m17project.org/2026/10/27/an-unmodified-c62-can-not-decode-tetra-or-can-it/> |
-| S0351 | trm-radio: multi-pronged approach to BK4819 HT band expansion | bk4819 | read | <https://trm-radio.blogspot.com/2024/05/a-multi-pronged-approach-to-bk4819-ht.html> |
-| S0359 | GitHub wiki — egzumer fw Development notes | bk4819 | read | <https://github.com/egzumer/uv-k5-firmware-custom/wiki/Development-notes> |
+| S0341 | trm-radio: hardware filter modifications for UV-K5 band extensions | bk4819 | read | <https://trm-radio.blogspot.com/2023/11/hardware-filter-modifications-for.html> ([archived](<https://web.archive.org/web/20251210030933/https://trm-radio.blogspot.com/2023/11/hardware-filter-modifications-for.html>)) |
+| S0349 | m17project: unmodified Retevis C62 decodes TETRA via BK4819 (25 kHz BW register) | bk4819 | read | <https://m17project.org/2026/10/27/an-unmodified-c62-can-not-decode-tetra-or-can-it/> ([archived](<https://web.archive.org/web/20261108163946/https://m17project.org/2026/10/27/an-unmodified-c62-can-not-decode-tetra-or-can-it/>)) |
+| S0351 | trm-radio: multi-pronged approach to BK4819 HT band expansion | bk4819 | read | <https://trm-radio.blogspot.com/2024/05/a-multi-pronged-approach-to-bk4819-ht.html> ([archived](<https://web.archive.org/web/20251218082023/https://trm-radio.blogspot.com/2024/05/a-multi-pronged-approach-to-bk4819-ht.html>)) |
+| S0359 | GitHub wiki — egzumer fw Development notes | bk4819 | read | <https://github.com/egzumer/uv-k5-firmware-custom/wiki/Development-notes> ([archived](<https://web.archive.org/web/20261105070120/https://github.com/egzumer/uv-k5-firmware-custom/wiki/Development-notes>)) |
 | S0361 | alldatasheet — BK4829 datasheet | bk4829 | dup of S0275 | <https://www.alldatasheet.com/datasheet-pdf/view/2171272/BEKEN/BK4829.html> |
 | S0380 | datasheet4u BK4819 page | bk4819 | dup of S0455 | <https://datasheet4u.com/datasheets/BEKEN/BK4819/1563375> |
 | S0383 | alldatasheet BK4819 page-1 HTML view | bk4819 | dup of S0455 | <https://www.alldatasheet.com/html-pdf/1756567/BEKEN/BK4819/173/1/BK4819.html> |
 | S0387 | alldatasheet BK4829 page-2 HTML view | bk4829 | dup of S0275 | <https://htmlapp.alldatasheet.com/html-pdf/2171272/BEKEN/BK4829/353/2/BK4829.html> |
 | S0388 | datasheet4u BK4829 page | bk4829 | dup of S0275 | <https://datasheet4u.com/datasheets/BEKEN/BK4829/1563390> |
 | S0398 | ludwich66 wiki: UV-K1 PCB | bk4829 | read | <https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/UV%E2%80%90K1-PCB> |
-| S0440 | jh4vaj: UV-K1 teardown (BK4829, PY32F071) | bk4829 | read | <https://www.jh4vaj.com/archives/52665> |
+| S0440 | jh4vaj: UV-K1 teardown (BK4829, PY32F071) | bk4829 | read | <https://www.jh4vaj.com/archives/52665> ([archived](<https://web.archive.org/web/20261115131803/https://www.jh4vaj.com/archives/52665>)) |
 | S0452 | Patreon nicsure: nicFW950 6.00.17d notes | bk4829 | canonical | <https://www.patreon.com/nicsure/posts/nicfw950-6-00-174397840> |
