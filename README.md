@@ -66,8 +66,8 @@ schematics. Every fact is cited to its source and tagged with a confidence level
 | 3 | Knowledge base in `docs/` | done |
 | 4 | Clean-room reference drivers in `reference/` | done |
 | 5 | Citation, clean-room and copy audits | done |
-| 6 | Wayback Machine snapshots of all sources | pending (manual) |
-| 7 | Import Wayback links into the catalog | pending |
+| 6 | Wayback Machine snapshots of all sources | partial (113 of 428), see [#1](https://github.com/dusansimic/bk4819-bk4829/issues/1) |
+| 7 | Import Wayback links into the catalog | partial, see [#1](https://github.com/dusansimic/bk4819-bk4829/issues/1) |
 
 ## Reference drivers
 
@@ -95,9 +95,11 @@ third-party file is committed.
 
 No third-party files (PDFs, source code, page dumps) are committed. Sources are referenced by
 URL, with commit SHA (code) or SHA-256 (documents) to identify the exact version. Vendor
-documents that circulate online are linked, never copied. Wayback Machine snapshots will be
-added to the catalog (`wayback:` fields) in phase 7; the URL list is in
-[`sources/reports/wayback-todo.txt`](sources/reports/wayback-todo.txt).
+documents that circulate online are linked, never copied. Wayback Machine snapshots are
+added to the catalog as `wayback:` fields and shown as "archived" links in
+[`docs/sources.md`](docs/sources.md). The full URL list is in
+[`sources/reports/wayback-todo.txt`](sources/reports/wayback-todo.txt); URLs still without a
+snapshot are tracked in [#1](https://github.com/dusansimic/bk4819-bk4829/issues/1).
 
 ## Licenses
 
